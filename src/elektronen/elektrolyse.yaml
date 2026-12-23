@@ -3,19 +3,19 @@ title:
   de: Elektrolyse
   en: Electrolysis
 description:
-  de: Strom zwingt eine Redoxreaktion in die Gegenrichtung. So holt man Metalle zurück.
-  en: Current forces a redox reaction backwards. That is how metals are got back.
+  de: Aus Metall und Iod ist ein Salz geworden. Wie holt man das Metall zurück?
+  en: Metal and iodine have turned into a salt. How do you get the metal back?
 competencies:
   - elektrolyse
 blocks:
   - type: section
     id: einstieg
-    title: { de: Rückwärts mit Gewalt, en: Backwards by force }
+    title: { de: "Das Salz ist da, das Metall fehlt", en: "The salt is there, the metal is missing" }
     blocks:
       - type: text
         text:
-          de: "Zink und Iod reagieren von selbst zu Zinkiodid, einem Salz. Jetzt liegt nur das Salz vor, gelöst in Wasser. Du willst das Metall zurück. Am Ende dieser Seite kannst du sagen, was Strom dabei tut."
-          en: "Zinc and iodine react by themselves to zinc iodide, a salt. Now you only have the salt, dissolved in water. You want the metal back. By the end of this page you can say what current does here."
+          de: "Zink und Iod reagieren von selbst zu Zinkiodid, einem Salz. Jetzt liegt nur das Salz vor, gelöst in Wasser. Du willst das Metall zurück. Am Ende dieser Seite kannst du sagen, wie man die Reaktion umkehrt."
+          en: "Zinc and iodine react by themselves to zinc iodide, a salt. Now you only have the salt, dissolved in water. You want the metal back. By the end of this page you can say how the reaction is reversed."
       - type: single-choice
         id: rueckwaerts-vermuten
         text: { de: "Vermute: Wie bekommst du Zink und Iod zurück?", en: "Guess: how do you get zinc and iodine back?" }
@@ -34,10 +34,17 @@ blocks:
                 de: "Kupfer ist edler als Zink und gibt ihm keine Elektronen.",
                 en: "Copper is nobler than zinc and gives it no electrons.",
               }
+          - text: { de: "Das Wasser verdampfen lassen", en: "Let the water evaporate" }
+            correct: false
+            info:
+              {
+                de: "Dann bleibt das Salz Zinkiodid zurück. Zink und Iod sind weiter darin gebunden.",
+                en: "Then the salt zinc iodide is left. Zinc and iodine are still bound in it.",
+              }
           - text:
               {
-                de: "Mit einer Spannungsquelle Strom durch die Lösung schicken",
-                en: "Send current through the solution with a voltage source",
+                de: "Mit einer Spannungsquelle (etwa einem Netzgerät) Strom durch die Lösung schicken",
+                en: "Send current through the solution with a voltage source (such as a power supply)",
               }
             correct: true
             info: { de: "Die Spannungsquelle liefert die Energie.", en: "The voltage source supplies the energy." }
@@ -58,11 +65,11 @@ blocks:
           stoffe:
             - zeichen: [ghs07, ghs09]
               text:
-                de: "Zinkiodid (fest), Achtung: reizt Haut, Augen und Atemwege; sehr giftig für Wassertiere."
+                de: "Zinkiodid (fest), Achtung: reizt Haut, Augen und Atemwege; sehr giftig für Wasserlebewesen."
                 en: "Zinc iodide (solid), warning: irritates skin, eyes and airways; very toxic to aquatic life."
             - zeichen: [ghs07, ghs08, ghs09]
               text:
-                de: "Iod, das hier entsteht, Gefahr: gesundheitsschädlich beim Verschlucken, Einatmen und auf der Haut; reizt Haut, Augen und Atemwege; schädigt bei längerer Aufnahme die Schilddrüse; sehr giftig für Wassertiere."
+                de: "Iod, das hier entsteht, Gefahr: gesundheitsschädlich beim Verschlucken, Einatmen und auf der Haut; reizt Haut, Augen und Atemwege; schädigt bei längerer Aufnahme die Schilddrüse; sehr giftig für Wasserlebewesen."
                 en: "Iodine, which forms here, danger: harmful if swallowed, inhaled or on the skin; irritates skin, eyes and airways; damages the thyroid with repeated intake; very toxic to aquatic life."
           worte:
             schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
@@ -73,7 +80,7 @@ blocks:
               de: "Mach den Versuch nicht selbst nach. Die Lösung wird danach gesammelt und kommt nicht in den Ausguss."
               en: "Do not repeat this experiment yourself. The solution is collected afterwards and does not go down the drain."
         nojs:
-          de: "Schutzbrille tragen. Zinkiodid (fest), Achtung: reizt Haut, Augen und Atemwege; sehr giftig für Wassertiere. Iod, Gefahr: gesundheitsschädlich beim Verschlucken, Einatmen und auf der Haut; reizend; schädigt bei längerer Aufnahme die Schilddrüse; sehr giftig für Wassertiere. Mach den Versuch nicht selbst nach."
+          de: "Schutzbrille tragen. Zinkiodid (fest), Achtung: reizt Haut, Augen und Atemwege; sehr giftig für Wasserlebewesen. Iod, Gefahr: gesundheitsschädlich beim Verschlucken, Einatmen und auf der Haut; reizend; schädigt bei längerer Aufnahme die Schilddrüse; sehr giftig für Wasserlebewesen. Mach den Versuch nicht selbst nach."
           en: "Wear safety goggles. Zinc iodide (solid), warning: irritates skin, eyes and airways; very toxic to aquatic life. Iodine, danger: harmful if swallowed, inhaled or on the skin; irritant; damages the thyroid with repeated intake; very toxic to aquatic life. Do not repeat this experiment yourself."
       - type: figure
         image: images/zinkiodid-versuch.svg
@@ -163,6 +170,27 @@ blocks:
         text:
           de: "Auch Salze, die man **schmilzt**, lassen sich zerlegen. So gewinnt man Aluminium: aus einer Schmelze mit Aluminiumoxid. Am Minuspol entsteht das Metall, am Pluspol das andere Element. Bei Aluminium ist der Pluspol aus Graphit: Der Sauerstoff reagiert dort gleich mit dem Kohlenstoff weiter."
           en: "Salts that have been **melted** can be broken up too. That is how aluminium is made: from a melt with aluminium oxide. The metal forms at the negative terminal, the other element at the positive one. For aluminium the positive electrode is made of graphite: the oxygen reacts on with the carbon there straight away."
+      - type: note
+        title: { de: "Beispiel: Wie viel Chlor entsteht?", en: "Example: how much chlorine forms?" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Eine Schmelze aus Magnesiumchlorid (Mg²⁺, Cl⁻) liefert am Minuspol 6 Magnesium-Atome. Zähle Elektronen:
+
+                1. Minuspol: Jedes Mg²⁺ braucht 2 e⁻. Das sind zusammen 12 e⁻.
+                2. Pluspol: Jedes Cl⁻ gibt 1 e⁻. Also geben 12 Cl⁻-Ionen die 12 e⁻ ab.
+                3. Je zwei Chlor-Atome bilden ein Molekül: 6 Cl₂.
+
+                Ein O²⁻-Ion gibt 2 e⁻ ab, und aus zweien wird ein O₂.
+              en: |
+                A melt of magnesium chloride (Mg²⁺, Cl⁻) gives 6 magnesium atoms at the negative terminal. Count electrons:
+
+                1. Negative terminal: each Mg²⁺ needs 2 e⁻. That is 12 e⁻ altogether.
+                2. Positive terminal: each Cl⁻ gives 1 e⁻. So 12 Cl⁻ ions give the 12 e⁻.
+                3. Two chlorine atoms form one molecule: 6 Cl₂.
+
+                One O²⁻ ion gives 2 e⁻, and two of them make one O₂.
   - type: section
     id: uebung
     title: { de: Jetzt du, en: Your turn }
@@ -194,7 +222,7 @@ blocks:
         id: aluminium-gewinnen
         text:
           de: "Warum holt man Aluminium nicht wie Eisen mit Kohlenstoffmonoxid aus dem Erz, sondern mit Strom?"
-          en: "Why is aluminium not got from its ore with carbon monoxide like iron, but with current?"
+          en: "Why is aluminium not obtained from its ore with carbon monoxide like iron, but with current?"
         options:
           - text: { de: "Aluminium ist edel und reagiert nie", en: "Aluminium is noble and never reacts" }
             correct: false
@@ -229,23 +257,35 @@ blocks:
           m: { oneOf: [4, 8, 12, 16, 20, 24, 28] }
         task:
           text:
-            de: "Eine Schmelze aus {{s.name}} ({{s.ionen}}) wird elektrolysiert. Am Minuspol entstehen {{m}} {{s.metall}}-Atome. Wie viele {{s.gas}}-Moleküle entstehen am Pluspol?"
-            en: "A melt of {{s.name}} ({{s.ionen}}) is electrolysed. {{m}} {{s.metall}} atoms form at the negative terminal. How many {{s.gas}} molecules form at the positive one?"
+            de: "Eine Schmelze aus {{s.name}} mit den Ionen {{s.ionen}} wird elektrolysiert. Am Minuspol entstehen {{m}} {{s.metall}}-Atome. {{s.frage}}"
+            en: "A melt of {{s.name}} with the ions {{s.ionen}} is electrolysed. {{m}} {{s.metall}} atoms form at the negative terminal. {{s.frage}}"
         answer:
           value: "m * s.z / s.e"
-          compare: { number: { format: integer, unit: { de: Moleküle, en: molecules } } }
+          compare: { number: { format: integer, unit: { de: Teilchen, en: particles } } }
         mistakes:
-          - value: "m * s.z"
+          # Der Zusatz schiebt den Fehlerwert dort weg, wo er zufällig richtig wäre.
+          - value: "m * s.z + max(0, 2 - s.e) * 100 * m"
             message:
-              de: "Das ist die Zahl der Elektronen. Für ein Molekül am Pluspol geben die Ionen aber mehrere Elektronen ab."
-              en: "That is the number of electrons. But for one molecule at the positive terminal the ions give away several."
-          - value: "2 * m"
+              de: "Das ist die Zahl der Elektronen. Für jedes gesuchte Teilchen werden aber mehrere abgegeben."
+              en: "That is the number of electrons. But several are given away for each particle you are looking for."
+          - value: "m + max(0, 1 - max(s.z - s.e, s.e - s.z)) * 100 * m"
             message:
-              de: "Zähle Elektronen, nicht Atome: erst die, die am Minuspol gebraucht werden, dann die, die je Molekül abgegeben werden."
-              en: "Count electrons, not atoms: first those needed at the negative terminal, then those given away per molecule."
+              de: "Es müssen nicht gleich viele Teilchen sein wie Metall-Atome. Zähle die Elektronen."
+              en: "There need not be as many particles as metal atoms. Count the electrons."
+          - value: "m * s.e / s.z + max(0, 1 - max(s.z - s.e, s.e - s.z)) * 100 * m"
+            message:
+              de: "Das Verhältnis ist umgedreht. Rechne erst die Elektronen am Minuspol aus, dann teile sie auf."
+              en: "The ratio is upside down. First work out the electrons at the negative terminal, then share them out."
         hint:
-          de: "Wie viele Elektronen brauchen die Metall-Ionen zusammen? Und wie viele geben die Ionen ab, aus denen ein {{s.gas}}-Molekül entsteht?"
-          en: "How many electrons do the metal ions need altogether? And how many do the ions give away that form one {{s.gas}} molecule?"
+          de: "Geh wie im Beispiel vor: erst die Elektronen am Minuspol, dann die Elektronen für jedes gesuchte Teilchen."
+          en: "Follow the example: first the electrons at the negative terminal, then the electrons for each particle you are looking for."
+        steps:
+          - de: "Elektronen je {{s.metall}}-Ion: {{s.z}}. Für {{m}} Atome braucht der Minuspol also {{m}} · {{s.z}} Elektronen."
+            en: "Electrons per {{s.metall}} ion: {{s.z}}. So for {{m}} atoms the negative terminal needs {{m}} · {{s.z}} electrons."
+          - de: "Am Pluspol gilt: {{s.abgabe}}."
+            en: "At the positive terminal: {{s.abgabe}}."
+          - de: "{{m}} · {{s.z}} : {{s.e}} = {{answer}}"
+            en: "{{m}} · {{s.z}} ÷ {{s.e}} = {{answer}}"
       - type: single-choice
         id: elektrolyse-abgeklemmt
         text:

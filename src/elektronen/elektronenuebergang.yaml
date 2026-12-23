@@ -3,14 +3,14 @@ title:
   de: Elektronen gehen über
   en: Electrons move across
 description:
-  de: Eisen in blauer Lösung wird rot. Wer gibt hier etwas ab, ganz ohne Sauerstoff?
-  en: Iron in a blue solution turns reddish. Who gives something away here, without any oxygen?
+  de: Ein Eisennagel steht in blauer Lösung. Wer gibt hier etwas ab, ganz ohne Sauerstoff?
+  en: An iron nail stands in a blue solution. Who gives something away here, without any oxygen?
 competencies:
   - redoxreaktion-als-elektronenuebergang
 blocks:
   - type: section
     id: einstieg
-    title: { de: Ein Nagel wird rot, en: A nail turns reddish }
+    title: { de: Ein Nagel im blauen Glas, en: A nail in a blue glass }
     blocks:
       - type: text
         text:
@@ -76,7 +76,7 @@ blocks:
               schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
               ghs05: { de: "Gefahr: schädigt die Augen schwer", en: "Danger: causes serious eye damage" }
               ghs07: { de: Gesundheitsschädlich beim Verschlucken, en: Harmful if swallowed }
-              ghs09: { de: Sehr giftig für Wassertiere, en: Very toxic to aquatic life }
+              ghs09: { de: Sehr giftig für Wasserlebewesen, en: Very toxic to aquatic life }
           schritte:
             - satz:
                 {
@@ -93,7 +93,7 @@ blocks:
               inhalt: { fluessig: 0.8, farbe: blau, feststoff: braun }
               stand: {}
         nojs:
-          de: "Versuch mit Schutzbrille (festes Kupfersulfat: Gefahr, schädigt die Augen schwer, gesundheitsschädlich beim Verschlucken, sehr giftig für Wassertiere): In blauer Kupfersulfat-Lösung liegt graues Eisen. Nach einiger Zeit hat es einen rötlichen Belag."
+          de: "Versuch mit Schutzbrille (festes Kupfersulfat: Gefahr, schädigt die Augen schwer, gesundheitsschädlich beim Verschlucken, sehr giftig für Wasserlebewesen): In blauer Kupfersulfat-Lösung liegt graues Eisen. Nach einiger Zeit hat es einen rötlichen Belag."
           en: "Experiment with safety goggles (solid copper sulfate: danger, causes serious eye damage, harmful if swallowed, very toxic to aquatic life): grey iron lies in blue copper sulfate solution. After a while it has a reddish coating."
       - type: figure
         image: images/nagel.svg
@@ -181,18 +181,6 @@ blocks:
         explanation:
           de: "Ein Teilchen **nimmt** Elektronen auf. Hier wird das Kupfer-Ion reduziert."
           en: "A particle **takes up** electrons. Here the copper ion is reduced."
-      - type: definition
-        term: { de: "Donator und Akzeptor", en: "Donor and acceptor" }
-        explanation:
-          de: "Der Donator gibt Elektronen ab, der Akzeptor nimmt sie auf. Der Donator heißt **Reduktionsmittel**, der Akzeptor **Oxidationsmittel**."
-          en: "The donor gives electrons away, the acceptor takes them. The donor is the **reducing agent**, the acceptor the **oxidising agent**."
-      - type: note
-        title: { de: Die Rollen drehen sich, en: The roles switch }
-        blocks:
-          - type: text
-            text:
-              de: "Bei Sauerstoff wurde der **Nehmer** oxidiert. Bei Elektronen wird der **Geber** oxidiert. Die Redoxreaktion braucht keinen Sauerstoff."
-              en: "With oxygen the **taker** was oxidised. With electrons the **giver** is oxidised. A redox reaction needs no oxygen."
       - type: table
         caption:
           { de: "Stoff: Metall in Salzlösung (nur gezeigt)", en: "Substance: metal in a salt solution (shown only)" }
@@ -208,6 +196,37 @@ blocks:
         text:
           de: "Ein Metall gibt Elektronen an die Ionen eines edleren Metalls ab, nicht an die eines unedleren. Die Redoxreihe gilt auch hier."
           en: "A metal gives electrons to the ions of a nobler metal, not to those of a less noble one. The redox series holds here too."
+      - type: definition
+        term: { de: "Donator und Akzeptor", en: "Donor and acceptor" }
+        explanation:
+          de: "Der Donator gibt Elektronen ab, der Akzeptor nimmt sie auf."
+          en: "The donor gives electrons away, the acceptor takes them."
+      - type: definition
+        term: { de: Reduktionsmittel, en: Reducing agent }
+        explanation:
+          de: "Der Donator. Er heißt so, weil er den anderen reduziert, und wird dabei selbst oxidiert."
+          en: "The donor. It is called this because it reduces the other, and is itself oxidised."
+      - type: definition
+        term: { de: Oxidationsmittel, en: Oxidising agent }
+        explanation:
+          de: "Der Akzeptor. Er heißt so, weil er den anderen oxidiert, und wird dabei selbst reduziert."
+          en: "The acceptor. It is called this because it oxidises the other, and is itself reduced."
+      - type: note
+        title: { de: Die Rollen drehen sich, en: The roles switch }
+        blocks:
+          - type: text
+            text:
+              de: "Bei Sauerstoff wurde der **Nehmer** oxidiert. Bei Elektronen wird der **Geber** oxidiert. Die Redoxreaktion braucht keinen Sauerstoff."
+              en: "With oxygen the **taker** was oxidised. With electrons the **giver** is oxidised. A redox reaction needs no oxygen."
+      - type: note
+        title: { de: "Beispiel: Elektronen abzählen", en: "Example: counting electrons" }
+        blocks:
+          - type: text
+            text:
+              de: "Zink steht in Silbernitrat-Lösung (Ag⁺). Ein Zink-Atom gibt 2 e⁻ ab, ein Ag⁺ nimmt nur 1 e⁻ auf. Deshalb braucht es **zwei** Silber-Ionen je Zink-Atom. Aus 5 Zink-Atomen folgen also 10 Silber-Atome. Abgegeben und aufgenommen müssen gleich viele Elektronen sein."
+              en: "Zinc stands in silver nitrate solution (Ag⁺). One zinc atom gives 2 e⁻, one Ag⁺ takes only 1 e⁻. So you need **two** silver ions for each zinc atom. 5 zinc atoms therefore give 10 silver atoms. As many electrons must be taken as are given."
+      - type: formula
+        formula: '\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}'
   - type: section
     id: uebung
     title: { de: Jetzt du, en: Your turn }
@@ -312,6 +331,13 @@ blocks:
         hint:
           de: "Erst: Wie viele Elektronen nehmen die {{n.name}}-Ionen auf? Dann: Wie viele gibt ein {{g.name}}-Atom ab?"
           en: "First: how many electrons do the {{n.name}} ions take? Then: how many does one {{g.name}} atom give?"
+        steps:
+          - de: "Elektronen je {{n.ion}}: {{n.z}}. Für {{k}} Atome werden {{k}} · {{n.z}} Elektronen aufgenommen."
+            en: "Electrons per {{n.ion}}: {{n.z}}. For {{k}} atoms, {{k}} · {{n.z}} electrons are taken."
+          - de: "Ein {{g.name}}-Atom gibt so viele Elektronen ab, wie die Ladung von {{g.ion}} sagt: {{g.z}}."
+            en: "One {{g.name}} atom gives as many electrons as the charge of {{g.ion}} says: {{g.z}}."
+          - de: "{{k}} · {{n.z}} : {{g.z}} = {{answer}}"
+            en: "{{k}} · {{n.z}} ÷ {{g.z}} = {{answer}}"
       - type: text
         text:
           de: "Du kannst jetzt Elektronen verfolgen. Als Nächstes schickst du sie durch einen Draht: So entsteht Strom."

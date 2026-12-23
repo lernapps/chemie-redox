@@ -101,14 +101,33 @@ blocks:
         text:
           de: "Reagiert ein Paar, dann bindet das freie Metall Sauerstoff **stärker** als das Metall im Oxid. So entsteht die **Redoxreihe**: Ein Metall nimmt den Oxiden aller Metalle rechts von ihm den Sauerstoff weg, links nicht."
           en: "If a pair reacts, the free metal binds oxygen **more strongly** than the metal in the oxide. This gives the **redox series** (activity series): a metal takes oxygen from the oxides of all metals to its right, not to its left."
+      - type: ordering
+        id: reihe-bauen
+        text:
+          de: "Bau den Anfang der Reihe selbst, mit der Tabelle oben. Ordne danach, wie stark sie Sauerstoff binden, das stärkste oben."
+          en: "Build part of the series yourself, using the table above. Order by how strongly they bind oxygen, strongest on top."
+        items:
+          - { de: Zink, en: Zinc }
+          - { de: Eisen, en: Iron }
+          - { de: Kupfer, en: Copper }
+        explanation:
+          de: "Das zeigen die beiden „ja“."
+          en: "The two “yes” rows show it."
+        hint:
+          de: "Bei „ja“ bindet das freie Metall stärker."
+          en: "“Yes” means the free metal binds more strongly."
+      - type: text
+        text:
+          de: "Die Plätze von Magnesium (ganz links) und Gold (ganz rechts) brauchen weitere Versuche."
+          en: "The places of magnesium (far left) and gold (far right) need further experiments."
       - type: figure
         image: images/redoxreihe.svg
         alt:
           de: "Sieben Kästchen in einer Reihe: Mg, Al, Zn, Fe, Cu, Ag, Au. Ein Pfeil mit O zeigt nach links."
           en: "Seven boxes in a row: Mg, Al, Zn, Fe, Cu, Ag, Au. An arrow marked O points to the left."
         caption:
-          de: "**Formel.** Der Sauerstoff wandert nach links. Links, durchgezogen: **unedel** (Magnesium, Aluminium, Zink, Eisen). Rechts, gestrichelt: **edel** (Kupfer, Silber, Gold)."
-          en: "**Formula.** Oxygen moves to the left. Left, solid: **base** metals (magnesium, aluminium, zinc, iron). Right, dashed: **noble** metals (copper, silver, gold)."
+          de: "**Stoff.** Der Sauerstoff wandert nach links. Links, durchgezogen: **unedel** (Magnesium, Aluminium, Zink, Eisen). Rechts, gestrichelt: **edel** (Kupfer, Silber, Gold)."
+          en: "**Substance.** Oxygen moves to the left. Left, solid: **base** metals (magnesium, aluminium, zinc, iron). Right, dashed: **noble** metals (copper, silver, gold)."
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
       - type: definition
@@ -124,8 +143,8 @@ blocks:
       - type: definition
         term: { de: Edles Metall, en: Noble metal }
         explanation:
-          de: "Ein Metall, das Sauerstoff nur schwach bindet. An der Luft reagiert Gold gar nicht, Kupfer erst beim Erhitzen deutlich. Edel und unedel vergleichen: Kupfer steht links vom noch edleren Silber."
-          en: "A metal that binds oxygen only weakly. In air gold does not react at all, copper clearly only when heated. Noble and base compare: copper is left of silver, which is nobler still."
+          de: "Ein Metall, das Sauerstoff nur schwach bindet. Edel ist ein Vergleich: Kupfer ist edler als Eisen, Silber noch edler."
+          en: "A metal that binds oxygen only weakly. Noble is a comparison: copper is nobler than iron, silver nobler still."
       - type: note
         title:
           {
@@ -142,6 +161,17 @@ blocks:
         text:
           de: "Bei welchen Paaren nimmt das Metall dem Oxid den Sauerstoff weg? Wähle alle."
           en: "In which pairs does the metal take oxygen from the oxide? Choose all."
+        material:
+          - type: figure
+            image: images/redoxreihe.svg
+            alt:
+              de: "Die Redoxreihe: Mg, Al, Zn, Fe, Cu, Ag, Au. Links unedel, rechts edel."
+              en: "The redox series: Mg, Al, Zn, Fe, Cu, Ag, Au. Base on the left, noble on the right."
+            caption:
+              de: "**Stoff.** Links unedel, rechts edel."
+              en: "**Substance.** Base on the left, noble on the right."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
         options:
           - text: { de: "Silber und Aluminiumoxid", en: "Silver and aluminium oxide" }
             correct: false
@@ -179,6 +209,10 @@ blocks:
         hint:
           de: "Such in jedem Paar beide Metalle in der Reihe. Das Oxid nennt sein Metall im Namen."
           en: "Find both metals of each pair in the series. The oxide names its metal."
+  - type: section
+    id: hochofen
+    title: { de: So gewinnt man Eisen, en: How iron is obtained }
+    blocks:
       - type: text
         text:
           de: "Eisen steckt in der Natur im **Erz**, meist als Eisenoxid. Im **Hochofen** kommen oben Erz und **Koks** hinein, unten heiße Luft. Aus dem Koks entsteht das Gas Kohlenstoffmonoxid (CO). Es nimmt dem Erz den Sauerstoff weg, und flüssiges **Roheisen** sammelt sich unten."
@@ -232,29 +266,6 @@ blocks:
     id: uebung
     title: { de: Jetzt du, en: Your turn }
     blocks:
-      - type: matching
-        id: hochofen-aufgaben
-        text:
-          de: "Hochofen: Ordne jedem Stoff zu, was er tut."
-          en: "Blast furnace: match each substance with what it does."
-        pairs:
-          - left: { de: Eisenoxid im Erz, en: Iron oxide in the ore }
-            right: { de: Gibt Sauerstoff ab und wird reduziert, en: Gives oxygen away and is reduced }
-          - left: { de: Koks, en: Coke }
-            right: { de: Liefert den Kohlenstoff für das Gas, en: Supplies the carbon for the gas }
-          - left: { de: Heiße Luft, en: Hot air }
-            right: { de: Liefert den Sauerstoff zum Verbrennen, en: Supplies the oxygen for burning }
-          - left: { de: Kohlenstoffmonoxid, en: Carbon monoxide }
-            right: { de: Nimmt dem Erz Sauerstoff weg und wird oxidiert, en: Takes oxygen from the ore and is oxidised }
-        distractors:
-          - { de: Gibt dem Eisen Sauerstoff und wird reduziert, en: Gives oxygen to the iron and is reduced }
-          - { de: "Wird selbst zu Eisen, weil es edel ist", en: "Turns into iron itself because it is noble" }
-        explanation:
-          de: "Das Kohlenstoffmonoxid nimmt dem Eisenoxid den Sauerstoff weg und wird zu Kohlenstoffdioxid."
-          en: "Carbon monoxide takes oxygen from the iron oxide and becomes carbon dioxide."
-        hint:
-          de: "Verfolge im Bild, woher jeder Stoff kommt und was aus ihm wird."
-          en: "In the picture, follow where each substance comes from and what becomes of it."
       - type: generated
         id: oxide-zaehlen
         given:
@@ -278,14 +289,101 @@ blocks:
             message:
               de: "Du hast die Oxide gezählt, bei denen nichts passiert, oder die Reihe falsch herum gelesen. Links nimmt rechts den Sauerstoff weg."
               en: "You counted the oxides where nothing happens, or read the series backwards. Left takes oxygen from right."
+          - value: "min(1, max(0, a.rang - m.rang)) + min(1, max(0, b.rang - m.rang)) + min(1, max(0, c.rang - m.rang)) + 1"
+            message:
+              de: "Eines zu viel: Prüfe jedes Oxid einzeln."
+              en: "One too many: check each oxide on its own."
+          - value: "min(1, max(0, a.rang - m.rang)) + min(1, max(0, b.rang - m.rang)) + min(1, max(0, c.rang - m.rang)) - 1"
+            message:
+              de: "Eines fehlt: Prüfe jedes Oxid einzeln."
+              en: "One is missing: check each oxide on its own."
         hint:
           de: "Prüfe jedes Oxid einzeln: Steht {{m.name}} in der Redoxreihe links vom Metall im Oxid?"
           en: "Check each oxide on its own: is {{m.name}} left of the metal in the oxide in the redox series?"
-      - type: ordering
-        id: chrom-einordnen
+        steps:
+          - de: "Vergleiche {{m.symbol}} mit {{a.symbol}}, {{b.symbol}}, {{c.symbol}}."
+            en: "Compare {{m.symbol}} with {{a.symbol}}, {{b.symbol}}, {{c.symbol}}."
+          - de: "Metalle rechts von {{m.symbol}}: {{answer}}."
+            en: "Metals right of {{m.symbol}}: {{answer}}."
+      - type: multiple-choice
+        id: edel-oder-unedel
         text:
-          de: "Neu dabei ist Chrom. Zwei Versuche: Aluminium nimmt Chromoxid den Sauerstoff weg. Chrom nimmt Eisenoxid den Sauerstoff weg. Ordne von unedel (oben) nach edel (unten)."
-          en: "Chromium is new. Two experiments: aluminium takes oxygen from chromium oxide. Chromium takes oxygen from iron oxide. Order from base (top) to noble (bottom)."
+          de: "Edel oder unedel? Welche Aussagen stimmen? Wähle alle."
+          en: "Noble or base? Which statements are true? Choose all."
+        options:
+          - text:
+              de: "Aluminium ist edel, weil Alufolie an der Luft nicht zerfressen wird."
+              en: "Aluminium is noble, because aluminium foil is not eaten away in air."
+            correct: false
+            info:
+              de: "Such Aluminium in der Reihe."
+              en: "Find aluminium in the series."
+          - text:
+              de: "Ein Metall, das Zinkoxid den Sauerstoff wegnimmt, ist unedel."
+              en: "A metal that takes oxygen from zinc oxide is a base metal."
+            correct: true
+            info:
+              de: "Links von Zink stehen nur unedle Metalle."
+              en: "Only base metals are left of zinc."
+          - text:
+              de: "Silber ist unedel, weil Silberoxid schon beim Erhitzen Sauerstoff abgibt."
+              en: "Silver is a base metal, because silver oxide gives off oxygen just by heating."
+            correct: false
+            info:
+              de: "Wie stark bindet Silber also?"
+              en: "So how strongly does silver bind it?"
+          - text:
+              de: "Ein Metall, das Eisenoxid den Sauerstoff nicht wegnimmt, kann edel sein."
+              en: "A metal that does not take oxygen from iron oxide may be noble."
+            correct: true
+            info:
+              de: "Beispiel: Kupfer."
+              en: "Example: copper."
+        explanation:
+          de: "Eine Schutzschicht macht nicht edel."
+          en: "A protective layer does not make a metal noble."
+        hint:
+          de: "Der Platz in der Reihe zählt."
+          en: "The place in the series counts."
+      - type: matching
+        id: hochofen-aufgaben
+        text:
+          de: "Hochofen: Ordne jedem Stoff zu, was er tut."
+          en: "Blast furnace: match each substance with what it does."
+        pairs:
+          - left: { de: Eisenoxid im Erz, en: Iron oxide in the ore }
+            right: { de: Gibt Sauerstoff ab und wird reduziert, en: Gives oxygen away and is reduced }
+          - left: { de: Koks, en: Coke }
+            right: { de: Liefert den Kohlenstoff für das Gas, en: Supplies the carbon for the gas }
+          - left: { de: Heiße Luft, en: Hot air }
+            right: { de: Liefert den Sauerstoff zum Verbrennen, en: Supplies the oxygen for burning }
+          - left: { de: Kohlenstoffmonoxid, en: Carbon monoxide }
+            right: { de: Nimmt dem Erz Sauerstoff weg und wird oxidiert, en: Takes oxygen from the ore and is oxidised }
+        distractors:
+          - { de: Gibt dem Eisen Sauerstoff und wird reduziert, en: Gives oxygen to the iron and is reduced }
+          - { de: "Wird selbst zu Eisen, weil es edel ist", en: "Turns into iron itself because it is noble" }
+        explanation:
+          de: "Das Kohlenstoffmonoxid nimmt dem Eisenoxid den Sauerstoff weg und wird zu Kohlenstoffdioxid."
+          en: "Carbon monoxide takes oxygen from the iron oxide and becomes carbon dioxide."
+        hint:
+          de: "Verfolge im Bild, woher jeder Stoff kommt und was aus ihm wird."
+          en: "In the picture, follow where each substance comes from and what becomes of it."
+      - type: ordering
+        id: wo-steht-chrom
+        text:
+          de: "Neu dabei ist Chrom. Zwei Versuche: Aluminium nimmt Chromoxid den Sauerstoff weg. Chrom nimmt Eisenoxid den Sauerstoff weg. Ordne von unedel (oben, im Bild der Reihe links) nach edel (unten)."
+          en: "Chromium is new. Two experiments: aluminium takes oxygen from chromium oxide. Chromium takes oxygen from iron oxide. Order from base (top, on the left in the picture) to noble (bottom)."
+        material:
+          - type: figure
+            image: images/redoxreihe.svg
+            alt:
+              de: "Die Reihe ohne Chrom: Mg, Al, Zn, Fe, Cu, Ag, Au. Links unedel, rechts edel."
+              en: "The series without chromium: Mg, Al, Zn, Fe, Cu, Ag, Au. Base on the left, noble on the right."
+            caption:
+              de: "**Stoff.** Links unedel, rechts edel."
+              en: "**Substance.** Base on the left, noble on the right."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
         items:
           - { de: Aluminium, en: Aluminium }
           - { de: Chrom, en: Chromium }

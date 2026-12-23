@@ -26,9 +26,10 @@ Keine Klassenstufe in Titel, Texten, README oder Katalog.
 | elektronen | erklären, wie im galvanischen Element chemische Energie in elektrische umgewandelt wird | galvanisches-element | `elektronen/galvanisches-element` | labelled-figure, ordering, single-choice, multiple-choice |
 | elektronen | die Elektrolyse einer Salzlösung oder -schmelze als erzwungene Redoxreaktion beschreiben | elektrolyse | `elektronen/elektrolyse` | matching, generated, true-false, single-choice |
 
-- `sauerstoff/edle-und-unedle-metalle`: `wer-gewinnt`, `welche-paare`, `hochofen-aufgaben`, `oxide-zaehlen`
-  (`generated`), `chrom-einordnen` (leicht nach schwer, Nachtrag 3). Aufbau: Thermit (Bild, nur zeigen), Ergebnistabelle, Redoxreihe, Hochofen (eigene
-  SVG), Rückblick. Kein C-02: es hat keinen Tiegel.
+- `sauerstoff/edle-und-unedle-metalle`: `wer-gewinnt`, `reihe-bauen` (in `deutung`, vor dem Bild der Reihe),
+  `welche-paare`, `oxide-zaehlen` (`generated`), `edel-oder-unedel`, `hochofen-aufgaben`, `wo-steht-chrom` (leicht nach
+  schwer, Nachtrag 3). Aufbau: Thermit (Bild, nur zeigen), Ergebnistabelle, Redoxreihe, eigener Abschnitt `hochofen`
+  (eigene SVG), Übungen, Rückblick. Kein C-02: es hat keinen Tiegel.
 - Selbsteinschätzung: `selfAssessment` in `<kapitel>/chapter.yaml`, 3 Übungen je Seite (Kapitel 1 steht).
 
 Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauende Session und trägt sie hier nach.
@@ -119,6 +120,14 @@ Seite anlegen, Seite in `pages` listen, Kapitel in `src/app.yaml`, 1 bis 3 Übun
 nachführen. 6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`. 7. Commit.
 
 ## Rules learned from mistakes
+
+Aus der Lernprüfung (`.vibe/lernpruefung.md`):
+
+- Was eine Aufgabe zu rechnen verlangt, macht die Seite vorher mit einem Beispiel vor; Generatoren haben `steps`.
+- Generator-Daten nur mit bekannten Stoffen; die 30-%-Grenze über die Art der Frage halten, nicht über Exoten.
+- Seiten-, Abschnittstitel und `description` nennen die Antwort der Einstiegsaufgabe nicht.
+- `ordering`: Die Startfolge hängt an der id (`mixed`); im Browser ansehen, ob sie die Aufgabe schon halb löst.
+- Selbsteinschätzung: Aufgaben bringen mit, was sie brauchen (`material`).
 
 - Richtige Optionen stehen app-weit an wechselnden Stellen (auch erste und letzte), nie in einem Muster wie 2-4-6.
 - Jede Recap-Seite setzt `recapTitles`, sonst zeigt die Plattform die ids als Linktext.

@@ -71,7 +71,7 @@ const seiten = computed(() =>
         <svg v-if="draht" viewBox="0 0 80 40" aria-hidden="true">
           <path d="M4 38 V8 H76 V34 M69 26 L76 36 L83 26" />
         </svg>
-        <svg v-else viewBox="0 0 80 20" aria-hidden="true">
+        <svg v-else viewBox="0 0 80 20" aria-hidden="true" :class="{ 'uebergabe-verdeckt': zeit === 0 }">
           <path d="M2 10 H76 M66 2 L77 10 L66 18" />
         </svg>
         <span v-if="draht" class="uebergabe-drahtwort">{{ draht }}</span>
@@ -237,6 +237,9 @@ const seiten = computed(() =>
   fill: none;
   stroke: var(--page-muted);
   stroke-width: 2;
+}
+.uebergabe-weg svg.uebergabe-verdeckt {
+  visibility: hidden;
 }
 .uebergabe-weg.uebergabe-aktiv svg {
   stroke: var(--page-text);

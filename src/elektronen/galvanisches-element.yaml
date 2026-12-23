@@ -14,8 +14,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Jemand steckt ein Zinkblech und ein Kupferblech in eine Zitrone und verbindet beide mit einem **Voltmeter**, einem Messgerät für Spannung (in Volt, V). Am Ende dieser Seite kannst du erklären, woher die Spannung kommt."
-          en: "Someone pushes a zinc sheet and a copper sheet into a lemon and connects both to a **voltmeter**, a device that measures voltage (in volts, V). By the end of this page you can explain where the voltage comes from."
+          de: "Jemand steckt ein Zinkblech und ein Kupferblech in eine Zitrone und verbindet beide mit einem **Voltmeter**, einem Messgerät für Spannung (in Volt, V). Seine Anschlüsse heißen **Pole**. Am Ende dieser Seite kannst du erklären, woher die Spannung kommt."
+          en: "Someone pushes a zinc sheet and a copper sheet into a lemon and connects both to a **voltmeter**, a device that measures voltage (in volts, V). Its connections are called **terminals**. By the end of this page you can explain where the voltage comes from."
       - type: single-choice
         id: zitrone-vermuten
         text:
@@ -78,8 +78,8 @@ blocks:
           en: "Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up: at it, something from the juice takes the electrons. Which particle that is stays open here."
       - type: text
         text:
-          de: "Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Eine poröse Trennwand, das **Diaphragma**, lässt Ionen durch. Jede Seite heißt **Halbzelle**."
-          en: "In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate solution, copper in copper sulfate solution. A porous wall, the **diaphragm**, lets ions pass. Each side is called a **half-cell**."
+          de: "Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Eine poröse Trennwand (mit feinen Löchern), das **Diaphragma**, lässt Ionen durch. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode)."
+          en: "In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate solution, copper in copper sulfate solution. A porous wall (with very fine holes), the **diaphragm**, lets ions pass. Each side is called a **half-cell**. Here zinc is the negative terminal (anode), copper the positive one (cathode)."
       - type: single-choice
         id: wer-wandert-im-daniell
         text:
@@ -125,8 +125,8 @@ blocks:
             motor: { de: Motor, en: motor }
             zink: { de: Zink, en: Zinc }
             kupfer: { de: Kupfer, en: Copper }
-            zinkloesung: { de: Zinksulfat-Lösung, en: zinc sulfate }
-            kupferloesung: { de: Kupfersulfat-Lösung, en: copper sulfate }
+            zinkloesung: { de: Zinksulfat-Lösung, en: zinc sulfate solution }
+            kupferloesung: { de: Kupfersulfat-Lösung, en: copper sulfate solution }
             trennwand: { de: Diaphragma, en: diaphragm }
             anode: { de: Anode (−), en: anode (−) }
             kathode: { de: Kathode (+), en: cathode (+) }
@@ -304,5 +304,5 @@ blocks:
           en: "First think: which metal is less noble and gives electrons? What then happens to the ions in its solution?"
       - type: text
         text:
-          de: "Jetzt läuft die Reaktion von selbst und liefert Strom. Geht es auch andersherum, Strom hineinstecken?"
-          en: "Here the reaction runs by itself and delivers current. Does it also work the other way, putting current in?"
+          de: "Jetzt läuft die Reaktion von selbst und liefert Strom. Geht die Reaktion auch andersherum?"
+          en: "Here the reaction runs by itself and delivers current. Can the reaction also go the other way?"

@@ -1,67 +1,110 @@
-# Schmelzen zum Rechnen: z Elektronen je Metall-Ion, e Elektronen je Molekül am Pluspol. Nur Chloride, ein Bromid und
-# Aluminiumoxid (in Kryolith gelöst); andere Oxide werden so nicht elektrolysiert.
-# Die Reihenfolge ist gemischt: So trifft über die 67 Test-Seeds kein Rechenmuster öfter als in 30 %.
+# Schmelzen zum Rechnen: z Elektronen je Metall-Ion, e Elektronen je gesuchtem Teilchen am Pluspol.
+# Nur bekannte Salze und Aluminiumoxid (in Kryolith gelöst). Bei Aluminiumoxid wird nach O²⁻-Ionen gefragt, nicht nach
+# O₂: Der Sauerstoff reagiert am Graphit weiter. Kein Verhältnis z:e kommt öfter als in 30 % vor (Test).
 - {
     z: 1,
     e: 2,
     ionen: "K⁺, Br⁻",
-    name: { de: Kaliumbromid, en: potassium bromide },
+    name: { de: "Kaliumbromid", en: "potassium bromide" },
     metall: { de: Kalium, en: potassium },
-    gas: Br₂,
+    frage:
+      { de: "Wie viele Br₂-Moleküle entstehen am Pluspol?", en: "How many Br₂ molecules form at the positive one?" },
+    abgabe:
+      {
+        de: "Für ein Br₂ geben zwei Br⁻ zusammen 2 Elektronen ab",
+        en: "for one Br₂, two Br⁻ give 2 electrons together",
+      },
   }
 - {
     z: 3,
-    e: 4,
+    e: 2,
     ionen: "Al³⁺, O²⁻",
-    name: { de: Aluminiumoxid, en: aluminium oxide },
+    name: { de: "Aluminiumoxid", en: "aluminium oxide" },
     metall: { de: Aluminium, en: aluminium },
-    gas: O₂,
+    frage:
+      {
+        de: "Wie viele O²⁻-Ionen geben dafür am Pluspol Elektronen ab?",
+        en: "How many O²⁻ ions give away electrons for this at the positive one?",
+      },
+    abgabe: { de: "Jedes O²⁻ gibt 2 Elektronen ab", en: "each O²⁻ gives 2 electrons" },
   }
 - {
     z: 2,
     e: 2,
     ionen: "Mg²⁺, Cl⁻",
-    name: { de: Magnesiumchlorid, en: magnesium chloride },
+    name: { de: "Magnesiumchlorid", en: "magnesium chloride" },
     metall: { de: Magnesium, en: magnesium },
-    gas: Cl₂,
-  }
-- {
-    z: 3,
-    e: 2,
-    ionen: "La³⁺, Cl⁻",
-    name: { de: Lanthanchlorid, en: lanthanum chloride },
-    metall: { de: Lanthan, en: lanthanum },
-    gas: Cl₂,
-  }
-- {
-    z: 3,
-    e: 4,
-    ionen: "Al³⁺, O²⁻",
-    name: { de: Aluminiumoxid, en: aluminium oxide },
-    metall: { de: Aluminium, en: aluminium },
-    gas: O₂,
+    frage:
+      { de: "Wie viele Cl₂-Moleküle entstehen am Pluspol?", en: "How many Cl₂ molecules form at the positive one?" },
+    abgabe:
+      {
+        de: "Für ein Cl₂ geben zwei Cl⁻ zusammen 2 Elektronen ab",
+        en: "for one Cl₂, two Cl⁻ give 2 electrons together",
+      },
   }
 - {
     z: 2,
-    e: 2,
+    e: 1,
     ionen: "Ca²⁺, Cl⁻",
-    name: { de: Calciumchlorid, en: calcium chloride },
+    name: { de: "Calciumchlorid", en: "calcium chloride" },
     metall: { de: Calcium, en: calcium },
-    gas: Cl₂,
+    frage:
+      {
+        de: "Wie viele Cl⁻-Ionen geben dafür am Pluspol Elektronen ab?",
+        en: "How many Cl⁻ ions give away electrons for this at the positive one?",
+      },
+    abgabe: { de: "Jedes Cl⁻ gibt 1 Elektron ab", en: "each Cl⁻ gives 1 electron" },
+  }
+- {
+    z: 3,
+    e: 2,
+    ionen: "Al³⁺, O²⁻",
+    name: { de: "Aluminiumoxid", en: "aluminium oxide" },
+    metall: { de: Aluminium, en: aluminium },
+    frage:
+      {
+        de: "Wie viele O²⁻-Ionen geben dafür am Pluspol Elektronen ab?",
+        en: "How many O²⁻ ions give away electrons for this at the positive one?",
+      },
+    abgabe: { de: "Jedes O²⁻ gibt 2 Elektronen ab", en: "each O²⁻ gives 2 electrons" },
+  }
+- {
+    z: 1,
+    e: 1,
+    ionen: "Na⁺, Cl⁻",
+    name: { de: "Kochsalz (Natriumchlorid)", en: "sodium chloride (table salt)" },
+    metall: { de: Natrium, en: sodium },
+    frage:
+      {
+        de: "Wie viele Cl⁻-Ionen geben dafür am Pluspol Elektronen ab?",
+        en: "How many Cl⁻ ions give away electrons for this at the positive one?",
+      },
+    abgabe: { de: "Jedes Cl⁻ gibt 1 Elektron ab", en: "each Cl⁻ gives 1 electron" },
   }
 - {
     z: 1,
     e: 2,
     ionen: "Na⁺, Cl⁻",
-    name: { de: Natriumchlorid, en: sodium chloride },
+    name: { de: "Kochsalz (Natriumchlorid)", en: "sodium chloride (table salt)" },
     metall: { de: Natrium, en: sodium },
-    gas: Cl₂,
+    frage:
+      { de: "Wie viele Cl₂-Moleküle entstehen am Pluspol?", en: "How many Cl₂ molecules form at the positive one?" },
+    abgabe:
+      {
+        de: "Für ein Cl₂ geben zwei Cl⁻ zusammen 2 Elektronen ab",
+        en: "for one Cl₂, two Cl⁻ give 2 electrons together",
+      },
   }
 - {
-    z: 3,
-    e: 2,
-    ionen: "Ce³⁺, Cl⁻",
-    name: { de: Cerchlorid, en: cerium chloride },
-    metall: { de: Cer, en: cerium },
-    gas: Cl₂,
+    z: 2,
+    e: 1,
+    ionen: "Mg²⁺, Cl⁻",
+    name: { de: "Magnesiumchlorid", en: "magnesium chloride" },
+    metall: { de: Magnesium, en: magnesium },
+    frage:
+      {
+        de: "Wie viele Cl⁻-Ionen geben dafür am Pluspol Elektronen ab?",
+        en: "How many Cl⁻ ions give away electrons for this at the positive one?",
+      },
+    abgabe: { de: "Jedes Cl⁻ gibt 1 Elektron ab", en: "each Cl⁻ gives 1 electron" },
   }

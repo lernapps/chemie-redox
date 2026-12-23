@@ -462,8 +462,8 @@ blocks:
               de: "Es gibt sein O ab."
               en: "It gives its O away."
         explanation:
-          de: "Auch Stoffe ohne „Oxid“ im Namen."
-          en: "Even without “oxide” in the name."
+          de: "Auch ein Stoff ohne „Oxid“ im Namen kann Sauerstoff abgeben."
+          en: "A substance without “oxide” in its name can give oxygen away too."
         hint:
           de: "Welcher Ausgangsstoff enthält überhaupt ein O?"
           en: "First find which reactant contains an O at all."
