@@ -18,6 +18,13 @@ const imDokument = (a: Schranke, b: Schranke): number =>
 const ersteGeschlossene = (): Schranke | undefined =>
   [...schranken].sort(imDokument).find((schranke) => !schranke.offen.value);
 
+/** Nie zweimal derselbe Text untereinander: Der zweite Knopf nennt den Abschnitt, in dem er steht. */
+function beschriftung(doc: Document, schranke: Schranke, ziel: HTMLElement): string {
+  const titel = ziel.closest("section")?.querySelector("h2, h3")?.textContent?.trim();
+  if (!titel) return schranke.knopf;
+  return doc.documentElement.lang.startsWith("en") ? `Open “${titel}”` : `„${titel}“ öffnen`;
+}
+
 function hinweis(doc: Document, schranke: Schranke, ziel: HTMLElement): HTMLElement {
   const absatz = doc.createElement("p");
   absatz.className = HINWEIS;
@@ -28,7 +35,7 @@ function hinweis(doc: Document, schranke: Schranke, ziel: HTMLElement): HTMLElem
   }
   const knopf = doc.createElement("button");
   knopf.type = "button";
-  knopf.textContent = schranke.knopf;
+  knopf.textContent = beschriftung(doc, schranke, ziel);
   knopf.addEventListener("click", () => {
     schranke.offen.value = true;
     // Der Knopf hier verschwindet: Der Fokus geht an die Stelle, an der er stand.

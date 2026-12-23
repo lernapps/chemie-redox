@@ -11,13 +11,13 @@ blocks:
   - type: section
     id: einstieg
     title:
-      de: Schwarz rein, Rot raus
-      en: Black in, red out
+      de: Ein schwarzes Pulver
+      en: A black powder
     blocks:
       - type: text
         text:
-          de: "In vielen Stromkabeln steckt das Metall Kupfer. Stell dir vor, du brauchst Kupfer, hast aber nur schwarzes Pulver. Das Pulver heißt **Kupferoxid**: Kupfer, verbunden mit Sauerstoff. Im Chemieraum siehst du einer Lehrkraft zu. Sie mischt graues Eisenpulver dazu und erhitzt beides. Danach ist rotes Kupfer da.\n\nAm Ende dieser Seite kannst du sagen, welcher Stoff Sauerstoff abgibt und welcher ihn aufnimmt."
-          en: "Many electric cables contain the metal copper. Imagine you need copper, but you only have black powder. The powder is called **copper oxide**: copper joined with oxygen. You watch a teacher in the chemistry room. The teacher mixes in grey iron powder and heats both. Afterwards there is red copper.\n\nBy the end of this page you can say which substance gives oxygen away and which one takes it."
+          de: "In Stromkabeln steckt Kupfer. Stell dir vor, du hast nur ein schwarzes Pulver: **Kupferoxid**. Das ist Kupfer, verbunden mit Sauerstoff. Eine Lehrkraft erhitzt es mit Eisenpulver. Wo bleibt der Sauerstoff?\n\nAm Ende dieser Seite kannst du sagen, welcher Stoff Sauerstoff abgibt und welcher ihn aufnimmt."
+          en: "Electric cables contain copper. Imagine you only have a black powder: **copper oxide**. That is copper joined with oxygen. A teacher heats it with iron powder. Where does the oxygen go?\n\nBy the end of this page you can say which substance gives oxygen away and which one takes it."
       - type: vue-component
         component: VermutungAnzeige
         props:
@@ -192,13 +192,13 @@ blocks:
             hilft dir. Dann schalte im Bild die drei Zeitpunkte durch und verfolge das O-Atom.
 
 
-            Das Bild ist ein Modell: CuO steht für ein Kupfer-Atom mit einem Sauerstoff-Atom. In echt bilden sehr viele
+            Das Bild ist ein Modell, stark vereinfacht: CuO steht für ein Kupfer-Atom mit einem Sauerstoff-Atom. In echt bilden sehr viele
             davon zusammen den festen Stoff. Die zwei Ränder halten nur die Kupfer-Seite und die Eisen-Seite auseinander."
           en: "Decide first: which reactant gives oxygen away, which one takes it? The table above helps you. Then step
             through the three moments in the picture and follow the O atom.
 
 
-            The picture is a model: CuO stands for one copper atom with one oxygen atom. In reality very many of them
+            The picture is a model, greatly simplified: CuO stands for one copper atom with one oxygen atom. In reality very many of them
             make up the solid together. The two borders only tell the copper side and the iron side apart."
       - type: vue-component
         component: UebergabeAnzeige
@@ -513,8 +513,8 @@ blocks:
       - type: matching
         id: teilvorgaenge
         text:
-          de: "Zwei Reaktionen. A: ZnO + Mg → MgO + Zn. B: Fe₂O₃ + 2 Al → Al₂O₃ + 2 Fe (Zn ist Zink, Al ist Aluminium). Was passiert bei welchem Vorgang?"
-          en: "Two reactions. A: ZnO + Mg → MgO + Zn. B: Fe₂O₃ + 2 Al → Al₂O₃ + 2 Fe (Zn is zinc, Al is aluminium). What happens in which process?"
+          de: "Zwei Reaktionen. A: ZnO + Mg → MgO + Zn. B: PbO + H₂ → Pb + H₂O (Zn ist Zink, Pb ist Blei, H₂ ist Wasserstoff). Was passiert bei welchem Vorgang?"
+          en: "Two reactions. A: ZnO + Mg → MgO + Zn. B: PbO + H₂ → Pb + H₂O (Zn is zinc, Pb is lead, H₂ is hydrogen). What happens in which process?"
         pairs:
           - left:
               de: "Oxidation in Reaktion A"
@@ -532,19 +532,19 @@ blocks:
               de: "Oxidation in Reaktion B"
               en: "Oxidation in reaction B"
             right:
-              de: "Aus Al wird Al₂O₃"
-              en: "Al turns into Al₂O₃"
+              de: "Aus H₂ wird H₂O"
+              en: "H₂ turns into H₂O"
           - left:
               de: "Reduktion in Reaktion B"
               en: "Reduction in reaction B"
             right:
-              de: "Aus Fe₂O₃ wird Fe"
-              en: "Fe₂O₃ turns into Fe"
+              de: "Aus PbO wird Pb"
+              en: "PbO turns into Pb"
         distractors:
           - de: "Aus MgO wird Mg"
             en: "MgO turns into Mg"
-          - de: "Aus Fe wird Fe₂O₃"
-            en: "Fe turns into Fe₂O₃"
+          - de: "Aus H₂O wird H₂"
+            en: "H₂O turns into H₂"
         explanation:
           de: "Oxidation: Sauerstoff kommt dazu. Reduktion: er geht weg."
           en: "Oxidation: oxygen is added. Reduction: it is removed."

@@ -135,7 +135,7 @@ nicht vor.
 
 Adressen und was sie belegen: Abschnitt „Recherche“ im Plan (Lehrpläne, Wikibooks, Serlo, lernhelfer, chemie.de,
 Seilnacht, Uni Bayreuth). Nur Fakten, keine Sätze. Vor dem Schreiben noch offen, siehe „Ungeprüft“ dort: Gefahren der Stoffe,
-`stoffe.yaml`, Was am Kupfer der Zitronenbatterie Elektronen aufnimmt (nicht benennen), Zusammensetzung des Eisenoxids.
+`stoffe.yaml`, Zusammensetzung des Eisenoxids. Zitronenbatterie, Reaktion am Kupfer: siehe unten.
 
 ## Adding a chapter or round
 
@@ -168,8 +168,13 @@ Aus der Lernprüfung (`.vibe/lernpruefung.md`):
 - Haltepunkte nur mit der Antwort des Genehmigers abhaken; ein Zitat aus dem Auftrag ist keine Antwort (Gerüst).
 - „Geprüft“ und „gelesen“ nur für Geöffnetes; alles andere heißt ungeprüft (Gerüst).
 - Thermit und Versuche mit Gefahrstoffen nur zeigen: keine Mengen, keine Anleitung (Regeln §5).
-- Zitronenbatterie: Zink gibt Elektronen ab. Kupfer wird nicht verbraucht; an ihm nimmt etwas aus dem Saft Elektronen
-  auf. Die Zitrone leitet. „Die Metalle liefern“ ist falsch.
+- Zitronenbatterie: Zink gibt Elektronen ab. Kupfer wird nicht verbraucht; an ihm nehmen Oxonium-Ionen die Elektronen
+  auf (2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O, Vorgabe des Auftraggebers). Die Zitrone liefert die leitende Flüssigkeit, nicht die
+  Energie. „Die Metalle liefern“ ist falsch. Die Quellen sind sich nicht einig: Ohne Last (Voltmeter) reagiert dort
+  wohl vor allem Luftsauerstoff (`.vibe/reviews/einstiege.md`); die Seite sagt nicht, dass er unbeteiligt ist.
+- Ein Einstieg nennt nicht, was der Versuch erst zeigt, auch nicht im Titel des Abschnitts.
+- Übungen nehmen keine Reaktion vorweg, die eine spätere Seite zeigt (Thermit).
+- Der zweite Knopf einer Schranke heißt nach seinem Abschnitt (`Schranke.ts`): nie zwei gleiche Knöpfe untereinander.
 - Eine einzelne Zitrone bringt keine gewöhnliche Lampe oder LED zum Leuchten: Spannung mit dem Voltmeter messen.
 - Elektrolyse von Zinkiodid und Versuche mit Kupfersulfat nur zeigen, ohne Mengen.
 

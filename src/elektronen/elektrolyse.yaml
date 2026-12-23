@@ -14,8 +14,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Viele Dachrinnen sind aus dem Metall Zink. Im Chemieraum ist aus Zink und Iod von selbst ein Salz geworden. Das **Zinkiodid** ist in Wasser gelöst, vom Metall ist nichts zu sehen. Du willst das Zink wieder verwenden.\n\nAm Ende dieser Seite kannst du sagen, wie man die Reaktion umkehrt."
-          en: "Many roof gutters are made of the metal zinc. In the chemistry room, zinc and iodine have turned into a salt by themselves. This **zinc iodide** is dissolved in water, and no metal is in sight. You want to use the zinc again.\n\nBy the end of this page you can say how the reaction is reversed."
+          de: "Viele Dachrinnen sind aus dem Metall Zink. Aus Zink und **Iod**, einem dunklen, festen Stoff, ist von selbst ein Salz geworden. Das **Zinkiodid** ist in Wasser gelöst, vom Metall ist nichts zu sehen. Du willst das Zink wieder verwenden.\n\nAm Ende dieser Seite kannst du sagen, wie man die Reaktion umkehrt."
+          en: "Many roof gutters are made of the metal zinc. Zinc and **iodine**, a dark solid, have turned into a salt by themselves. This **zinc iodide** is dissolved in water, and no metal is in sight. You want to use the zinc again.\n\nBy the end of this page you can say how the reaction is reversed."
       - type: vue-component
         component: VermutungAnzeige
         props:

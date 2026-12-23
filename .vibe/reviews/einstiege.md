@@ -55,3 +55,36 @@ Erste Sätze, deutsch. Englisch ist entsprechend geändert. Wiederholungsseiten 
 - Im galvanischen Element stehen Zitronenbild, „Spannung“ und „Elektrolyt“ schon vor dem ersten Knopf. Sie nennen keine
   Reaktion.
 - Nicht geprüft: erneutes Lesen durch einen Neuling.
+
+## Zweite Runde (sieben Punkte, de und en)
+
+1. Galvanisches Element: Am Kupfer steht jetzt das Teilchen (Oxonium-Ionen, Gleichung), Oxonium-Ion erklärt und im
+   Glossar. „Was, bleibt offen“ entfällt. Andere Stellen mit „etwas aus dem Saft“ gab es in der App nicht; Leitfaden
+   angeglichen.
+2. Oxidation und Reduktion: neuer Einstieg im vorgegebenen Wortlaut. Der Abschnittstitel „Schwarz rein, Rot raus“
+   verriet das Ergebnis und heißt jetzt „Ein schwarzes Pulver“.
+3. Startseite (`intro`): neuer Wortlaut. Offen: Sie steht auch als „Worum geht es?“ über dem ersten Einstieg und sagt
+   dort, dass man Kupfer aus schwarzem Pulver gewinnt. Die Vermutung (wer nimmt den Sauerstoff?) verrät sie nicht.
+4. `teilvorgaenge`, Reaktion B: PbO + H₂ → Pb + H₂O statt Fe₂O₃ + 2 Al.
+5. CuO-Modell: „stark vereinfacht“ ergänzt.
+6. Gleiche Knöpfe: Auf allen fünf Seiten standen hinter jeder Schranke gleiche Knöpfe. Die weiteren heißen jetzt nach
+   ihrem Abschnitt („„Das siehst du“ öffnen“).
+7. Elektrolyse: Iod erklärt („einem dunklen, festen Stoff“), ohne „Im Chemieraum“.
+
+Damit die Seite „Das galvanische Element“ unter 350 Wörtern bleibt, sind dort einige Sätze gekürzt.
+
+Geprüft bei 360×800, de und en: Vor dem Knopf steht nichts von Oxonium; die Knöpfe sind verschieden.
+
+### Quellen zu 1 (Reaktion am Kupfer)
+
+- Geöffnet: J. Goodisman, Observations on Lemon Cells, J. Chem. Educ. 78 (2001) 516, freie Fassung Syracuse University
+  (surface.syr.edu/che/2; gelesen als Kopie unter files.backyardbrains.com): H⁺ wird reduziert, nicht O₂ (Spannung nahe
+  1 V, Gasblasen beim Betrieb).
+- Geöffnet: Uni Göttingen, Unterrichtsmaterialien, exp_neu.php?id=2026: Wasserstoff-Ionen; Luftsauerstoff nicht erwähnt.
+  Dort, material/11-12/V11-289.pdf: „das Zink oxidiert und der Luftsauerstoff reduziert“.
+- Geöffnet (Zusammenfassung des Abrufs): comsol.com, Modell der Zitronenbatterie: in Ruhe Sauerstoffreduktion, unter
+  Last Wasserstoff, sobald der Sauerstoff verbraucht ist.
+- Nicht offen: CHEMKON 2013 (doi 10.1002/ckon.201310199, HTTP 403); nur Suchtreffer: Hauptreaktion am Kupfer sei die
+  Sauerstoffreduktion. „Nochmal Zitronenbatterie“ (pedocs, 2018): Abruf gescheitert (503, Verbindungsabbruch).
+- Folge: Der Wortlaut ist das übliche Schulmodell. Für die Messung mit dem Voltmeter (fast kein Strom) ist er
+  umstritten: Dort reagiert wohl vor allem Luftsauerstoff. Vor der Veröffentlichung fachlich entscheiden.

@@ -140,6 +140,8 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
   - Nicht geöffnet, nur Suchtreffer: Peper-Bienzeisler u. a., CHEMKON 2013 (doi 10.1002/ckon.201310199), und Rosenberg
     u. a. 2018 (pedocs, „Connection reset by peer“, „HTTP 503“): vor allem Sauerstoff aus der Luft.
   - Das Blatt der Uni Bayreuth (geöffnet) lässt mit einer Zitrone eine Lampe leuchten; wird nicht übernommen (Auflage 4).
+- Nachtrag: Die Seite benennt jetzt Oxonium-Ionen (Vorgabe des Auftraggebers). Quellenlage mit Widerspruch zum
+  Luftsauerstoff: `.vibe/reviews/einstiege.md`, „Zweite Runde“.
 - Spektrum-Lexikon „Daniell-Element“: „HTTP Error 403: Forbidden“; nicht genutzt.
 - Ob bei CuO + Fe reines FeO entsteht (vermutlich Gemisch von Eisenoxiden): nicht belegt; Text sagt „Eisenoxid“.
 - Ausgeglichene Gleichungen für Hochofen und ZnI₂ sind selbst aufgestellt; der Fachprüfer prüft sie.

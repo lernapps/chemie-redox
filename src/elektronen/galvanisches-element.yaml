@@ -44,8 +44,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Die Bleche sind die **Pole**. Zwischen ihnen zeigt das Voltmeter eine Spannung. Eine einzelne Zitrone bringt aber keine gewöhnliche Lampe oder LED zum Leuchten. Zum Nachmachen ist der Versuch harmlos; iss die Zitrone danach nicht mehr."
-          en: "The sheets are the **terminals**. The voltmeter shows a voltage between them. A single lemon, however, does not light an ordinary lamp or LED. The experiment is harmless to repeat; do not eat the lemon afterwards."
+          de: "Die Bleche sind die **Pole**. Zwischen ihnen zeigt das Voltmeter eine Spannung. Eine einzelne Zitrone bringt aber keine gewöhnliche Lampe oder LED zum Leuchten. Der Versuch ist harmlos; iss die Zitrone nicht mehr."
+          en: "The sheets are the **terminals**. The voltmeter shows a voltage between them. A single lemon, however, does not light an ordinary lamp or LED. The experiment is harmless; do not eat the lemon afterwards."
       - type: figure
         image: images/zitronenbatterie.svg
         alt:
@@ -79,12 +79,12 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht: An ihm nimmt etwas aus dem Saft die Elektronen auf. Was, bleibt offen. Diese Reaktion liefert die Energie."
-          en: "Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up: at it, something from the juice takes the electrons. Which particle that is stays open here. This reaction supplies the energy."
+          de: "Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht.\n\nAm Kupfer nehmen Oxonium-Ionen (H₃O⁺) aus dem sauren Saft die Elektronen auf: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. Die Zitrone liefert die leitende Flüssigkeit, nicht die Energie.\n\nDas **Oxonium-Ion** macht den Saft sauer. H₂ ist Wasserstoff."
+          en: "Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up.\n\nAt the copper, oxonium ions (H₃O⁺) from the sour juice take the electrons: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. The lemon supplies the conducting liquid, not the energy.\n\nThe **oxonium ion** makes the juice sour. H₂ is hydrogen."
       - type: text
         text:
-          de: "Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Eine poröse Trennwand (mit feinen Löchern), das **Diaphragma**, trennt die Lösungen nicht ganz. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode)."
-          en: "In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate solution, copper in copper sulfate solution. A porous wall (with very fine holes), the **diaphragm**, does not separate the solutions completely. Each side is called a **half-cell**. Here zinc is the negative terminal (anode), copper the positive one (cathode)."
+          de: "Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Dazwischen ist eine Trennwand mit feinen Löchern, das **Diaphragma**. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode)."
+          en: "In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate solution, copper in copper sulfate solution. Between them is a wall with very fine holes, the **diaphragm**. Each side is called a **half-cell**. Here zinc is the negative terminal (anode), copper the positive one (cathode)."
       - type: vue-component
         component: VermutungAnzeige
         props:
@@ -117,8 +117,8 @@ blocks:
           en: "The answer follows right below."
       - type: text
         text:
-          de: "Man baut es im Labor mit Lösungen von 0,1 mol/L. Zuerst die Sicherheit:"
-          en: "It is built in the lab with solutions of 0.1 mol/L. Safety first:"
+          de: "Im Labor nimmt man Lösungen mit 0,1 mol/L:"
+          en: "The lab uses solutions of 0.1 mol/L:"
       - type: vue-component
         component: GefahrAnzeige
         props:
@@ -170,20 +170,25 @@ blocks:
       - type: text
         text:
           de:
-            "Elektronen wandern **durch den Draht**, nie durch die Lösung. In den Lösungen wandern Ionen: Sulfat-Ionen gehen durch die Trennwand zum Zink und gleichen die Ladung aus. Zn²⁺ wandert zur Kupfer-Seite.
+            "Elektronen wandern **durch den Draht**, nie durch die Lösung. Sulfat-Ionen gehen durch die Trennwand zum Zink und gleichen die Ladung aus. Zn²⁺ wandert zur Kupfer-Seite.
 
 
             Die Reaktion läuft von selbst: Chemische Energie wird elektrisch. Eine Batterie speichert Stoffe, nicht Strom."
           en:
-            "Electrons travel **through the wire**, never through the solution. In the solutions ions travel: sulfate ions pass through the wall towards the zinc and balance the charge. Zn²⁺ ions move too, towards the copper side.
+            "Electrons travel **through the wire**, never through the solution. Sulfate ions pass through the wall towards the zinc and balance the charge. Zn²⁺ ions move too, towards the copper side.
 
 
             The reaction runs by itself: chemical energy turns electrical. A battery stores substances, not current."
       - type: definition
+        term: { de: Oxonium-Ion, en: Oxonium ion }
+        explanation:
+          de: "H₃O⁺: Teilchen, das Lösungen sauer macht."
+          en: "H₃O⁺: the particle that makes solutions acidic."
+      - type: definition
         term: { de: Galvanisches Element, en: Galvanic cell }
         explanation:
-          de: "Zwei verschiedene Metalle in leitender Flüssigkeit; eine Redoxreaktion läuft von selbst und liefert Strom. Im Daniell-Element stehen die Metalle in zwei getrennten Halbzellen."
-          en: "Two different metals in a conducting liquid; a redox reaction runs by itself and delivers current. In the Daniell cell the metals stand in two separate half-cells."
+          de: "Zwei verschiedene Metalle in leitender Flüssigkeit; eine Redoxreaktion läuft von selbst und liefert Strom."
+          en: "Two different metals in a conducting liquid; a redox reaction runs by itself and delivers current."
       - type: definition
         term: { de: Halbzelle, en: Half-cell }
         explanation:
