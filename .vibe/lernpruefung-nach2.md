@@ -108,3 +108,22 @@ zur Gegenzahl ist in Ordnung, die Regel der Abnahme („nie … Gegenzahl“) is
 - Selbsteinschätzung: nicht mit richtigen Antworten bis zum Ergebnis; nur Auswahl, Reihenfolge, Bild, Auswertung.
 - Screenreader, Dunkelmodus, Breiten über 360 px, Ziehen am Griff. Tastatur nur über ein Skript, nicht von Hand.
 - Die Zählung über 300 Aufgaben nur auf Deutsch.
+
+## Nachtrag: Nachprüfung von M1 (Stand `19d0685`)
+
+Geprüft am 2026-12-23, nur die Generatoren, so wie die Seite zieht: `vp dev` auf Port 5218 (danach beendet), 360 px,
+de und en, je Generator mehrere volle Umläufe über „Neue Aufgabe“ gezählt. Kein Quelltext geändert, nichts committet.
+`npx vp test run`: 55 Tests bestehen; die Tests zählen jetzt über `taskSeeds`, also dieselben Aufgaben wie die Seite.
+
+**M1 ist behoben.**
+
+| Generator | gezählt (de und en gleich) | Ergebnis |
+|---|---|---|
+| `atome-fuer-ionen` | 240 Aufgaben, 24 verschiedene | Antwort = gegebene Zahl in 60 von 240 (25 %, vorher 43 %). Hälfte, ein Drittel, zwei Drittel je 25 %. Zink mit Silber kommt nicht vor. |
+| `schmelze-produkte` | 245 Aufgaben, 49 verschiedene | Antwort = gegebene Zahl in 70 von 245 (28,6 %); Hälfte und Doppeltes je 28,6 %, das Anderthalbfache 14,3 %. Der doppelte Eintrag Aluminiumoxid ist weg, die doppelte Klammer auch („Kochsalz (Natriumchlorid), Ionen Na⁺, Cl⁻,“). |
+| `oxide-zaehlen` | 268 Aufgaben, 67 verschiedene | Antworten 0/1/2/3: 64/52/76/76; die häufigste in 28,4 %. |
+
+Kein fester Faktor und keine feste Antwort trifft öfter als in 30 %. Offen bleibt nur, was schon unter „kann später“
+steht: `schmelze-produkte` liegt mit 28,6 % knapp unter der Grenze (K1, Calciumchlorid mit Cl₂ ist geblieben).
+
+Nicht geprüft: die übrigen Änderungen von `19d0685` (Texte zu K2–K6) nur im Diff gelesen, nicht im Browser.
