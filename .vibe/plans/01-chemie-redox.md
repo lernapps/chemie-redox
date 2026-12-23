@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Plan: chemie-redox, first version
@@ -189,7 +189,7 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
 
 - C-06 `UebergabeAnzeige`: fertig (Commit `e985f72`, `src/components/`, Nutzung `docs/UebergabeAnzeige.md`), gemeldet.
 - C-02 `VersuchAnzeige` (#418, Herkunft lernapps/chemie-stoffe `c1cda9f`) und C-04 `AtomBilanzAnzeige` (#421, Herkunft
-  lernapps/chemie-gleichungen `d9d04b3`): aus `origin/vorgaben:konzepte/komponenten/` (`be78fe2`) nach `src/components/`
+  lernapps/chemie-gleichungen `399dcd6`, neu kopiert): aus `origin/vorgaben:konzepte/komponenten/` (`be78fe2`) nach `src/components/`
   übernommen, nur mit `vp check --fix` formatiert. Nutzung: README je Ordner dort (C-04 auch `atom-bilanz.yaml`).
   Noch auf keiner Seite eingesetzt (AP6). C-06 ist vorhanden; die Stellen für C-02 und C-04 sind nicht mehr blockiert.
 - Funde an den Komponenten (nicht selbst beheben, in den PR):
@@ -197,9 +197,18 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
   - C-02: keine Spannungsquelle, keine Elektroden mit Belag, kein Voltmeter (Elektrolyse, Zitronenbatterie, Daniell).
   - C-02: GESTIS-Abgleich offen; `stand.gas` liest der Screenreader nicht als Gerätestand.
   - C-04: `formel` und `symbol` brauchen Sprachkarten, sonst Buildfehler; Tests prüfen nicht die Bedienung.
-- Musterseite, in den PR: GESTIS für CuO und Eisen nicht geprüft, deshalb nur „Schutzbrille“ ohne Piktogramm; C-02 zeigt das
-  Kupfer braun und kein Glühen; die Sätze zum Versuch (Aufglühen, rötliches Metall) sind Fachwissen, gegen keine Quelle
-  geprüft.
+- Musterseite, in den PR: Gefahren für CuO und Eisen nicht an Sicherheitsdatenblatt, ECHA oder RiSU geprüft, deshalb
+  nur „Schutzbrille“ ohne Piktogramm (GESTIS-API tabu, Regeln Nachtrag 2; der Vermerk „GESTIS … 401“ unter
+  „Ungeprüft“ stammt von davor). Das Aufglühen von CuO mit Eisenpulver belegt das Seilnacht-Blatt (geöffnet); es nennt
+  das Rohprodukt unrein, „rötliches Metall zwischen dunklen Körnern“ ohne Reinigung bleibt ungeprüft.
+- Funde aus der Lernenden-Prüfung, die nur außerhalb dieser Seite lösbar sind (in den PR):
+  - C-02: kein Glühen, nur ein einfarbiger Feststoff (kein Gemisch, kein Kupferrot). Auf der Musterseite ersetzt das
+    eigene Bild `glimmen-und-produkt.svg` die Beobachtung.
+  - C-06 (eigene, verteilt, nicht geändert): Der Pfeil zeigt die Richtung schon bei „vorher“; die Marke heißt immer
+    „Teilchen“, auch wenn die Kreise Formeln tragen (Seite erklärt es).
+  - Plattform: Das Zahlenfeld liest hinter der Zahl nur das eine Wort aus `unit` („6 Atome“ ja, „6 O“ nein).
+  - Plattform: Recap-Seiten zeigen die Voraussetzungen als Kennungen („chemie/reaktionsgleichung-aufstellen“).
+  - Plattform: Der Lizenzhinweis liegt auf der rechten unteren Ecke eines Bildes.
 - Daniell-Element, Elektrolyse, Hochofen, Redoxreihe: eigene Bilder dieser App (selbst gezeichnetes SVG; Komponente nur,
   wenn kein Block reicht).
 
@@ -210,7 +219,7 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
 | AP0 Gerüst (`init`, Plan, `create`, `update`, zwei Kapitel, LICENSE) | fertig |
 | AP1 C-06 `UebergabeAnzeige` mit Logikmodul und Test (Ladung und Atomzahl) | fertig (`e985f72`) |
 | AP2 Inhaltsleitfaden `.agents/skills/app-content/SKILL.md` füllen | fertig |
-| AP3 Musterseite `sauerstoff/oxidation-und-reduktion`, Lerner- und Fachprüfung | Seite gebaut (de, en); Lerner- und Fachprüfung offen |
+| AP3 Musterseite `sauerstoff/oxidation-und-reduktion`, Lerner- und Fachprüfung | Seite gebaut (de, en), Funde der Lerner-Prüfung eingearbeitet; Fachprüfung offen |
 | AP4 Kapitel 1 übrige Seiten (recap, edle-und-unedle-metalle) | offen |
 | AP5 Kapitel 2 (recap, elektronenuebergang, galvanisches-element, elektrolyse) | offen |
 | AP6 C-02 und C-04 einsetzen | auf der Musterseite eingesetzt; übrige Seiten offen |
@@ -321,7 +330,7 @@ Bauenden: `.agents/skills/app-content/SKILL.md`; Schritte je Seite: `.vibe/sketc
 
 | Seite | Muster (Übungsarten) | Einstieg · Wechsel · Belohnung · Geschichte (guess) |
 |---|---|---|
-| oxidation-und-reduktion | Geber/Nehmer zuordnen (`matching`, `single-choice`, `true-false`, `number`) | Pulver wird rot, warum? · schauen, schalten, zuordnen · Rollen selbst benennen · Metall aus Erz |
+| oxidation-und-reduktion | Geber/Nehmer zuordnen (`single-choice`, `multiple-choice`, `matching`, `number`) | Pulver wird rot, warum? · schauen, schalten, zuordnen · Rollen selbst benennen · Metall aus Erz |
 | edle-und-unedle-metalle | Reihe (`ordering`, `multiple-choice`, `generated`, `matching`) | Wer gewinnt den Sauerstoff? · vorhersagen, ordnen · eigene Reihe, Rückblick · Schienenschweißen, Hochofen |
 | elektronenuebergang | Teilgleichungen (`matching`, `generated`, `single-choice`, `true-false`) | Nagel wird rot · beobachten, zählen · Teilgleichung selbst · Werkbank |
 | galvanisches-element | Zelle (`labelled-figure`, `ordering`, `single-choice`, `multiple-choice`) | Was misst das Voltmeter an der Zitrone? · beschriften, Weg verfolgen · eigenes Element erklären · Batterie |
@@ -359,7 +368,7 @@ page, which a link. -->
 - [x] AP1: C-06 UebergabeAnzeige mit Logikmodul und Test (Ladung und Atomzahl); zeigt die Übergabe in drei Zeitpunkten
 - [x] AP3: Musterseite sauerstoff/oxidation-und-reduktion (de, en); zeigt Aufbau, Übungen und C-06
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.

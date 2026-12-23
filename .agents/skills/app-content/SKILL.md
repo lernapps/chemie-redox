@@ -20,7 +20,7 @@ Keine Klassenstufe in Titel, Texten, README oder Katalog.
 
 | Kapitel | „Ich kann …“ | id | Seite (`src/…yaml`) | Übungsarten |
 |---|---|---|---|---|
-| sauerstoff | Oxidation und Reduktion als Aufnahme und Abgabe von Sauerstoff beschreiben | oxidation-und-reduktion | `sauerstoff/oxidation-und-reduktion` | matching, single-choice, true-false, number |
+| sauerstoff | Oxidation und Reduktion als Aufnahme und Abgabe von Sauerstoff beschreiben | oxidation-und-reduktion | `sauerstoff/oxidation-und-reduktion` | single-choice, multiple-choice, matching, number |
 | sauerstoff | Metalle nach ihrer Reaktionsfähigkeit mit Sauerstoff in edle und unedle Metalle ordnen | edle-und-unedle-metalle | `sauerstoff/edle-und-unedle-metalle` | ordering, multiple-choice, generated, matching |
 | elektronen | eine Redoxreaktion als Übertragung von Elektronen zwischen Teilchen beschreiben | redoxreaktion-als-elektronenuebergang | `elektronen/elektronenuebergang` | matching, generated, single-choice, true-false |
 | elektronen | erklären, wie im galvanischen Element chemische Energie in elektrische umgewandelt wird | galvanisches-element | `elektronen/galvanisches-element` | labelled-figure, ordering, single-choice, multiple-choice |
@@ -28,9 +28,10 @@ Keine Klassenstufe in Titel, Texten, README oder Katalog.
 
 Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauende Session und trägt sie hier nach.
 
-- `sauerstoff/oxidation-und-reduktion` (Musterseite): `woher-kupfer`, `magnesium-kupferoxid`, `rollen-zink`,
-  `sauerstoff-verschwindet`, `aluminium-atome`. Aufbau: C-02, Vorher-Nachher-Tabelle (zwei Spalten, passt bei 360 px),
-  C-06, `definition`-Blöcke, C-04 mit `fest: true`, Merkkasten.
+- `sauerstoff/oxidation-und-reduktion` (Musterseite): `woher-kupfer`, `magnesium-wasserdampf`,
+  `kohle-kupferoxid-saetze`, `teilvorgaenge`, `kohlenstoff-nimmt-auf`. Aufbau: C-02, Nahaufnahme (eigenes SVG),
+  Vorher-Nachher-Tabelle (zwei Spalten, passt bei 360 px), `definition` Oxid, C-06, C-04 mit `fest: true`,
+  `definition`-Blöcke, Merkkasten.
 
 ## Content structure
 
@@ -76,15 +77,20 @@ Generatoren: 67 Seeds, der naive Löser liegt in mindestens 70 % falsch, keine f
 - C-02 `VersuchAnzeige` und C-04 `AtomBilanzAnzeige`: übernommen, nicht umbauen. Nutzung:
   `git show origin/vorgaben:konzepte/komponenten/C-02/README.md` (bzw. `C-04/`, dazu `atom-bilanz.yaml`). C-04:
   `formel` und `symbol` als Sprachkarten. C-02 hat kein Voltmeter und keine Spannungsquelle: dafür Bild und Text.
+- C-04 (Stand lernapps/chemie-gleichungen `399dcd6`): Die Zahlen werden bei einem Wechsel der Props nicht neu gesetzt.
+  Stehen mehrere Gleichungen auf einer Seite, bekommt jede ihren eigenen Block mit eigenem `id`; wer die Komponente in
+  Vue umschaltet, setzt je Gleichung einen `key`.
 - Daniell-Bild: Sulfat-Ionen wandern durch die Trennwand zum Zink; kein Pfeil zeigt Kupfer-Ionen auf dem Weg zum Zink.
 - C-03 wird nicht eingesetzt (Begründung im Plan, „Key decisions“).
 - Piktogramme nur aus `konzepte/daten/piktogramme/` (mit Nachweis), mit Wort, für die Konzentration im Versuch und erst
-  nach Prüfung an GESTIS.
+  nach Prüfung an einem Sicherheitsdatenblatt eines Herstellers, der ECHA oder der RiSU.
+- Die Schnittstelle `gestis-api.dguv.de` und jedes Token, das uns niemand gegeben hat, sind tabu (Regeln, Nachtrag 2);
+  eine Quelle mit 401 oder 403 ist nicht offen. Das steht auch im Auftrag jedes Subagenten.
 
 ## Sources
 
 Adressen und was sie belegen: Abschnitt „Recherche“ im Plan (Lehrpläne, Wikibooks, Serlo, lernhelfer, chemie.de,
-Seilnacht, Uni Bayreuth). Nur Fakten, keine Sätze. Vor dem Schreiben noch offen, siehe „Ungeprüft“ dort: GESTIS,
+Seilnacht, Uni Bayreuth). Nur Fakten, keine Sätze. Vor dem Schreiben noch offen, siehe „Ungeprüft“ dort: Gefahren der Stoffe,
 `stoffe.yaml`, Was am Kupfer der Zitronenbatterie Elektronen aufnimmt (nicht benennen), Zusammensetzung des Eisenoxids.
 
 ## Adding a chapter or round
@@ -102,3 +108,31 @@ nachführen. 6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps chec
   auf. Die Zitrone leitet. „Die Metalle liefern“ ist falsch.
 - Eine einzelne Zitrone bringt keine gewöhnliche Lampe oder LED zum Leuchten: Spannung mit dem Voltmeter messen.
 - Elektrolyse von Zinkiodid und Versuche mit Kupfersulfat nur zeigen, ohne Mengen.
+
+Aus der Lernenden-Prüfung der Musterseite (`.vibe/reviews/musterseite-lernende.md`):
+
+Übungen
+- Ohne die Seite nicht lösbar: nicht am Namen ablesbar („Oxid“ klingt nach „oxidiert“; Wasser als Geber bricht das),
+  kein verräterisches Wort („verschwindet“), neue Reaktion statt des Musters vom Beispiel, kein bloßes Formelrechnen.
+- Das Lernziel selbst üben, in beide Richtungen: wer gibt ab **und** wer nimmt auf. Zuordnungen bekommen `distractors`,
+  damit nicht jedes Etikett genau einmal passt.
+- `number` setzt immer `unit`. Gelesen wird nur dieses eine Wort hinter der Zahl: so fragen, dass es naheliegt.
+- Rückmeldungen und Tipps nennen den Fehler mit Bezug („beide Seiten“, „die Wörter“ ohne Bezug versteht niemand) und
+  passen zu jeder falschen Antwort, denn der Tipp erscheint unabhängig von der Wahl.
+
+Figuren und Komponenten
+- Text und Bild passen zusammen. Was die Komponente nicht zeigen kann (Glühen, zwei Stoffe nebeneinander), bekommt ein
+  eigenes Bild; nie etwas beschreiben, das nirgends zu sehen ist.
+- Jede Komponente hat davor einen Satz: wozu, und was man bedient (auch: „hier bedienst du nichts“).
+- Die Frage steht vor der Antwort, und weder Text noch Beschriftung beantworten sie vorher. In C-06 sind `worte.geber`
+  und `worte.nehmer` deshalb Seitennamen („Kupfer-Seite“), nicht „gibt ab“: sie bleiben zu allen Zeitpunkten stehen.
+- Die Marke „Teilchen“ erklären, wenn im Kreis eine Formel steht (Modell: ein Paar; echt: sehr viele), und sagen, was
+  Ränder und Farben unterscheiden.
+- Dieselbe Gleichung nicht zweimal ohne Grund; wenn doch, sagt der Text, was die zweite Darstellung neu zeigt.
+- In eigenen SVG keine Beschriftung unten rechts: dort liegt der Lizenzhinweis der Plattform.
+
+Texte
+- Jedes Fachwort der Seite kommt als `definition` ins Glossar, auch kleine wie „Oxid“.
+- Stoff und Teilchen nicht vermischen; kein Wort einführen („Gitter“), das die Seite nicht braucht oder erklärt.
+- Ein Vorgang heißt überall gleich (erhitzen, es glüht auf). Seitentitel sind app-weit eindeutig, auch die der Recaps.
+

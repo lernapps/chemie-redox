@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Das brauchst du hier
-  en: What you need here
+  de: "Das brauchst du: Elektronen"
+  en: "What you need: electrons"
 recap: [chemie/ionen-bilden, chemie/elektrische-leitfaehigkeit, chemie/energieumwandlung-bei-reaktionen]
 blocks:
   - type: text

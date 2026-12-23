@@ -5,7 +5,7 @@ title:
   de: Redoxreaktionen
   en: Redox reactions
 intro:
-  de: "Ein Teilchen gibt etwas ab, ein anderes nimmt es auf. Damit erklärst du, wie man Metalle gewinnt und wie eine Batterie Strom liefert."
-  en: "One particle gives something away, another takes it. This explains how we get metals and how a battery delivers current."
+  de: "Ein Stoff oder Teilchen gibt etwas ab, ein anderes nimmt es auf. Damit erklärst du, wie man Metalle gewinnt und wie eine Batterie Strom liefert."
+  en: "One substance or particle gives something away, another takes it. This explains how we get metals and how a battery delivers current."
 languages: [de, en]
 chapters: [sauerstoff, elektronen]
