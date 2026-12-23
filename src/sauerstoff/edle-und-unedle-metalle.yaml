@@ -60,8 +60,8 @@ blocks:
           knopf: { de: Versuche ansehen, en: Watch the experiments }
           satz:
             {
-              de: "Das Pulver brennt grell, und flüssiges Eisen fließt heraus. Man nennt das Thermit-Verfahren. Bei anderen Paaren passiert manchmal etwas, manchmal nichts.",
-              en: "The powder burns glaringly and liquid iron runs out. This is called the thermite process. With other pairs, sometimes something happens, sometimes nothing.",
+              de: "Das Pulver brennt grell, und flüssiges Eisen fließt heraus: Der Sauerstoff geht vom Eisenoxid zum Aluminium. Man nennt das Thermit-Verfahren. Bei anderen Paaren passiert manchmal etwas, manchmal nichts.",
+              en: "The powder burns glaringly and liquid iron runs out: the oxygen moves from the iron oxide to the aluminium. This is called the thermite process. With other pairs, sometimes something happens, sometimes nothing.",
             }
           alt:
             {
@@ -72,6 +72,11 @@ blocks:
             {
               de: "Stoff. Oben das Gemisch, unten füllt Eisen die Lücke. Eigene Zeichnung, CC0-1.0.",
               en: "Substance. The mixture at the top, iron filling the gap below. Own drawing, CC0-1.0.",
+            }
+          nachsatz:
+            {
+              de: "Silberoxid gibt seinen Sauerstoff schon beim Erhitzen ab, ohne zweites Metall. Silber hält ihn also noch schwächer als Kupfer.",
+              en: "Silver oxide gives off its oxygen just by heating, with no second metal. So silver holds it even more weakly than copper.",
             }
           titel: { de: "Stoff: Metall und Oxid erhitzt", en: "Substance: metal and oxide heated" }
           kopf:
@@ -91,20 +96,28 @@ blocks:
             - versuch: { de: Eisen + Aluminiumoxid, en: Iron + aluminium oxide }
               ergebnis: { de: nein, en: "no" }
         nojs:
-          de: "Versuch (nur Fachleute): Das Pulver brennt grell, und flüssiges Eisen fließt heraus. Man nennt das Thermit-Verfahren. Weitere Versuche, Metall und Oxid erhitzt. Reaktion: Magnesium + Zinkoxid ja, Aluminium + Zinkoxid ja, Zink + Eisenoxid ja, Eisen + Kupferoxid ja. Keine Reaktion: Kupfer + Eisenoxid, Eisen + Aluminiumoxid."
-          en: "Experiment (experts only): the powder burns glaringly and liquid iron runs out. This is called the thermite process. More experiments, metal and oxide heated. Reaction: magnesium + zinc oxide yes, aluminium + zinc oxide yes, zinc + iron oxide yes, iron + copper oxide yes. No reaction: copper + iron oxide, iron + aluminium oxide."
-      - type: text
-        text:
-          de: "Silberoxid gibt seinen Sauerstoff schon beim Erhitzen ab, ohne zweites Metall. Silber hält ihn also noch schwächer als Kupfer."
-          en: "Silver oxide gives off its oxygen just by heating, with no second metal. So silver holds it even more weakly than copper."
+          de: "Versuch (nur Fachleute): Das Pulver brennt grell, und flüssiges Eisen fließt heraus: Der Sauerstoff geht vom Eisenoxid zum Aluminium. Man nennt das Thermit-Verfahren. Weitere Versuche, Metall und Oxid erhitzt. Reaktion: Magnesium + Zinkoxid ja, Aluminium + Zinkoxid ja, Zink + Eisenoxid ja, Eisen + Kupferoxid ja. Keine Reaktion: Kupfer + Eisenoxid, Eisen + Aluminiumoxid. Silberoxid gibt seinen Sauerstoff schon beim Erhitzen ab, ohne zweites Metall. Silber hält ihn also noch schwächer als Kupfer."
+          en: "Experiment (experts only): the powder burns glaringly and liquid iron runs out: the oxygen moves from the iron oxide to the aluminium. This is called the thermite process. More experiments, metal and oxide heated. Reaction: magnesium + zinc oxide yes, aluminium + zinc oxide yes, zinc + iron oxide yes, iron + copper oxide yes. No reaction: copper + iron oxide, iron + aluminium oxide. Silver oxide gives off its oxygen just by heating, with no second metal. So silver holds it even more weakly than copper."
   - type: section
     id: deutung
     title: { de: So erklärst du es, en: How to explain it }
     blocks:
-      - type: text
-        text:
-          de: "Reagiert ein Paar, dann bindet das freie Metall Sauerstoff **stärker** als das Metall im Oxid. So entsteht die **Redoxreihe**: Oben stehen die edlen, unten die unedlen Metalle. Ein Metall nimmt den Oxiden aller Metalle über ihm den Sauerstoff weg, unter ihm nicht."
-          en: "If a pair reacts, the free metal binds oxygen **more strongly** than the metal in the oxide. This gives the **redox series** (activity series): Noble metals are at the top, base metals at the bottom. A metal takes oxygen from the oxides of all metals above it, not below it."
+      - type: vue-component
+        component: NachVersuch
+        props:
+          text:
+            {
+              de: "Reagiert ein Paar, dann bindet das freie Metall Sauerstoff stärker als das Metall im Oxid. So entsteht die Redoxreihe: Oben stehen die edlen, unten die unedlen Metalle. Ein Metall nimmt den Oxiden aller Metalle über ihm den Sauerstoff weg, unter ihm nicht.",
+              en: "If a pair reacts, the free metal binds oxygen more strongly than the metal in the oxide. This gives the redox series (activity series): Noble metals are at the top, base metals at the bottom. A metal takes oxygen from the oxides of all metals above it, not below it.",
+            }
+          vorher:
+            {
+              de: "Die Erklärung erscheint, wenn du oben die Versuche angesehen hast.",
+              en: "The explanation appears once you have watched the experiments above.",
+            }
+        nojs:
+          de: "Reagiert ein Paar, dann bindet das freie Metall Sauerstoff stärker als das Metall im Oxid. So entsteht die Redoxreihe: Oben stehen die edlen, unten die unedlen Metalle. Ein Metall nimmt den Oxiden aller Metalle über ihm den Sauerstoff weg, unter ihm nicht."
+          en: "If a pair reacts, the free metal binds oxygen more strongly than the metal in the oxide. This gives the redox series (activity series): Noble metals are at the top, base metals at the bottom. A metal takes oxygen from the oxides of all metals above it, not below it."
       - type: ordering
         id: reihe-bauen
         text:
@@ -308,8 +321,8 @@ blocks:
         steps:
           - de: "Vergleiche {{m.symbol}} mit {{a.symbol}}, {{b.symbol}}, {{c.symbol}}."
             en: "Compare {{m.symbol}} with {{a.symbol}}, {{b.symbol}}, {{c.symbol}}."
-          - de: "Metalle über {{m.symbol}}: {{answer}}."
-            en: "Metals above {{m.symbol}}: {{answer}}."
+          - de: "Von den drei Metallen stehen über {{m.symbol}}: {{answer}}."
+            en: "Of the three metals, above {{m.symbol}}: {{answer}}."
       - type: multiple-choice
         id: edel-oder-unedel
         text:

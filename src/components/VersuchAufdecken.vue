@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Versuche (Bild und Ergebnistabelle) erst auf Knopfdruck: Was die Vermutung darüber auflöst, steht nicht schon beim Lesen der Frage da.
-import { ref } from "vue";
+import { versucheOffen as offen } from "./NachVersuch.ts";
 
 defineProps<{
   knopf: string;
@@ -10,9 +10,8 @@ defineProps<{
   titel: string;
   kopf: string[];
   zeilen: { versuch: string; ergebnis: string }[];
+  nachsatz: string;
 }>();
-
-const offen = ref(false);
 </script>
 
 <template>
@@ -62,6 +61,7 @@ const offen = ref(false);
             </tr>
           </tbody>
         </table>
+        <p>{{ nachsatz }}</p>
       </template>
     </div>
   </div>
@@ -99,6 +99,9 @@ const offen = ref(false);
 .aufdecken td {
   padding: 0.4rem;
   border: 1px solid var(--page-border);
+  text-align: left;
+}
+.aufdecken caption {
   text-align: left;
 }
 .aufdecken figcaption {

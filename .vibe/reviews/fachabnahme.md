@@ -60,3 +60,33 @@ Jetzt „Stab 1 ist mit Zink belegt, um Stab 2 ist noch braunes Iod in der Lösu
 `vp check`, 56 Tests, `lernapps check` (zwei Hinweise `explainer-text-load`: Textblöcke in Folge), e2e 109 bestanden und 9
 übersprungen (vorhandenes Chromium, vorübergehende Konfiguration). Browser 360×800 de und en: keine Seite breiter als 360 px.
 Kein neuer Generator.
+
+## Nach den Prüfungen (`fachabnahme-pruefung.md`, `fachabnahme-rest.md`)
+
+Behoben von der bauenden Seite; keine weitere unabhängige Nachprüfung.
+
+| Fund | Änderung |
+|---|---|
+| muss: Thermit, Regel auf dem Bildschirm der Frage | Die Regel zur Reihe steht in `NachVersuch` und erscheint erst mit „Versuche ansehen“; vorher ein Hinweissatz. Silberoxid-Satz hinter die Tabelle verschoben. 360×800 und 360×900, de und en: keine Deutung im Bild |
+| muss: „Oxide bestehen aus Ionen“ | „Metalloxide wie diese“ |
+| Thermit-Knopf löst nur halb auf | Ergebnissatz sagt: Der Sauerstoff geht vom Eisenoxid zum Aluminium |
+| Überschrift der aufgedeckten Tabelle mittig | linksbündig |
+| „Elektronen gehen nur an Ionen edlerer Metalle“ | „Von selbst gibt ein Metall Elektronen nur an Ionen edlerer Metalle ab.“ |
+| Zitronen-Bildzeile | nennt nur noch Zitrone und Bleche |
+| 1,1 V ohne Bezug | „Ohne Motor zeigt ein Voltmeter etwa 1,1 V.“ |
+| Option „Ohne das O²⁻ …“ | „Redox gibt es hier nur, weil Sauerstoff dabei ist“ |
+| Tabelle „O²⁻ bleibt, wie es ist“ | „bleibt unverändert“ |
+| `oxide-zaehlen`, „Metalle über Zn“ | „Von den drei Metallen stehen über Zn“ |
+
+Nicht geändert:
+
+- Ohne JavaScript stehen die Ergebnisse unter den Vermutungen: `nojs` ist Fließtext ohne Verbergen und muss alles enthalten, was
+  die Komponente zeigt. Weglassen nähme diesen Lernenden den Versuch; Abstand durch Fülltext hilft nicht verlässlich.
+- Thermit in `teilvorgaenge` eine Seite früher: die Reaktion bleibt, die Vermutung ist unbewertet.
+- Titel „Elektrolyse“: Fachwort der Seite. Denkaufforderung zur Elektrolyse: folgt aus der Beobachtung.
+- „1 Oxide“: Plattform. Startfolge `reihe-bauen`: hängt an der id, an der Fortschritt hängt.
+- Gefahrenkasten Elektrolyse (Feststoff statt Lösung): kein Datenblatt der Lösung geprüft.
+- Die 404-Meldung in der Konsole: nicht untersucht.
+
+Prüfstand: `vp check`, 57 Tests, `lernapps check` (drei Hinweise `explainer-text-load`), e2e 109 bestanden und 9 übersprungen
+(vorhandenes Chromium, vorübergehende Konfiguration).

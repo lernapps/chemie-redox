@@ -94,7 +94,8 @@ nicht vor.
 - Die Brücke (`elektronenuebergang`): CuO + Fe als Sauerstoff- und als Elektronenübergabe, O²⁻ bleibt. Sie ist die
   Leitidee; nicht kürzen.
 - Vermutung und Auflösung stehen bei 360×800 nie auf demselben Bildschirm: Sicherheit oder `VersuchAufdecken`
-  dazwischen; nach jeder Änderung an einer Seite mit Vermutung im Browser messen.
+  dazwischen; nach jeder Änderung an einer Seite mit Vermutung im Browser messen (bis 900 px Höhe). Beim Thermit erscheint
+  die Erklärung der Reihe erst mit dem Knopf (`NachVersuch`, Stand in `components/NachVersuch.ts`).
 - Gefahren der Lösungen (0,1 mol/L, Datenblätter): Kupfersulfat ITW 181271 und Zinksulfat Neofroxx LC-10664, beide
   GHS07, GHS09, „Achtung“; Reste sammeln, nicht in den Ausguss.
 - C-06 `UebergabeAnzeige` (`docs/UebergabeAnzeige.md`) für jede Übergabe; `nojs` ist Pflicht.

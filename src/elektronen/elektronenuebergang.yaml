@@ -183,8 +183,8 @@ blocks:
           - [{ de: Kupfer, en: Copper }, { de: "Zn²⁺", en: "Zn²⁺" }, { de: nein, en: "no" }]
       - type: text
         text:
-          de: "Elektronen gehen nur an Ionen edlerer Metalle."
-          en: "Electrons pass only to ions of nobler metals."
+          de: "Von selbst gibt ein Metall Elektronen nur an Ionen edlerer Metalle ab."
+          en: "By itself, a metal gives electrons only to ions of nobler metals."
       - type: definition
         term: { de: "Donator und Akzeptor", en: "Donor and acceptor" }
         explanation:
@@ -202,8 +202,8 @@ blocks:
           en: "The acceptor. It is called this because it oxidises the other, and is itself reduced."
       - type: text
         text:
-          de: "Zurück zum Kupferoxid und Eisen: CuO + Fe → Cu + FeO. Oxide bestehen aus Ionen: CuO aus Cu²⁺ und O²⁻, FeO aus Fe²⁺ und O²⁻. Dieselbe Reaktion kannst du deshalb zweimal lesen."
-          en: "Back to copper oxide and iron: CuO + Fe → Cu + FeO. Oxides consist of ions: CuO of Cu²⁺ and O²⁻, FeO of Fe²⁺ and O²⁻. So you can read the same reaction twice."
+          de: "Zurück zum Kupferoxid und Eisen: CuO + Fe → Cu + FeO. Metalloxide wie diese bestehen aus Ionen: CuO aus Cu²⁺ und O²⁻, FeO aus Fe²⁺ und O²⁻. Dieselbe Reaktion kannst du deshalb zweimal lesen."
+          en: "Back to copper oxide and iron: CuO + Fe → Cu + FeO. Metal oxides like these consist of ions: CuO of Cu²⁺ and O²⁻, FeO of Fe²⁺ and O²⁻. So you can read the same reaction twice."
       - type: table
         caption: { de: "Teilchen: eine Reaktion, zwei Blickweisen", en: "Particles: one reaction, two views" }
         header:
@@ -214,7 +214,7 @@ blocks:
           - [{ de: Fe nimmt O auf, en: Fe takes up O }, { de: "Fe → Fe²⁺ + 2 e⁻", en: "Fe → Fe²⁺ + 2 e⁻" }]
           - [
               { de: Das O wandert zum Eisen, en: The O moves to the iron },
-              { de: "O²⁻ bleibt, wie es ist", en: "O²⁻ stays as it is" },
+              { de: "O²⁻ bleibt unverändert", en: "O²⁻ stays unchanged" },
             ]
       - type: note
         title: { de: "Nehmer und Geber: Was wird übergeben?", en: "Taker and giver: what is handed over?" }
@@ -264,8 +264,8 @@ blocks:
             info: { de: "Aus dem Atom wird ein Ion.", en: "The atom turns into an ion." }
           - text:
               {
-                de: "Ohne das O²⁻ gäbe es hier keine Redoxreaktion",
-                en: "Without the O²⁻ there would be no redox reaction here",
+                de: "Redox gibt es hier nur, weil Sauerstoff dabei ist",
+                en: "This is a redox reaction only because oxygen is involved",
               }
             correct: false
             info: { de: "Denk an den Eisennagel.", en: "Think of the iron nail." }

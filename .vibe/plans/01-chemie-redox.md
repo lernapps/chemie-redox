@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 1
-failedChecks: { accessible: 2, checks-pass: 24, explainer-readable-without-js: 1, links-resolve: 2, pages-reachable: 1 }
+failedChecks: { accessible: 2, checks-pass: 25, explainer-readable-without-js: 1, links-resolve: 2, pages-reachable: 1 }
 ---
 
 # Plan: chemie-redox, first version

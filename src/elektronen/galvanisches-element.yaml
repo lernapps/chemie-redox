@@ -52,8 +52,8 @@ blocks:
           de: "Eine Zitrone mit einem grauen Zinkblech (Zn) und einem rötlichen Kupferblech (Cu), beide durch Drähte mit einem Voltmeter verbunden."
           en: "A lemon with a grey zinc sheet (Zn) and a reddish copper sheet (Cu), both connected by wires to a voltmeter."
         caption:
-          de: "**Stoff.** Die Zitrone ist nur die Flüssigkeit, die leitet."
-          en: "**Substance.** The lemon is only the liquid that conducts."
+          de: "**Stoff.** Eine Zitrone mit Zinkblech (grau) und Kupferblech (rötlich)."
+          en: "**Substance.** A lemon with a zinc sheet (grey) and a copper sheet (reddish)."
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
       - type: definition
@@ -151,8 +151,8 @@ blocks:
           en: "On the left a zinc sheet stands in zinc sulfate solution, on the right a copper sheet in copper sulfate solution, with a porous wall between them. A wire connects the sheets through a small motor. Electrons flow through the wire from zinc to copper. Sulfate ions move through the wall towards the zinc. At the zinc (anode, negative): Zn → Zn²⁺ + 2 e⁻. At the copper (cathode, positive): Cu²⁺ + 2 e⁻ → Cu."
       - type: text
         text:
-          de: "Ein Voltmeter zeigt hier etwa 1,1 V. Im Bild treibt der Strom einen Motor."
-          en: "A voltmeter reads about 1.1 V here. In the picture the current drives a motor."
+          de: "Ohne Motor zeigt ein Voltmeter etwa 1,1 V."
+          en: "Without a motor, a voltmeter reads about 1.1 V."
       - type: text
         text:
           de:

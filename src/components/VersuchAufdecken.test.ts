@@ -18,9 +18,11 @@ describe("VersuchAufdecken", () => {
       titel: "w-titel",
       kopf: ["w-kopf"],
       zeilen: [{ versuch: "w-versuch", ergebnis: "w-ergebnis" }],
+      nachsatz: "w-nachsatz",
     };
     const html = await renderToString(createSSRApp({ render: () => h(VersuchAufdecken, props) }));
     expect(html).toContain("w-knopf");
-    for (const text of ["w-satz", "w-alt", "w-zeile", "w-titel", "w-versuch"]) expect(html).not.toContain(text);
+    for (const text of ["w-satz", "w-alt", "w-zeile", "w-titel", "w-versuch", "w-nachsatz"])
+      expect(html).not.toContain(text);
   });
 });
