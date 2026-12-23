@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: chemie-redox, first version
@@ -31,11 +31,11 @@ Metallgewinnung, Elektrolyse und Batterie. Auftrag: lernapps/apps#425.
 - Zwei Kapitel: `sauerstoff`, `elektronen`. Je ein `recap` am Kapitelanfang.
 - Kein `scope`: keine `open-task` geplant (guess).
 - Musterseite: `sauerstoff/oxidation-und-reduktion`.
-- Checkpoints: Das Issue ist „fertig entworfen und kann ohne Rückfrage umgesetzt werden“. Niemand hat diesen Plan
-  einzeln bestätigt; die Antworten an den Checkpoints zitieren Issue und Regeln. Die Musterseite prüft statt des Menschen
-  ein frischer Agent als Lernender (Regeln §6) (guess).
-- Im Ablauf unten sind Explore und Plan beim Gerüst abgehakt. Nicht ausgeführt: Skizzen, Vorlage an den Menschen,
-  Quellenrecherche. „Offen“ und „fertig“ sagt die Tabelle der Arbeitspakete.
+- Haltepunkte Recherche und Plan samt Inhaltsmethode genehmigt der Orchestrator (Regeln, Nachtrag 1). Beide sind noch
+  **offen**. Ein früher eingetragener Haken mit Zitaten aus Issue und Regeln war keine Genehmigung und ist entfernt.
+- `phase: code` im Kopf stammt aus dem Gerüst und wird nur über `lernapps plan` geändert. Vor der Genehmigung entsteht
+  außer C-06 (Regeln §1: Komponente vor den Seiten) kein Inhalt.
+- Die Musterseite prüft statt eines Menschen ein frischer Agent als Lernender (Regeln §6).
 - Branch `work`; kein Push auf `main`. Zum Ende ein PR `work` → `main`; den Katalogeintrag macht diese Session nicht.
 
 ## Notes
@@ -66,19 +66,78 @@ Metallgewinnung, Elektrolyse und Batterie. Auftrag: lernapps/apps#425.
 - `.agents/skills/lernapps-cli/SKILL.md`, dazu `references/code-rules.md`
 - `.agents/skills/lernapps-learner-check/SKILL.md`, dazu `references/page.md`, `subject.md`, `whole-app.md`
 
+### Recherche (Stand 2026-12-23)
+
+**Strang** `chemie/chemische-reaktion`, `explainerFocus: strand`. Karte: https://lernapps.net/apps/map/chemie.json (gelesen;
+Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von einer App geübt.
+
+| Kapitel | Baustein (id) | „Ich kann …“ (Karte) | `requires` |
+|---|---|---|---|
+| sauerstoff | `oxidation-und-reduktion` | Oxidation und Reduktion als Aufnahme und Abgabe von Sauerstoff beschreiben | reaktionsgleichung-aufstellen, verbrennung |
+| sauerstoff | `edle-und-unedle-metalle` | Metalle nach ihrer Reaktionsfähigkeit mit Sauerstoff in edle und unedle Metalle ordnen | oxidation-und-reduktion, metalle-und-nichtmetalle |
+| elektronen | `redoxreaktion-als-elektronenuebergang` | eine Redoxreaktion als Übertragung von Elektronen zwischen Teilchen beschreiben | oxidation-und-reduktion, ionen-bilden |
+| elektronen | `galvanisches-element` | erklären, wie in einer Batterie oder einem galvanischen Element chemische Energie in elektrische umgewandelt wird | redoxreaktion-…, energieumwandlung-bei-reaktionen |
+| elektronen | `elektrolyse` | die Elektrolyse einer Salzlösung oder Salzschmelze als erzwungene Redoxreaktion beschreiben | redoxreaktion-…, elektrische-leitfaehigkeit |
+
+**Lehrpläne** (nur Einordnung; die Reihenfolge gibt die Karte vor):
+
+- KMK, Bildungsstandards Chemie MSA (i. d. F. vom 13.06.2024), S. 15: „Säure-Base-Reaktionen und Redoxreaktionen als
+  Donator-Akzeptor-Vorgänge“. PDF geöffnet.
+  https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2024/2024_06_13-WeBiS_Chemie_MSA.pdf
+- Bayern, LehrplanPLUS Gymnasium Chemie 9 (NTG), Lernbereich 3: Metalle in Metallsalzlösungen, Teilgleichungen,
+  Elektrolyse (z. B. Zinkiodid-Lösung), Daniell-Element, Redoxreihe, „leere Batterie“. Seite geöffnet.
+  https://www.lehrplanplus.bayern.de/fachlehrplan/gymnasium/9/chemie/ch-ntg
+- Hessen, Kerncurriculum Gymnasium Sek. I Chemie, S. 32–33: Oxidationsversuche, elektrochemische Vorgänge; nur die
+  Fundstellen per Suche geprüft, Seiten nicht ganz gelesen.
+  https://kultus.hessen.de/sites/kultus.hessen.de/files/2021-06/kerncurriculum_chemie_gymnasium-1.pdf
+- NRW, Kernlehrplan 2019: **nicht geprüft** („Recv failure: Connection reset by peer“, WebFetch „HTTP 503“).
+
+**Zweitquellen** (geöffnet; Fakten übernommen, keine Sätze):
+
+| Baustein | Adresse, Titel | belegt |
+|---|---|---|
+| oxidation-und-reduktion | https://de.wikibooks.org/wiki/Anorganische_Chemie_f%C3%BCr_Sch%C3%BCler/_Metalle_und_Redoxreaktionen_%26_Energiediagramm (CC BY-SA) | Sauerstoffübertragung; CuO mit Fe, schwarz → rot, FeO als Schulgleichung; Cu nimmt FeO den Sauerstoff nicht ab |
+| oxidation-und-reduktion | https://seilnacht.com/Download/kupfero2.pdf „Die Reduktion von Kupfer(II)-oxid“ (Seilnacht) | Versuch CuO mit Eisen; nicht als Schülerversuch |
+| beide Kapitel 1 | https://www.lernhelfer.de/schuelerlexikon/chemie/artikel/redoxreaktionen | gekoppelte Oxidation und Reduktion; Thermit mit Fe₂O₃ und Al, Schienenschweißen |
+| edle-und-unedle-metalle | https://www.chemie.de/lexikon/Unedle_Metalle.html „Unedle Metalle“ | unedel reagiert mit Luftsauerstoff; Passivierung (Al wirkt edel) |
+| edle-und-unedle-metalle | https://www.lernhelfer.de/schuelerlexikon/chemie/artikel/eisen-stahlherstellung | Hochofen: Koks, heiße Luft, CO reduziert die Eisenoxide, Roheisen |
+| elektronenuebergang | https://de.serlo.org/chemie/157600/redox-reaktion, …/154812/oxidation, …/154665/reduktion (CC BY-SA 4.0 auf der Oxidations-Seite) | Oxidation = e⁻-Abgabe, Reduktion = e⁻-Aufnahme, Reduktions-/Oxidationsmittel |
+| elektronenuebergang, Reihe | https://www.chemie.de/lexikon/Elektrochemische_Spannungsreihe.html | Standardpotentiale: Mg, Al, Zn, Fe, Cu, Ag, Au in dieser Folge |
+| galvanisches-element | https://www.lernhelfer.de/schuelerlexikon/chemie/artikel/galvanische-elemente | Daniell-Element, Teilgleichungen, 1,11 V bei 1 mol/L |
+| galvanisches-element | https://daten.didaktikchemie.uni-bayreuth.de/experimente/Kinder/PDF/Zitronenbatterie.pdf | zwei verschiedene Metalle; Zitrone ist nur Elektrolyt |
+| elektrolyse | https://www.lernhelfer.de/schuelerlexikon/chemie/artikel/elektrolyse | Kathode gibt, Anode nimmt e⁻; Schmelze NaCl; Aluminium-Gewinnung |
+| elektrolyse | https://de.wikibooks.org/wiki/Anorganische_Chemie_f%C3%BCr_Sch%C3%BCler/_Redoxreaktionen_als_Elektronen%C3%BCberg%C3%A4nge | Elektrolyse als erzwungene Redoxreaktion, ZnI₂-Lösung |
+
+**Ungeprüft** (nicht als Tatsache auf eine Seite, bevor belegt):
+
+- Gefahren und Piktogramme aller Stoffe: GESTIS-Artikel „HTTP Error 401: Unauthorized“ (nur die Suche antwortet).
+  Kein Piktogramm aus `stoffe.yaml` gilt als bestätigt. Bedingung für jede Versuchsseite.
+- `daten/stoffe.yaml`: de.wikipedia.org „HTTP Error 429: Too Many Requests“ (zweimal); auch keine Wikipedia-Artikel
+  gelesen.
+- Was an der Kupferelektrode der Zitronenbatterie reagiert: Rosenberg u. a. 2018, pedocs „Connection reset by peer“,
+  WebFetch „HTTP 503“. Die Seite stellt dafür keine Teilgleichung auf.
+- Spektrum-Lexikon „Daniell-Element“: „HTTP Error 403: Forbidden“; nicht genutzt.
+- Ob bei CuO + Fe reines FeO entsteht (vermutlich Gemisch von Eisenoxiden): nicht belegt; Text sagt „Eisenoxid“.
+- Ausgeglichene Gleichungen für Hochofen und ZnI₂ sind selbst aufgestellt; der Fachprüfer prüft sie.
+- Blau wird blasser beim Eisennagel, braune Schlieren bei ZnI₂: Beobachtungen aus Fachwissen, noch ohne Quelle.
+- Fachdidaktische Literatur zu den Fehlvorstellungen: nicht geöffnet; die Liste stammt aus Regeln §3 und Annahmen.
+- `.vibe/research-chemie.md` in lernapps/apps: gelesen; es begründet nur `requires`-Kanten, nichts zu Redox außer
+  offenem Punkt 2 (`oxidation-und-reduktion` braucht vielleicht nur die Wortgleichung).
+
 ### Seitenschnitt (alle 5 Bausteine geübt)
 
-| Seite | Baustein(e) | Komponenten und Bilder |
-|---|---|---|
-| `sauerstoff/das-brauchst-du` | recap: reaktionsgleichung-aufstellen, verbrennung, metalle-und-nichtmetalle | keine |
-| `sauerstoff/oxidation-und-reduktion` (Musterseite) | oxidation-und-reduktion | C-02 offen (#418): Kupferoxid und Eisen; C-06 mit „O“; C-04 offen (#421) |
-| `sauerstoff/edle-und-unedle-metalle` | edle-und-unedle-metalle | C-02 offen (#418): Thermit, ohne Mengen und Anleitung; Redoxreihe; eigenes Hochofenbild |
-| `elektronen/das-brauchst-du` | recap: ionen-bilden, elektrische-leitfaehigkeit, energieumwandlung-bei-reaktionen | keine |
-| `elektronen/elektronenuebergang` | redoxreaktion-als-elektronenuebergang | C-02 offen (#418): Eisennagel in Kupfersulfatlösung; C-06 mit „2 e⁻“; Teilgleichungen |
-| `elektronen/galvanisches-element` | galvanisches-element | eigenes Bild Daniell-Element; Zitronenbatterie (Versuch: C-02 offen) |
-| `elektronen/elektrolyse` | elektrolyse | eigenes Bild Elektrolyse; Versuch: C-02 offen |
+| Seite | Baustein(e) | Komponenten und Bilder | ohne eigene Übung vorausgesetzt |
+|---|---|---|---|
+| `sauerstoff/das-brauchst-du` | recap: reaktionsgleichung-aufstellen, verbrennung, metalle-und-nichtmetalle | keine | diese drei |
+| `sauerstoff/oxidation-und-reduktion` (Musterseite) | oxidation-und-reduktion | C-06 mit „O“; Tafel; C-02 offen (#418), C-04 offen (#421) | Recap |
+| `sauerstoff/edle-und-unedle-metalle` | edle-und-unedle-metalle | Redoxreihe, Hochofenbild; Thermit nur zeigen, C-02 offen | Recap |
+| `elektronen/das-brauchst-du` | recap: ionen-bilden, elektrische-leitfaehigkeit, energieumwandlung-bei-reaktionen | keine | diese drei |
+| `elektronen/elektronenuebergang` | redoxreaktion-als-elektronenuebergang | C-06 mit „2 e⁻“; Teilgleichungen; Metalle in Salzlösungen; C-02 offen | Recap |
+| `elektronen/galvanisches-element` | galvanisches-element | eigenes Bild Daniell-Element; Zitronenbatterie; C-02 offen | Recap |
+| `elektronen/elektrolyse` | elektrolyse | eigenes Bild Elektrolyse; C-02 offen | Recap |
 
-- Recap-Seiten verlinken je Baustein `chemie/<id>` und nennen Name oder „Ich kann …“-Satz aus der Karte.
+- Skizzen: `.vibe/sketches/seiten.md`.
+- Recap-Seiten nennen je Baustein den „Ich kann …“-Satz aus der Karte (vorhanden).
 - Roter Faden (guess): Kapitel 1 „Wie kommt man an Metall?“, Kapitel 2 „Wie kommt Strom aus Metall?“. Erfundene Szene,
   keine realen Lernenden.
 - C-06 dreht die Rollen um und die Seite sagt das: Bei Sauerstoff wird der Nehmer oxidiert, bei Elektronen der Geber.
@@ -96,15 +155,15 @@ Metallgewinnung, Elektrolyse und Batterie. Auftrag: lernapps/apps#425.
 
 ### Umfang und Quellen
 
-- Drin: die 5 Bausteine. Nicht drin: Verbrennung als Kennzeichen (#419), Energieformen allgemein (#427),
-  Protonenübergabe (#426).
-- Bisher geöffnet: Issue, Regeln, Komponentenblatt C-06, Lernlandkarte `chemie.json`. Fachquellen, Lehrpläne und
-  `research-chemie.md` öffnen die Seiten-Agenten; bis dahin ist fachlich nichts geprüft. Auch die Referenzen der
-  Recherche- und Übungsmuster-Skills lesen erst sie (beim Gerüst abgehakt, nicht gelesen).
+- Drin: die 5 Bausteine, Deutsch und Englisch. Nicht drin: Verbrennung als Kennzeichen (#419), Energieformen allgemein
+  (#427), Protonenübergabe (#426), Oxidationszahlen, Berechnen von Zellspannungen, Faraday-Gesetze (keiner der
+  Bausteine verlangt sie).
+- Datenbereich: Metalle Mg, Al, Zn, Fe, Cu, Ag, Au; keine Stoffmengenrechnung.
+- Was die App nicht kann: keine echten Versuche; C-02 und C-04 fehlen noch.
 
 ### Komponenten
 
-- C-06 `UebergabeAnzeige`: baut diese Session, vor den Seiten; danach Repo, Pfad, Commit an den Orchestrator melden.
+- C-06 `UebergabeAnzeige`: fertig (Commit `e985f72`, `src/components/`, Nutzung `docs/UebergabeAnzeige.md`), gemeldet.
 - C-02 `VersuchAnzeige` (#418) und C-04 `AtomBilanzAnzeige` (#421): noch nicht da. Stelle offen lassen, nicht nachbauen.
 - Daniell-Element, Elektrolyse, Hochofen, Redoxreihe: eigene Bilder dieser App (selbst gezeichnetes SVG; Komponente nur,
   wenn kein Block reicht).
@@ -114,8 +173,8 @@ Metallgewinnung, Elektrolyse und Batterie. Auftrag: lernapps/apps#425.
 | Paket | Status |
 |---|---|
 | AP0 Gerüst (`init`, Plan, `create`, `update`, zwei Kapitel, LICENSE) | fertig |
-| AP1 C-06 `UebergabeAnzeige` mit Logikmodul und Test (Ladung und Atomzahl) | offen |
-| AP2 Inhaltsleitfaden `.agents/skills/app-content/SKILL.md` füllen | offen |
+| AP1 C-06 `UebergabeAnzeige` mit Logikmodul und Test (Ladung und Atomzahl) | fertig (`e985f72`) |
+| AP2 Inhaltsleitfaden `.agents/skills/app-content/SKILL.md` füllen | fertig |
 | AP3 Musterseite `sauerstoff/oxidation-und-reduktion`, Lerner- und Fachprüfung | offen |
 | AP4 Kapitel 1 übrige Seiten (recap, edle-und-unedle-metalle) | offen |
 | AP5 Kapitel 2 (recap, elektronenuebergang, galvanisches-element, elektrolyse) | offen |
@@ -140,9 +199,9 @@ Metallgewinnung, Elektrolyse und Batterie. Auftrag: lernapps/apps#425.
 
 - [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
+- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live,
       and that you do the technical part (GitHub) at the end.
-- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
 - [x] Load skill `lernapps-map-assignment` and do what it says: the map's competencies under "Notes", or its
       assignment. A subject without a map: skip this task and say so.
 - [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
@@ -152,7 +211,7 @@ Metallgewinnung, Elektrolyse und Batterie. Auftrag: lernapps/apps#425.
       skills and adds the archetype's tasks to this plan.
 - [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
 - [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
@@ -163,14 +222,13 @@ Metallgewinnung, Elektrolyse und Batterie. Auftrag: lernapps/apps#425.
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
-      Creator: Issue lernapps/apps#425: "Er ist fertig entworfen und kann ohne Rückfrage umgesetzt werden." Keine eigene Rückfrage beantwortet.
 
 ### Answers
 
-Kein Interview: aus Issue und Regeln übernommen.
+Kein Interview und keine Antworten eines Menschen. Die folgenden Zeilen sind Annahmen aus Issue und Regeln.
 
 - Goal: siehe „Goal“ (Issue, Leitidee).
 - Learners: Fach Chemie; Vorwissen laut `requires` der Lernlandkarte (siehe recap-Seiten).
@@ -214,39 +272,33 @@ Kein Interview: aus Issue und Regeln übernommen.
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
 - [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
-      Creator: Issue lernapps/apps#425: "kann ohne Rückfrage umgesetzt werden." Regeln Paragraph 6: "Offene Fragen entscheidest du selbst". Keine eigene Rückfrage beantwortet.
 
 ### Content method
 
 Je Seite: Einstiegsaufgabe → Beobachtung → Deutung → Übungen (erkennen, anwenden, neue Lage); mindestens vier Übungen,
-nicht alle gleicher Art. Ablenker sind die Fehlvorstellungen oben.
+höchstens drei Viertel zum Raten, nie alle gleicher Art. Keine zwei Seiten mit demselben Satz an Übungsarten. Höchstens
+350 Wörter Lesetext und 350 in Aufgaben je Seite. Ablenker sind die Fehlvorstellungen oben. Einzelheiten für die
+Bauenden: `.agents/skills/app-content/SKILL.md`; Schritte je Seite: `.vibe/sketches/seiten.md`.
 
-- Recap ×2: Selbsttest, kein neuer Stoff; Name oder „Ich kann …“ je Baustein.
-- oxidation-und-reduktion: Einstieg schwarzes Kupferoxid, rotes Kupfer; C-06 bedienen, zuordnen; Geber und Nehmer selbst
-  benennen.
-- edle-und-unedle-metalle: Wer nimmt wem den Sauerstoff weg? Reihe ordnen (`ordering` ohne Zahlen); Hochofen; Rückblick.
-- elektronenuebergang: Nagel wird rot; Teilgleichungen; generierte Aufgaben mit `naiv(task)`-Prüfung (Regeln §4).
-- galvanisches-element: Geber und Nehmer trennen; Daniell-Element zuordnen; Spannung deuten.
-- elektrolyse: erzwungene Umkehr; Elektroden vorhersagen; Rückblick über das Kapitel.
+| Seite | Muster (Übungsarten) | Einstieg · Wechsel · Belohnung · Geschichte (guess) |
+|---|---|---|
+| oxidation-und-reduktion | Geber/Nehmer zuordnen (`matching`, `single-choice`, `true-false`, `number`) | Pulver wird rot, warum? · schauen, schalten, zuordnen · Rollen selbst benennen · Metall aus Erz |
+| edle-und-unedle-metalle | Reihe (`ordering`, `multiple-choice`, `generated`, `matching`) | Wer gewinnt den Sauerstoff? · vorhersagen, ordnen · eigene Reihe, Rückblick · Schienenschweißen, Hochofen |
+| elektronenuebergang | Teilgleichungen (`matching`, `generated`, `single-choice`, `true-false`) | Nagel wird rot · beobachten, zählen · Teilgleichung selbst · Werkbank |
+| galvanisches-element | Zelle (`labelled-figure`, `ordering`, `single-choice`, `multiple-choice`) | Zitrone als Stromquelle? · beschriften, Weg verfolgen · eigenes Element erklären · Batterie |
+| elektrolyse | Umkehr (`matching`, `generated`, `true-false`, `single-choice`) | Geht es rückwärts? · vorhersagen, prüfen · Rückblick über beide Kapitel · Metall zurückholen |
 
-Muster je Baustein (`chemistry.md` hat kein Redox-Muster; „Reaction equations“ übertragen): Reaktionen als `formula`
-mit `\ce{…}`; Koeffizienten und e⁻-Zahl mit `generated` aus einer Datendatei; Reihe als `ordering`; Zellen als
-`labelled-figure` oder `image` mit `matching`; Komponente nur C-06.
+- C-06: drei Zeitpunkte durchschalten und sehen, was wandert und wer gibt. Sie zeigt nur; geübt wird mit Blöcken.
+- Redoxreihe (Tabelle/Bild): Zeile je Versuch; ablesen, welches Metall dem anderen Oxid den Sauerstoff wegnimmt.
+- Hochofenbild: den Weg des Sauerstoffs vom Erz zum Kohlenstoffmonoxid verfolgen.
+- Daniell-Bild: Elektronen durch den Draht, Ionen durch das Diaphragma verfolgen; danach beschriften.
+- Elektrolysebild: zu jeder Elektrode den Vorgang vorhersagen; mit dem Daniell-Element vergleichen.
+- Grenzen: keine echten Versuche; Versuche zeigt die App erst mit C-02 bewegt, bis dahin Bild und Text.
 
-Engagement je Seite (Einstieg · Wechsel · Belohnung · Geschichte, alles (guess)):
-
-- oxidation-und-reduktion: Pulver wird rot – warum? · schauen, schalten, zuordnen · Rollen selbst benennen · Metall aus Erz.
-- edle-und-unedle-metalle: Wer gewinnt den Sauerstoff? · vorhersagen, ordnen · eigene Reihe · Schienenschweißen, Hochofen.
-- elektronenuebergang: Nagel kommt rot aus blauer Lösung · beobachten, zählen · Teilgleichung selbst · Werkbank.
-- galvanisches-element: Kann eine Zitrone Strom liefern? · bauen im Bild, zuordnen · eigenes Element erklären · Batterie.
-- elektrolyse: Geht es auch rückwärts? · vorhersagen, prüfen · Rückblick · Metall zurückholen.
-
-C-06 Lernhandlung: drei Zeitpunkte durchschalten und sehen, was wandert und wer Geber ist. Sie zeigt nur, geübt wird mit
-`matching` und `single-choice`. Weitere Seiten: YAML nach dem Muster der Musterseite, in `chapter.yaml` listen.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
@@ -262,14 +314,14 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [ ] Load skill `lernapps-explainer`.
 - [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] AP1: C-06 UebergabeAnzeige mit Logikmodul und Test (Ladung und Atomzahl); zeigt die Übergabe in drei Zeitpunkten
+- [x] AP1: C-06 UebergabeAnzeige mit Logikmodul und Test (Ladung und Atomzahl); zeigt die Übergabe in drei Zeitpunkten
 - [ ] AP3: Musterseite sauerstoff/oxidation-und-reduktion (de, en); zeigt Aufbau, Übungen und C-06
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.

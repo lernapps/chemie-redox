@@ -5,59 +5,89 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Redoxreaktionen“ (`strand: chemie/chemische-reaktion`), Auftrag lernapps/apps#425. Leitbild: Ein Teilchen gibt
+etwas ab, ein anderes nimmt es auf; erst Sauerstoff, dann Elektronen. Regeln des Epics:
+`git show origin/vorgaben:konzepte/epic/regeln.md` (gelten vor dem Issue). Recherche und Seitenschnitt:
+`.vibe/plans/01-chemie-redox.md`; Skizzen: `.vibe/sketches/seiten.md`.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Ohne Land und Schulform; die Reihenfolge gibt die Lernlandkarte Chemie vor (`requires`). Zur Einordnung: KMK-
+Bildungsstandards Chemie MSA S. 15, LehrplanPLUS Bayern Chemie 9 (NTG) Lernbereich 3, Kerncurriculum Hessen S. 32–33.
+Keine Klassenstufe in Titel, Texten, README oder Katalog.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+| Kapitel | „Ich kann …“ | id | Seite (`src/…yaml`) | Übungsarten |
+|---|---|---|---|---|
+| sauerstoff | Oxidation und Reduktion als Aufnahme und Abgabe von Sauerstoff beschreiben | oxidation-und-reduktion | `sauerstoff/oxidation-und-reduktion` | matching, single-choice, true-false, number |
+| sauerstoff | Metalle nach ihrer Reaktionsfähigkeit mit Sauerstoff in edle und unedle Metalle ordnen | edle-und-unedle-metalle | `sauerstoff/edle-und-unedle-metalle` | ordering, multiple-choice, generated, matching |
+| elektronen | eine Redoxreaktion als Übertragung von Elektronen zwischen Teilchen beschreiben | redoxreaktion-als-elektronenuebergang | `elektronen/elektronenuebergang` | matching, generated, single-choice, true-false |
+| elektronen | erklären, wie im galvanischen Element chemische Energie in elektrische umgewandelt wird | galvanisches-element | `elektronen/galvanisches-element` | labelled-figure, ordering, single-choice, multiple-choice |
+| elektronen | die Elektrolyse einer Salzlösung oder -schmelze als erzwungene Redoxreaktion beschreiben | elektrolyse | `elektronen/elektrolyse` | matching, generated, true-false, single-choice |
+
+Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauende Session und trägt sie hier nach.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+- Abschnitte je Seite, gleiche ids: `einstieg` (erste Aufgabe vor der Erklärung, die Seite beantwortet sie),
+  `beobachtung` (nur Sichtbares), `deutung` (Modell, Wörter, Formeln), `uebung`.
+- Nahe am Anfang steht, was man danach kann; am Ende, was als Nächstes kommt. Die letzte Seite eines Kapitels blickt zurück.
+- Mindestens vier Übungen: erkennen, anwenden, neue Lage. Höchstens 350 Wörter Text, 350 in Aufgaben.
+- Geschichte: Kapitel 1 „Wie kommt man an Metall?“, Kapitel 2 „Wie kommt Strom aus Metall?“. Keine realen Personen.
+- Ein neues Modell beginnt mit einem Befund, den das alte nicht erklärt: Der Nagel in Kupfersulfatlösung ist ein Redox
+  ohne Sauerstoffübergabe zwischen Metallen.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+- „du“ / „you“. Deutsch ist Ausgang, Englisch vollständig.
+- Iod, Oxid, Calcium; Ausgangsstoffe und Produkte (Edukte nur im Glossar); Schmelz- und Siedetemperatur; Kathode (nicht
+  Katode); Oxonium-Ion H₃O⁺, nie H⁺ als Teilchen in Wasser; „Wasser“ Stoff, „Wasser-Molekül“ Teilchen.
+- Glossar (beim ersten Vorkommen je Seite kurz erklären): Oxidation = Aufnahme von Sauerstoff, ab Kapitel 2 Abgabe von
+  Elektronen; Reduktion = Abgabe von Sauerstoff, ab Kapitel 2 Aufnahme von Elektronen; Redoxreaktion; edles/unedles
+  Metall; Donator, Akzeptor, Reduktionsmittel, Oxidationsmittel (ab Kapitel 2); Teilgleichung; Elektrode; Anode (dort
+  läuft die Oxidation); Kathode (dort die Reduktion); Elektrolyt; Diaphragma; galvanisches Element; Elektrolyse.
+- Die Anode ist im galvanischen Element der Minuspol, bei der Elektrolyse der Pluspol: ausdrücklich sagen.
+- Gleichungen: `formula` mit `\ce{…}`; in `UebergabeAnzeige` Unicode (`Cu²⁺`). Zustände (s), (aq) nur, wo erklärt.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+| Muster | Baustein | Form | Beispiel | Daten |
+|---|---|---|---|---|
+| Geber und Nehmer | oxidation-und-reduktion, elektronenuebergang | `matching` Teilchen ↔ Rolle; `single-choice` „Was wird oxidiert?“ mit einer Reaktion, die die Seite nicht zeigt | Mg + CuO → MgO + Cu | keine |
+| Reihe | edle-und-unedle-metalle | `ordering` ohne Zahlen; `generated` „reagiert das Paar?“ mit `naiv(task)` | Eisen + Silberoxid | `src/data/redoxreihe.yaml` |
+| Teilgleichung | elektronenuebergang | `generated`: Zahl der e⁻ oder Koeffizient, `naiv(task)`; Rückmeldung nennt Fehler und Weg, nie das Ergebnis | Zn → Zn²⁺ + ? e⁻ | `src/data/redoxreihe.yaml` |
+| Zelle | galvanisches-element | `labelled-figure` (`legend: false`), `ordering` Weg des Elektrons | Daniell-Element | keine |
+| Vorhersage an Elektroden | elektrolyse | `generated` Produkte einer Schmelze, `naiv(task)` | MgCl₂-Schmelze | `src/data/salze.yaml` |
+
+Generatoren: 67 Seeds, der naive Löser liegt in mindestens 70 % falsch, keine feste Antwort öfter als in 30 % richtig.
+`src/data/redoxreihe.yaml` in dieser Folge (unedel → edel): Mg, Al, Zn, Fe, Cu, Ag, Au.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- Jedes Bild trägt die Marke Stoff (grün), Teilchen (blau) oder Formel (violett), immer mit dem Wort.
+- C-06 `UebergabeAnzeige` (`docs/UebergabeAnzeige.md`) für jede Übergabe; `nojs` ist Pflicht.
+- Selbst gezeichnete SVG: Redoxreihe, Hochofen, Daniell-Element, Elektrolyse; lesbar bei 360 px und im Dunkelmodus, nie
+  nur Farbe. Beschriftung sagt, worauf man schaut; `alt` sagt, was zu sehen ist; Aufgabenbilder zeigen nie die Antwort.
+- C-02 (#418) und C-04 (#421) nicht nachbauen; Stelle offen lassen.
+- Piktogramme nur aus `konzepte/daten/piktogramme/` (mit Nachweis), mit Wort, für die Konzentration im Versuch und erst
+  nach Prüfung an GESTIS.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Adressen und was sie belegen: Abschnitt „Recherche“ im Plan (Lehrpläne, Wikibooks, Serlo, lernhelfer, chemie.de,
+Seilnacht, Uni Bayreuth). Nur Fakten, keine Sätze. Vor dem Schreiben noch offen, siehe „Ungeprüft“ dort: GESTIS,
+`stoffe.yaml`, Kathodenreaktion der Zitronenbatterie, Zusammensetzung des Eisenoxids.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
+1. Baustein aus der Karte wählen, `requires` prüfen. 2. Recherche im Plan ergänzen. 3. `src/<kapitel>/chapter.yaml` und
+Seite anlegen, Seite in `pages` listen, Kapitel in `src/app.yaml`. 4. Übungen nach den Mustern. 5. Diese Datei
+nachführen. 6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`. 7. Commit.
 
 ## Rules learned from mistakes
 
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+- Haltepunkte nur mit der Antwort des Genehmigers abhaken; ein Zitat aus dem Auftrag ist keine Antwort (Gerüst).
+- „Geprüft“ und „gelesen“ nur für Geöffnetes; alles andere heißt ungeprüft (Gerüst).
+- Thermit und Versuche mit Gefahrstoffen nur zeigen: keine Mengen, keine Anleitung (Regeln §5).
+- Die Zitronenbatterie ist kein „Strom aus der Zitrone“: Die Metalle liefern, die Zitrone leitet.
