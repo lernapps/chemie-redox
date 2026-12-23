@@ -1,18 +1,18 @@
 # Schmelzen zum Rechnen: z Elektronen je Metall-Ion, e Elektronen je gesuchtem Teilchen am Pluspol.
-# Nur bekannte Salze und Aluminiumoxid (in Kryolith gelöst). Bei Aluminiumoxid wird nach O²⁻-Ionen gefragt, nicht nach
+# Nur Salze, deren Schmelzflusselektrolyse belegt ist, und Aluminiumoxid (in Kryolith gelöst); Belege: .vibe/reviews/abnahme.md. Bei Aluminiumoxid wird nach O²⁻-Ionen gefragt, nicht nach
 # O₂: Der Sauerstoff reagiert am Graphit weiter. Kein Verhältnis z:e kommt öfter als in 30 % vor (Test).
 - {
-    z: 1,
+    z: 2,
     e: 2,
-    ionen: "K⁺, Br⁻",
-    name: { de: "Kaliumbromid", en: "potassium bromide" },
-    metall: { de: Kalium, en: potassium },
+    ionen: "Mg²⁺, Cl⁻",
+    name: { de: "Magnesiumchlorid", en: "magnesium chloride" },
+    metall: { de: Magnesium, en: magnesium },
     frage:
-      { de: "Wie viele Br₂-Moleküle entstehen am Pluspol?", en: "How many Br₂ molecules form at the positive one?" },
+      { de: "Wie viele Cl₂-Moleküle entstehen am Pluspol?", en: "How many Cl₂ molecules form at the positive one?" },
     abgabe:
       {
-        de: "Für ein Br₂ geben zwei Br⁻ zusammen 2 Elektronen ab",
-        en: "for one Br₂, two Br⁻ give 2 electrons together",
+        de: "Für ein Cl₂ geben zwei Cl⁻ zusammen 2 Elektronen ab",
+        en: "for one Cl₂, two Cl⁻ give 2 electrons together",
       },
   }
 - {
@@ -29,11 +29,37 @@
     abgabe: { de: "Jedes O²⁻ gibt 2 Elektronen ab", en: "each O²⁻ gives 2 electrons" },
   }
 - {
-    z: 2,
+    z: 3,
     e: 2,
+    ionen: "Al³⁺, O²⁻",
+    name: { de: "Aluminiumoxid", en: "aluminium oxide" },
+    metall: { de: Aluminium, en: aluminium },
+    frage:
+      {
+        de: "Wie viele O²⁻-Ionen geben dafür am Pluspol Elektronen ab?",
+        en: "How many O²⁻ ions give away electrons for this at the positive one?",
+      },
+    abgabe: { de: "Jedes O²⁻ gibt 2 Elektronen ab", en: "each O²⁻ gives 2 electrons" },
+  }
+- {
+    z: 2,
+    e: 1,
     ionen: "Mg²⁺, Cl⁻",
     name: { de: "Magnesiumchlorid", en: "magnesium chloride" },
     metall: { de: Magnesium, en: magnesium },
+    frage:
+      {
+        de: "Wie viele Cl⁻-Ionen geben dafür am Pluspol Elektronen ab?",
+        en: "How many Cl⁻ ions give away electrons for this at the positive one?",
+      },
+    abgabe: { de: "Jedes Cl⁻ gibt 1 Elektron ab", en: "each Cl⁻ gives 1 electron" },
+  }
+- {
+    z: 1,
+    e: 2,
+    ionen: "Li⁺, Cl⁻",
+    name: { de: "Lithiumchlorid", en: "lithium chloride" },
+    metall: { de: Lithium, en: lithium },
     frage:
       { de: "Wie viele Cl₂-Moleküle entstehen am Pluspol?", en: "How many Cl₂ molecules form at the positive one?" },
     abgabe:
@@ -56,30 +82,18 @@
     abgabe: { de: "Jedes Cl⁻ gibt 1 Elektron ab", en: "each Cl⁻ gives 1 electron" },
   }
 - {
-    z: 3,
+    z: 2,
     e: 2,
-    ionen: "Al³⁺, O²⁻",
-    name: { de: "Aluminiumoxid", en: "aluminium oxide" },
-    metall: { de: Aluminium, en: aluminium },
+    ionen: "Ca²⁺, Cl⁻",
+    name: { de: "Calciumchlorid", en: "calcium chloride" },
+    metall: { de: Calcium, en: calcium },
     frage:
+      { de: "Wie viele Cl₂-Moleküle entstehen am Pluspol?", en: "How many Cl₂ molecules form at the positive one?" },
+    abgabe:
       {
-        de: "Wie viele O²⁻-Ionen geben dafür am Pluspol Elektronen ab?",
-        en: "How many O²⁻ ions give away electrons for this at the positive one?",
+        de: "Für ein Cl₂ geben zwei Cl⁻ zusammen 2 Elektronen ab",
+        en: "for one Cl₂, two Cl⁻ give 2 electrons together",
       },
-    abgabe: { de: "Jedes O²⁻ gibt 2 Elektronen ab", en: "each O²⁻ gives 2 electrons" },
-  }
-- {
-    z: 1,
-    e: 1,
-    ionen: "Na⁺, Cl⁻",
-    name: { de: "Kochsalz (Natriumchlorid)", en: "sodium chloride (table salt)" },
-    metall: { de: Natrium, en: sodium },
-    frage:
-      {
-        de: "Wie viele Cl⁻-Ionen geben dafür am Pluspol Elektronen ab?",
-        en: "How many Cl⁻ ions give away electrons for this at the positive one?",
-      },
-    abgabe: { de: "Jedes Cl⁻ gibt 1 Elektron ab", en: "each Cl⁻ gives 1 electron" },
   }
 - {
     z: 1,
@@ -94,17 +108,4 @@
         de: "Für ein Cl₂ geben zwei Cl⁻ zusammen 2 Elektronen ab",
         en: "for one Cl₂, two Cl⁻ give 2 electrons together",
       },
-  }
-- {
-    z: 2,
-    e: 1,
-    ionen: "Mg²⁺, Cl⁻",
-    name: { de: "Magnesiumchlorid", en: "magnesium chloride" },
-    metall: { de: Magnesium, en: magnesium },
-    frage:
-      {
-        de: "Wie viele Cl⁻-Ionen geben dafür am Pluspol Elektronen ab?",
-        en: "How many Cl⁻ ions give away electrons for this at the positive one?",
-      },
-    abgabe: { de: "Jedes Cl⁻ gibt 1 Elektron ab", en: "each Cl⁻ gives 1 electron" },
   }

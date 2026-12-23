@@ -27,38 +27,28 @@ blocks:
 
 
             By the end of this page you can say which substance gives something away and which one takes it."
-      - type: single-choice
-        id: woher-kupfer
-        text:
-          de: "Vermute: Woher kommt das Kupfer?"
-          en: "Guess: where does the copper come from?"
-        options:
-          - text:
-              de: Aus dem Kupferoxid, in dem es schon gebunden war
-              en: From the copper oxide, where it was already bound
-            correct: true
-            info:
-              de:
-                Die Kupfer-Atome waren die ganze Zeit da, gebunden an Sauerstoff. Deshalb sah der Stoff nicht wie Kupfer
-                aus.
-              en: The copper atoms were there all along, bound to oxygen. That is why the substance did not look like copper.
-          - text:
-              de: Aus dem Eisen, das sich durch die Hitze in Kupfer verwandelt
-              en: From the iron, which heat turns into copper
-            correct: false
-            info:
-              de: Eisen und Kupfer sind verschiedene Elemente. Eine chemische Reaktion macht aus Eisen-Atomen keine Kupfer-Atome.
-              en: Iron and copper are different elements. A chemical reaction does not turn iron atoms into copper atoms.
-          - text:
-              de: Aus der Wärme der Flamme
-              en: From the heat of the flame
-            correct: false
-            info:
-              de: Wärme ist Energie, kein Stoff. Aus ihr entstehen keine Atome.
-              en: Heat is energy, not matter. No atoms are made from it.
-        explanation:
-          de: Atome entstehen und verschwinden nicht. Sie ordnen sich nur neu.
-          en: Atoms are not created or destroyed. They only rearrange.
+      - type: vue-component
+        component: VermutungAnzeige
+        props:
+          frage:
+            {
+              de: "Vermute: Wer nimmt dem Kupferoxid den Sauerstoff ab?",
+              en: "Guess: who takes the oxygen from the copper oxide?",
+            }
+          optionen:
+            - text: { de: "Die Luft über dem Gemisch", en: "The air above the mixture" }
+            - text: { de: "Die Flamme unter dem Glas", en: "The flame under the glass" }
+            - text: { de: "Das Eisen aus dem Gemisch", en: "The iron in the mixture" }
+          worte:
+            merken: { de: Vermutung merken, en: Save my guess }
+            notiert:
+              {
+                de: "Notiert. Ob du richtig liegst, zeigt dir diese Seite gleich.",
+                en: "Noted. This page will soon show you whether you are right.",
+              }
+        nojs:
+          de: "Vermute: Wer nimmt dem Kupferoxid den Sauerstoff ab? Die Luft über dem Gemisch / Die Flamme unter dem Glas / Das Eisen aus dem Gemisch. Merk dir deine Vermutung."
+          en: "Guess: who takes the oxygen from the copper oxide? The air above the mixture / The flame under the glass / The iron in the mixture. Keep your guess in mind."
   - type: section
     id: beobachtung
     title:
@@ -182,8 +172,8 @@ blocks:
               en: "Iron oxide: dark solid"
       - type: text
         text:
-          de: "Als Wortgleichung: Kupferoxid + Eisen → Kupfer + Eisenoxid. Den Pfeil liest du „reagieren zu“. Formeln kommen gleich im Modell."
-          en: "As a word equation: copper oxide + iron → copper + iron oxide. Read the arrow as “react to form”. Formulas follow with the model."
+          de: "Als Wortgleichung: Kupferoxid + Eisen → Kupfer + Eisenoxid. Den Pfeil liest du „reagieren zu“. Formeln kommen gleich im Modell. Wo ist der Sauerstoff jetzt? Vergleiche mit deiner Vermutung."
+          en: "As a word equation: copper oxide + iron → copper + iron oxide. Read the arrow as “react to form”. Formulas follow with the model. Where is the oxygen now? Compare with your guess."
   - type: section
     id: deutung
     title:
@@ -623,8 +613,8 @@ blocks:
               en: "Not a redox reaction: no metal oxide gives oxygen away."
             correct: false
             info:
-              de: "Auch ein Gas kann Sauerstoff abgeben."
-              en: "A gas can give oxygen away too."
+              de: "Prüfe jeden Stoff vor und nach dem Pfeil: Hat einer sein O verloren?"
+              en: "Check each substance before and after the arrow: has one lost its O?"
         explanation:
           de: "Deshalb löscht man brennendes Magnesium nicht mit CO₂."
           en: "That is why CO₂ does not put out burning magnesium."

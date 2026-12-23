@@ -3,8 +3,8 @@ title:
   de: Das galvanische Element
   en: The galvanic cell
 description:
-  de: Von der Zitrone zum Daniell-Element. Wie eine Redoxreaktion Strom liefert.
-  en: From a lemon to the Daniell cell. How a redox reaction delivers current.
+  de: Von der Zitrone zum Daniell-Element. Woher kommt die Spannung?
+  en: From a lemon to the Daniell cell. Where does the voltage come from?
 competencies:
   - galvanisches-element
 blocks:
@@ -14,32 +14,30 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Jemand steckt ein Zinkblech und ein Kupferblech in eine Zitrone und verbindet beide mit einem **Voltmeter**, einem Messgerät für Spannung (in Volt, V). Seine Anschlüsse heißen **Pole**. Am Ende dieser Seite kannst du erklären, woher die Spannung kommt."
-          en: "Someone pushes a zinc sheet and a copper sheet into a lemon and connects both to a **voltmeter**, a device that measures voltage (in volts, V). Its connections are called **terminals**. By the end of this page you can explain where the voltage comes from."
-      - type: single-choice
-        id: zitrone-vermuten
-        text:
-          {
-            de: "Vermute: Was liefert hier die elektrische Energie?",
-            en: "Guess: what supplies the electrical energy here?",
-          }
-        options:
-          - text: { de: "Eine chemische Reaktion an den Metallen", en: "A chemical reaction at the metals" }
-            correct: true
-            info: { de: "Zink gibt Elektronen ab.", en: "Zinc gives away electrons." }
-          - text: { de: "Die Zitrone hat Strom gespeichert", en: "The lemon has stored electricity" }
-            correct: false
-            info:
+          de: "Jemand steckt ein Zinkblech und ein Kupferblech in eine Zitrone und verbindet beide mit einem **Voltmeter**, einem Messgerät für Spannung (in Volt, V). Die beiden Bleche sind die **Pole**: Dort liegt die Spannung. Am Ende dieser Seite kannst du erklären, woher die Spannung kommt."
+          en: "Someone pushes a zinc sheet and a copper sheet into a lemon and connects both to a **voltmeter**, a device that measures voltage (in volts, V). The two sheets are the **terminals**: the voltage is there. By the end of this page you can explain where the voltage comes from."
+      - type: vue-component
+        component: VermutungAnzeige
+        props:
+          frage:
+            {
+              de: "Vermute: Was liefert hier die elektrische Energie?",
+              en: "Guess: what supplies the electrical energy here?",
+            }
+          optionen:
+            - text: { de: "Gespeicherter Strom im Saft der Zitrone", en: "Stored electricity in the lemon juice" }
+            - text: { de: "Eine kleine Batterie in dem Voltmeter", en: "A small battery inside the voltmeter" }
+            - text: { de: "Eine chemische Reaktion an den Blechen", en: "A chemical reaction at the metal sheets" }
+          worte:
+            merken: { de: Vermutung merken, en: Save my guess }
+            notiert:
               {
-                de: "In der Zitrone liegt kein fertiger Strom. Sie leitet nur.",
-                en: "There is no ready-made current in the lemon. It only conducts.",
+                de: "Notiert. Ob du richtig liegst, zeigt dir diese Seite gleich.",
+                en: "Noted. This page will soon show you whether you are right.",
               }
-          - text: { de: "Das Voltmeter", en: "The voltmeter" }
-            correct: false
-            info: { de: "Das Voltmeter misst nur.", en: "The voltmeter only measures." }
-        explanation:
-          de: "Eine Reaktion wandelt chemische Energie in elektrische um."
-          en: "A reaction turns chemical energy into electrical energy."
+        nojs:
+          de: "Vermute: Was liefert hier die elektrische Energie? Gespeicherter Strom im Saft der Zitrone / Eine kleine Batterie in dem Voltmeter / Eine chemische Reaktion an den Blechen. Merk dir deine Vermutung."
+          en: "Guess: what supplies the electrical energy here? Stored electricity in the lemon juice / A small battery inside the voltmeter / A chemical reaction at the metal sheets. Keep your guess in mind."
   - type: section
     id: beobachtung
     title: { de: Das siehst du, en: What you see }
@@ -74,45 +72,35 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht: An ihm nimmt etwas aus dem Saft die Elektronen auf. Welches Teilchen das ist, bleibt hier offen."
-          en: "Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up: at it, something from the juice takes the electrons. Which particle that is stays open here."
+          de: "Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht: An ihm nimmt etwas aus dem Saft die Elektronen auf. Welches, bleibt hier offen. Diese Reaktion liefert die Energie."
+          en: "Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up: at it, something from the juice takes the electrons. Which particle that is stays open here. This reaction supplies the energy."
       - type: text
         text:
-          de: "Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Eine poröse Trennwand (mit feinen Löchern), das **Diaphragma**, lässt Ionen durch. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode)."
-          en: "In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate solution, copper in copper sulfate solution. A porous wall (with very fine holes), the **diaphragm**, lets ions pass. Each side is called a **half-cell**. Here zinc is the negative terminal (anode), copper the positive one (cathode)."
-      - type: single-choice
-        id: wer-wandert-im-daniell
-        text:
-          de: "Vermute: Am Zink kommen Zn²⁺-Ionen in die Lösung, am Kupfer verschwinden Cu²⁺-Ionen. Was wandert durch die Trennwand zum Zink, damit die Ladung stimmt?"
-          en: "Guess: at the zinc Zn²⁺ ions enter the solution, at the copper Cu²⁺ ions disappear. What moves through the wall to the zinc so that the charge balances?"
-        options:
-          - text: { de: Elektronen, en: Electrons }
-            correct: false
-            info: { de: "Elektronen nehmen den Draht.", en: "Electrons take the wire." }
-          - text: { de: Sulfat-Ionen, en: Sulfate ions }
-            correct: true
-            info:
+          de: "Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Eine poröse Trennwand (mit feinen Löchern), das **Diaphragma**, trennt die Lösungen nicht ganz. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode)."
+          en: "In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate solution, copper in copper sulfate solution. A porous wall (with very fine holes), the **diaphragm**, does not separate the solutions completely. Each side is called a **half-cell**. Here zinc is the negative terminal (anode), copper the positive one (cathode)."
+      - type: vue-component
+        component: VermutungAnzeige
+        props:
+          frage:
+            {
+              de: "Vermute: Am Zink kommen Zn²⁺-Ionen in die Lösung, am Kupfer verschwinden Cu²⁺-Ionen. Was wandert durch die Trennwand zum Zink, damit die Ladung stimmt?",
+              en: "Guess: at the zinc Zn²⁺ ions enter the solution, at the copper Cu²⁺ ions disappear. What moves through the wall to the zinc so that the charge balances?",
+            }
+          optionen:
+            - text: { de: "Sulfat-Ionen", en: "Sulfate ions" }
+            - text: { de: "Elektronen", en: "Electrons" }
+            - text: { de: "Kupfer-Ionen", en: "Copper ions" }
+            - text: { de: "Zink-Atome", en: "Zinc atoms" }
+          worte:
+            merken: { de: Vermutung merken, en: Save my guess }
+            notiert:
               {
-                de: "Sie sind negativ und gleichen die neuen Zn²⁺-Ionen aus.",
-                en: "They are negative and balance the new Zn²⁺ ions.",
+                de: "Notiert. Ob du richtig liegst, zeigt dir diese Seite gleich.",
+                en: "Noted. This page will soon show you whether you are right.",
               }
-          - text: { de: Kupfer-Ionen, en: Copper ions }
-            correct: false
-            info:
-              {
-                de: "Die positiven Ionen häufen sich beim Zink schon.",
-                en: "Positive ions already pile up at the zinc.",
-              }
-          - text: { de: Zink-Atome, en: Zinc atoms }
-            correct: false
-            info:
-              {
-                de: "Atome tragen keine Ladung und gleichen nichts aus.",
-                en: "Atoms carry no charge and balance nothing.",
-              }
-        explanation:
-          de: "Links entstehen positive Ladungen, also müssen negative nachkommen."
-          en: "Positive charges appear on the left, so negative ones must follow."
+        nojs:
+          de: "Vermute: Am Zink kommen Zn²⁺-Ionen in die Lösung, am Kupfer verschwinden Cu²⁺-Ionen. Was wandert durch die Trennwand zum Zink, damit die Ladung stimmt? Sulfat-Ionen / Elektronen / Kupfer-Ionen / Zink-Atome. Merk dir deine Vermutung."
+          en: "Guess: at the zinc Zn²⁺ ions enter the solution, at the copper Cu²⁺ ions disappear. What moves through the wall to the zinc so that the charge balances? Sulfate ions / Electrons / Copper ions / Zinc atoms. Keep your guess in mind."
       - type: vue-component
         component: DaniellAnzeige
         props:
@@ -137,8 +125,8 @@ blocks:
           en: "On the left a zinc sheet stands in zinc sulfate solution, on the right a copper sheet in copper sulfate solution, with a porous wall between them. A wire connects the sheets through a small motor. Electrons flow through the wire from zinc to copper. Sulfate ions move through the wall towards the zinc. At the zinc (anode, negative): Zn → Zn²⁺ + 2 e⁻. At the copper (cathode, positive): Cu²⁺ + 2 e⁻ → Cu."
       - type: text
         text:
-          de: "Ein Voltmeter misst nur, durch es fließt praktisch kein Strom. Am Daniell-Element zeigt es etwa 1,1 V. Damit Strom fließt, hängt im Bild ein Motor im Draht."
-          en: "A voltmeter only measures, practically no current flows through it. On the Daniell cell it reads about 1.1 V. To let current flow, the picture has a motor in the wire."
+          de: "Ein Voltmeter misst nur, durch es fließt praktisch kein Strom. Am Daniell-Element zeigt es etwa 1,1 V. Deshalb hängt im Bild ein Motor."
+          en: "A voltmeter only measures, practically no current flows through it. On the Daniell cell it reads about 1.1 V. So the picture has a motor."
       - type: text
         text:
           de:

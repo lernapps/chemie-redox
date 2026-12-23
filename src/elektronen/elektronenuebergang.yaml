@@ -3,8 +3,8 @@ title:
   de: Elektronen gehen über
   en: Electrons move across
 description:
-  de: Ein Eisennagel steht in blauer Lösung. Wer gibt hier etwas ab, ganz ohne Sauerstoff?
-  en: An iron nail stands in a blue solution. Who gives something away here, without any oxygen?
+  de: Ein Eisennagel steht in blauer Lösung. Was geschieht, wenn niemand Sauerstoff dazugibt?
+  en: An iron nail stands in a blue solution. What happens when nobody adds any oxygen?
 competencies:
   - redoxreaktion-als-elektronenuebergang
 blocks:
@@ -14,40 +14,26 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "In der Werkstatt steht ein Glas mit blauer **Kupfersulfat-Lösung**. Darin sind Kupfer-Ionen (Cu²⁺) und Sulfat-Ionen (SO₄²⁻). Jemand stellt einen Eisennagel hinein. Am Ende dieser Seite kannst du sagen, welches Teilchen dabei was abgibt."
-          en: "In the workshop there is a glass of blue **copper sulfate solution**. It contains copper ions (Cu²⁺) and sulfate ions (SO₄²⁻). Someone puts an iron nail into it. By the end of this page you can say which particle gives something away."
-      - type: single-choice
-        id: was-wird-aus-dem-nagel
-        text: { de: "Vermute: Was passiert am Nagel?", en: "Guess: what happens at the nail?" }
-        options:
-          - text: { de: "Er färbt sich blau wie die Lösung", en: "It turns blue like the solution" }
-            correct: false
-            info:
+          de: "In der Werkstatt steht ein Glas mit blauer **Kupfersulfat-Lösung**. Darin sind Kupfer-Ionen (Cu²⁺) und Sulfat-Ionen (SO₄²⁻). Jemand stellt einen Eisennagel hinein. Am Ende dieser Seite kannst du vorhersagen, ob zwischen solchen Teilchen etwas übergeht."
+          en: "In the workshop there is a glass of blue **copper sulfate solution**. It contains copper ions (Cu²⁺) and sulfate ions (SO₄²⁻). Someone puts an iron nail into it. By the end of this page you can predict whether something passes between such particles."
+      - type: vue-component
+        component: VermutungAnzeige
+        props:
+          frage: { de: "Vermute: Was passiert am Nagel?", en: "Guess: what happens at the nail?" }
+          optionen:
+            - text: { de: "Er überzieht sich blau, wie die Lösung", en: "It gets a blue coat, like the solution" }
+            - text: { de: "Er überzieht sich rötlich, wie Kupfer", en: "It gets a reddish coat, like copper" }
+            - text: { de: "Er bleibt grau, weil Sauerstoff fehlt", en: "It stays grey, because oxygen is missing" }
+          worte:
+            merken: { de: Vermutung merken, en: Save my guess }
+            notiert:
               {
-                de: "Die Farbe bleibt nicht einfach kleben. Schau gleich hin.",
-                en: "The colour does not simply stick. Watch in a moment.",
+                de: "Notiert. Ob du richtig liegst, zeigt dir diese Seite gleich.",
+                en: "Noted. This page will soon show you whether you are right.",
               }
-          - text:
-              {
-                de: "Es passiert nichts, denn es ist kein Sauerstoff im Spiel",
-                en: "Nothing, because no oxygen is involved",
-              }
-            correct: false
-            info:
-              {
-                de: "Es passiert doch etwas. Redoxreaktionen brauchen nicht immer Sauerstoff.",
-                en: "Something does happen. Redox reactions do not always need oxygen.",
-              }
-          - text: { de: "Auf ihm bildet sich Kupfer", en: "Copper forms on it" }
-            correct: true
-            info:
-              {
-                de: "Die Kupfer-Ionen aus der Lösung werden zu Kupfer.",
-                en: "The copper ions from the solution turn into copper.",
-              }
-        explanation:
-          de: "Mit Sauerstoff allein lässt sich das nicht erklären: Eisen und Kupfer tauschen keinen Sauerstoff aus."
-          en: "Oxygen cannot explain this: iron and copper do not exchange any oxygen."
+        nojs:
+          de: "Vermute: Was passiert am Nagel? Er überzieht sich blau, wie die Lösung / Er überzieht sich rötlich, wie Kupfer / Er bleibt grau, weil Sauerstoff fehlt. Merk dir deine Vermutung."
+          en: "Guess: what happens at the nail? It gets a blue coat, like the solution / It gets a reddish coat, like copper / It stays grey, because oxygen is missing. Keep your guess in mind."
   - type: section
     id: beobachtung
     title: { de: Das siehst du, en: What you see }
@@ -306,10 +292,12 @@ blocks:
           k: { oneOf: [6, 12, 18, 24, 30, 36] }
         where:
           - "g.rang <= 4 and n.rang >= 5"
+          # Zink mit Silber ist das Beispiel oben.
+          - "g.rang != 3 or n.rang == 5"
         task:
           text:
-            de: "Ein Stück {{g.name}} steht in einer Lösung mit {{n.ion}}. Es entstehen {{k}} {{n.name}}-Atome. Wie viele {{g.name}}-Atome haben dafür Elektronen abgegeben? ({{g.name}} wird zu {{g.ion}}.)"
-            en: "A piece of {{g.name}} stands in a solution with {{n.ion}}. {{k}} {{n.name}} atoms form. How many {{g.name}} atoms gave electrons for this? (Each of these atoms turns into {{g.ion}}.)"
+            de: "Ein Stück {{g.name}} steht in {{n.loesung}} (mit {{n.ion}}). Es entstehen {{k}} {{n.name}}-Atome. Wie viele {{g.name}}-Atome haben dafür Elektronen abgegeben? ({{g.name}} wird zu {{g.ion}}.)"
+            en: "A piece of {{g.name}} stands in {{n.loesung}} (with {{n.ion}}). {{k}} {{n.name}} atoms form. How many {{g.name}} atoms gave electrons for this? (Each of these atoms turns into {{g.ion}}.)"
         answer:
           value: "k * n.z / g.z"
           compare: { number: { format: integer, unit: { de: Atome, en: atoms } } }

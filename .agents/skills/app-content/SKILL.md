@@ -26,7 +26,7 @@ Keine Klassenstufe in Titel, Texten, README oder Katalog.
 | elektronen | erklären, wie im galvanischen Element chemische Energie in elektrische umgewandelt wird | galvanisches-element | `elektronen/galvanisches-element` | labelled-figure, ordering, single-choice, multiple-choice |
 | elektronen | die Elektrolyse einer Salzlösung oder -schmelze als erzwungene Redoxreaktion beschreiben | elektrolyse | `elektronen/elektrolyse` | matching, generated, true-false, single-choice |
 
-- `sauerstoff/edle-und-unedle-metalle`: `wer-gewinnt`, `reihe-bauen` (in `deutung`, vor dem Bild der Reihe),
+- `sauerstoff/edle-und-unedle-metalle`: `reihe-bauen` (in `deutung`, vor dem Bild der Reihe),
   `welche-paare`, `oxide-zaehlen` (`generated`), `edel-oder-unedel`, `hochofen-aufgaben`, `wo-steht-chrom` (leicht nach
   schwer, Nachtrag 3). Aufbau: Thermit (Bild, nur zeigen), Ergebnistabelle, Redoxreihe, eigener Abschnitt `hochofen`
   (eigene SVG), Übungen, Rückblick. Kein C-02: es hat keinen Tiegel.
@@ -34,16 +34,16 @@ Keine Klassenstufe in Titel, Texten, README oder Katalog.
 
 Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauende Session und trägt sie hier nach.
 
-- `sauerstoff/oxidation-und-reduktion` (Musterseite): `woher-kupfer`, `magnesium-wasserdampf`,
+- `sauerstoff/oxidation-und-reduktion` (Musterseite): `magnesium-wasserdampf`,
   `kohle-kupferoxid-saetze`, `teilvorgaenge`, `kohlenstoff-nimmt-auf`, `magnesium-brennt-weiter`. Aufbau: C-02, Nahaufnahme (eigenes SVG),
   Vorher-Nachher-Tabelle (zwei Spalten, passt bei 360 px), `definition` Oxid, C-06, C-04 mit `fest: true`,
   `definition`-Blöcke, Merkkasten.
 - Kapitel 2: nach der Erklärung von leicht nach schwer (Nachtrag 3), Reihenfolge wie hier.
-- `elektronen/elektronenuebergang`: `was-wird-aus-dem-nagel`, `kupfer-in-silberloesung`, `rollen-zink-kupfer`,
+- `elektronen/elektronenuebergang`: `kupfer-in-silberloesung`, `rollen-zink-kupfer`,
   `redox-ohne-sauerstoff`, `atome-fuer-ionen` (`generated`, `src/data/ionen.yaml`).
-- `elektronen/galvanisches-element`: `zitrone-vermuten`, `wer-wandert-im-daniell`, `weg-elektron`,
+- `elektronen/galvanisches-element`: `weg-elektron`,
   `magnesium-kupfer`, `batterie-saetze`, `zelle-beschriften` (Cu/Ag).
-- `elektronen/elektrolyse`: `rueckwaerts-vermuten`, `schmelze-elektroden`, `aluminium-gewinnen`,
+- `elektronen/elektrolyse`: `schmelze-elektroden`, `aluminium-gewinnen`,
   `schmelze-produkte` (`generated`, `src/data/schmelzen.yaml`), `elektrolyse-abgeklemmt`.
 - Glossar Kapitel 2 führt „Oxidation (Elektronen)“ und „Reduktion (Elektronen)“ als eigene Begriffe.
 - Beobachtungen ZnI₂ (grau am Minuspol, braune Lösung am Pluspol sinkt): Uni Wuppertal, chemiedidaktik,
@@ -120,6 +120,15 @@ Seite anlegen, Seite in `pages` listen, Kapitel in `src/app.yaml`, 1 bis 3 Übun
 nachführen. 6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`. 7. Commit.
 
 ## Rules learned from mistakes
+
+Abnahme (`.vibe/reviews/abnahme.md`):
+
+- Vermutungen vor einem Versuch sind `vue-component` `VermutungAnzeige`, nie eine bewertete Übung: kein „Richtig“ vor
+  dem Versuch. Die Optionen sind gleich gebaut; Titel, `description` und Text darüber nennen die Antwort nicht.
+- Jedes Kapitel endet mit einer schweren Übung (Kapitel 1 `wo-steht-chrom`, Kapitel 2 `elektrolyse-abgeklemmt`).
+- Rückmeldungen nie so bauen, dass die Meldung die Zahl festlegt (eins zu viel, eins zu wenig, Gegenzahl).
+- Beispielstoffe und Generatorwerte nur, wenn belegt ist, dass sie sich so verhalten; die Lösung mit benennen
+  (Aluminium reagiert mit Kupferchlorid-, nicht mit Kupfersulfat-Lösung).
 
 Aus der Lernprüfung (`.vibe/lernpruefung.md`):
 
