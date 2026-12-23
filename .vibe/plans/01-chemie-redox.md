@@ -197,6 +197,9 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
   - C-02: keine Spannungsquelle, keine Elektroden mit Belag, kein Voltmeter (Elektrolyse, Zitronenbatterie, Daniell).
   - C-02: GESTIS-Abgleich offen; `stand.gas` liest der Screenreader nicht als Gerätestand.
   - C-04: `formel` und `symbol` brauchen Sprachkarten, sonst Buildfehler; Tests prüfen nicht die Bedienung.
+- Musterseite, in den PR: GESTIS für CuO und Eisen nicht geprüft, deshalb nur „Schutzbrille“ ohne Piktogramm; C-02 zeigt das
+  Kupfer braun und kein Glühen; die Sätze zum Versuch (Aufglühen, rötliches Metall) sind Fachwissen, gegen keine Quelle
+  geprüft.
 - Daniell-Element, Elektrolyse, Hochofen, Redoxreihe: eigene Bilder dieser App (selbst gezeichnetes SVG; Komponente nur,
   wenn kein Block reicht).
 
@@ -207,10 +210,10 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
 | AP0 Gerüst (`init`, Plan, `create`, `update`, zwei Kapitel, LICENSE) | fertig |
 | AP1 C-06 `UebergabeAnzeige` mit Logikmodul und Test (Ladung und Atomzahl) | fertig (`e985f72`) |
 | AP2 Inhaltsleitfaden `.agents/skills/app-content/SKILL.md` füllen | fertig |
-| AP3 Musterseite `sauerstoff/oxidation-und-reduktion`, Lerner- und Fachprüfung | offen |
+| AP3 Musterseite `sauerstoff/oxidation-und-reduktion`, Lerner- und Fachprüfung | Seite gebaut (de, en); Lerner- und Fachprüfung offen |
 | AP4 Kapitel 1 übrige Seiten (recap, edle-und-unedle-metalle) | offen |
 | AP5 Kapitel 2 (recap, elektronenuebergang, galvanisches-element, elektrolyse) | offen |
-| AP6 C-02 und C-04 einsetzen | Komponenten übernommen; einsetzen offen |
+| AP6 C-02 und C-04 einsetzen | auf der Musterseite eingesetzt; übrige Seiten offen |
 | AP7 Selbsteinschätzung | offen |
 | AP8 Zwei Prüfungen (Lernende, beide Sprachen; Fach, Sicherheit, Bildrechte) | offen |
 | AP9 PR `work` → `main` | offen |
@@ -348,13 +351,13 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] AP1: C-06 UebergabeAnzeige mit Logikmodul und Test (Ladung und Atomzahl); zeigt die Übergabe in drei Zeitpunkten
-- [ ] AP3: Musterseite sauerstoff/oxidation-und-reduktion (de, en); zeigt Aufbau, Übungen und C-06
+- [x] AP3: Musterseite sauerstoff/oxidation-und-reduktion (de, en); zeigt Aufbau, Übungen und C-06
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

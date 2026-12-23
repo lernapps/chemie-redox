@@ -1,0 +1,491 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Oxidation und Reduktion
+  en: Oxidation and reduction
+description:
+  de: "Sauerstoff wechselt den Partner: an einem Versuch sehen, wer ihn abgibt und wer ihn aufnimmt."
+  en: "Oxygen changes partners: use an experiment to see who gives it away and who takes it."
+competencies:
+  - oxidation-und-reduktion
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Schwarz rein, Rot raus
+      en: Black in, red out
+    blocks:
+      - type: text
+        text:
+          de: "Stell dir vor, du brauchst Kupfer für einen Draht, hast aber nur ein schwarzes Pulver: **Kupferoxid**,
+            eine Verbindung aus Kupfer und Sauerstoff. Jemand mischt graues Eisenpulver dazu und erhitzt beides. Danach
+            ist rotes Kupfer da.
+
+
+            Am Ende dieser Seite kannst du sagen, welcher Stoff dabei was abgibt und was aufnimmt."
+          en: "Imagine you need copper for a wire, but you only have a black powder: **copper oxide**, a compound of
+            copper and oxygen. Someone mixes grey iron powder into it and heats both. Afterwards there is red copper.
+
+
+            By the end of this page you can say which substance gives something away and which one takes it."
+      - type: single-choice
+        id: woher-kupfer
+        text:
+          de: "Vermute: Woher kommt das Kupfer?"
+          en: "Guess: where does the copper come from?"
+        options:
+          - text:
+              de: Aus dem Eisen, das sich durch die Hitze in Kupfer verwandelt
+              en: From the iron, which heat turns into copper
+            correct: false
+            info:
+              de: Eisen und Kupfer sind verschiedene Elemente. Eine chemische Reaktion macht aus Eisen-Atomen keine Kupfer-Atome.
+              en: Iron and copper are different elements. A chemical reaction does not turn iron atoms into copper atoms.
+          - text:
+              de: Aus dem Kupferoxid, in dem es schon gebunden war
+              en: From the copper oxide, where it was already bound
+            correct: true
+            info:
+              de: Die Kupfer-Atome waren die ganze Zeit da. Als Verbindung mit Sauerstoff sehen sie nur nicht wie Kupfer
+                aus.
+              en: The copper atoms were there all along. Bound to oxygen, they just do not look like copper.
+          - text:
+              de: Aus der Wärme der Flamme
+              en: From the heat of the flame
+            correct: false
+            info:
+              de: Wärme ist Energie, kein Stoff. Aus ihr entstehen keine Atome.
+              en: Heat is energy, not matter. No atoms are made from it.
+        explanation:
+          de: Atome entstehen und verschwinden nicht. Sie ordnen sich nur neu.
+          en: Atoms are not created or destroyed. They only rearrange.
+  - type: section
+    id: beobachtung
+    title:
+      de: Das siehst du
+      en: What you see
+    blocks:
+      - type: text
+        text:
+          de: So läuft der Versuch ab. Eine Lehrkraft zeigt ihn; mach ihn nicht selbst nach.
+          en: This is how the experiment goes. A teacher demonstrates it; do not try it yourself.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete:
+            - brenner
+          sicherheit:
+            - schutzbrille
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            brennerAn:
+              de: Brenner an
+              en: Burner on
+            brennerAus:
+              de: Brenner aus
+              en: Burner off
+          schritte:
+            - satz:
+                de: Im Reagenzglas liegt ein Gemisch aus schwarzem Kupferoxid und grauem Eisenpulver.
+                en: The test tube holds a mixture of black copper oxide and grey iron powder.
+              inhalt:
+                feststoff: schwarz
+              stand:
+                brenner: false
+            - satz:
+                de: Der Brenner erhitzt das Gemisch. Es glüht auf.
+                en: The burner heats the mixture. It starts to glow.
+              inhalt:
+                feststoff: schwarz
+              stand:
+                brenner: true
+            - satz:
+                de: Nach dem Abkühlen siehst du rötliches Metall und einen dunklen Stoff.
+                en: After cooling you see reddish metal and a dark solid.
+              inhalt:
+                feststoff: braun
+              stand:
+                brenner: false
+        nojs:
+          de: "Versuch in drei Schritten, mit Schutzbrille: Im Reagenzglas liegt ein Gemisch aus schwarzem Kupferoxid
+            und grauem Eisenpulver. Der Brenner erhitzt es, es glüht auf. Nach dem Abkühlen sieht man rötliches Metall
+            und einen dunklen Stoff."
+          en: "Experiment in three steps, with safety goggles: the test tube holds a mixture of black copper oxide and
+            grey iron powder. The burner heats it and it starts to glow. After cooling you see reddish metal and a dark
+            solid."
+      - type: table
+        caption:
+          de: "Stoff: vorher und nachher"
+          en: "Substance: before and after"
+        header:
+          - de: "Vorher: Ausgangsstoffe"
+            en: "Before: reactants"
+          - de: "Nachher: Produkte"
+            en: "After: products"
+        rows:
+          - - de: "Kupferoxid: schwarzes Pulver"
+              en: "Copper oxide: black powder"
+            - de: "Kupfer: rötliches Metall"
+              en: "Copper: reddish metal"
+          - - de: "Eisen: graues Pulver"
+              en: "Iron: grey powder"
+            - de: "Eisenoxid: dunkler Stoff"
+              en: "Iron oxide: dark solid"
+      - type: text
+        text:
+          de: "Als Wortgleichung: Kupferoxid + Eisen → Kupfer + Eisenoxid. Den Pfeil liest du „reagieren zu“."
+          en: "As a word equation: copper oxide + iron → copper + iron oxide. Read the arrow as “react to form”."
+  - type: section
+    id: deutung
+    title:
+      de: So erklärst du es
+      en: How to explain it
+    blocks:
+      - type: text
+        text:
+          de: "Ein **Oxid** ist eine Verbindung mit Sauerstoff. Vorher steckt der Sauerstoff beim Kupfer, nachher beim
+            Eisen. Er ist also gewandert. Schalte die drei Zeitpunkte durch: Wer gibt ab, wer nimmt auf?"
+          en: "An **oxide** is a compound with oxygen. At first the oxygen sits with the copper, afterwards with the
+            iron. So it has moved. Step through the three moments: who gives and who takes?"
+      - type: vue-component
+        component: UebergabeAnzeige
+        props:
+          geber:
+            vorher: CuO
+            nachher: Cu
+            nameVorher:
+              de: Kupferoxid
+              en: Copper oxide
+            nameNachher:
+              de: Kupfer
+              en: Copper
+          nehmer:
+            vorher: Fe
+            nachher: FeO
+            nameVorher:
+              de: Eisen
+              en: Iron
+            nameNachher:
+              de: Eisenoxid
+              en: Iron oxide
+          was: O
+          saetze:
+            - de: Kupferoxid enthält Sauerstoff. Eisen hat keinen.
+              en: Copper oxide contains oxygen. Iron has none.
+            - de: Kupferoxid gibt Sauerstoff ab. Eisen nimmt ihn auf.
+              en: Copper oxide gives oxygen away. Iron takes it.
+            - de: Kupfer ist übrig, Eisenoxid ist entstanden.
+              en: Copper is left and iron oxide has formed.
+          gleichung: CuO + Fe → Cu + FeO
+          worte:
+            geber:
+              de: gibt ab
+              en: gives
+            nehmer:
+              de: nimmt auf
+              en: takes
+            vorher:
+              de: vorher
+              en: before
+            uebergabe:
+              de: Übergabe
+              en: handover
+            nachher:
+              de: nachher
+              en: after
+            zeitpunkt:
+              de: Zeitpunkt
+              en: Moment
+            teilchen:
+              de: Teilchen
+              en: Particles
+            formel:
+              de: Formel
+              en: Formula
+        nojs:
+          de: "Links gibt Kupferoxid (CuO) ein Sauerstoff-Atom ab, rechts nimmt Eisen (Fe) es auf. Danach sind Kupfer
+            (Cu) und Eisenoxid (FeO) da: CuO + Fe → Cu + FeO."
+          en: "On the left, copper oxide (CuO) gives an oxygen atom away; on the right, iron (Fe) takes it. Afterwards
+            there are copper (Cu) and iron oxide (FeO): CuO + Fe → Cu + FeO."
+      - type: definition
+        term:
+          de: Oxidation
+          en: Oxidation
+        explanation:
+          de: Ein Stoff nimmt Sauerstoff auf. Er wird **oxidiert**, wie hier das Eisen.
+          en: A substance takes up oxygen. It is **oxidised**, like the iron here.
+      - type: definition
+        term:
+          de: Reduktion
+          en: Reduction
+        explanation:
+          de: Ein Stoff gibt Sauerstoff ab. Er wird **reduziert**, wie hier das Kupferoxid.
+          en: A substance gives up oxygen. It is **reduced**, like the copper oxide here.
+      - type: definition
+        term:
+          de: Redoxreaktion
+          en: Redox reaction
+        explanation:
+          de: "**Red**uktion und **Ox**idation in einer Reaktion, gleichzeitig."
+          en: "**Red**uction and **ox**idation in one reaction, at the same time."
+      - type: vue-component
+        component: AtomBilanzAnzeige
+        props:
+          links:
+            - formel:
+                de: CuO
+                en: CuO
+              atome:
+                - symbol:
+                    de: Cu
+                    en: Cu
+                  anzahl: 1
+                - symbol:
+                    de: O
+                    en: O
+                  anzahl: 1
+            - formel:
+                de: Fe
+                en: Fe
+              atome:
+                - symbol:
+                    de: Fe
+                    en: Fe
+                  anzahl: 1
+          rechts:
+            - formel:
+                de: Cu
+                en: Cu
+              atome:
+                - symbol:
+                    de: Cu
+                    en: Cu
+                  anzahl: 1
+            - formel:
+                de: FeO
+                en: FeO
+              atome:
+                - symbol:
+                    de: Fe
+                    en: Fe
+                  anzahl: 1
+                - symbol:
+                    de: O
+                    en: O
+                  anzahl: 1
+          start:
+            - 1
+            - 1
+            - 1
+            - 1
+          fest: true
+          texte:
+            formel:
+              de: Formel
+              en: Formula
+            teilchen:
+              de: Teilchen
+              en: Particles
+            pfeil:
+              de: reagiert zu
+              en: reacts to form
+            weniger:
+              de: weniger {formel}
+              en: fewer {formel}
+            mehr:
+              de: mehr {formel}
+              en: more {formel}
+            atomart:
+              de: Atomart
+              en: Atom
+            links:
+              de: links
+              en: left
+            rechts:
+              de: rechts
+              en: right
+            vergleich:
+              de: Vergleich
+              en: Comparison
+            gleich:
+              de: gleich viele
+              en: equal
+            linksFehlen:
+              de: links fehlen {n}
+              en: left is short {n}
+            rechtsFehlen:
+              de: rechts fehlen {n}
+              en: right is short {n}
+            ausgeglichen:
+              de: "Ausgeglichen: Kein Atom geht verloren."
+              en: "Balanced: no atom gets lost."
+            unausgeglichen:
+              de: Nicht ausgeglichen.
+              en: Not balanced.
+            kuerzbar:
+              de: Alle Zahlen sind durch {n} teilbar.
+              en: All numbers can be divided by {n}.
+        nojs:
+          de: "CuO + Fe → Cu + FeO: Links und rechts stehen je 1 Cu-, 1 O- und 1 Fe-Atom. Die Kugeln zählen nur Atome."
+          en: "CuO + Fe → Cu + FeO: there is 1 Cu, 1 O and 1 Fe atom on each side. The balls only count atoms."
+      - type: text
+        text:
+          de:
+            "FeO ist die Formel, mit der Schulgleichungen dieses Eisenoxid schreiben. Zähl nach: Geht ein Atom verloren?
+            Die Kugeln zählen Atome. In den festen Oxiden bilden viele Teilchen ein Gitter, keine einzelnen Paare."
+          en: "FeO is the formula school equations use for this iron oxide. Count: does any atom get lost? The balls
+            count atoms. In the solid oxides many particles form a lattice, not separate pairs."
+      - type: note
+        title:
+          de: Merke
+          en: Remember
+        blocks:
+          - type: text
+            text:
+              de: Bei Sauerstoff wird der **Nehmer** oxidiert und der **Geber** reduziert. Gibt ein Stoff Sauerstoff ab,
+                nimmt ihn ein anderer auf. Deshalb laufen beide Vorgänge zusammen ab.
+              en:
+                With oxygen, the **taker** is oxidised and the **giver** is reduced. If one substance gives oxygen away,
+                another one takes it. That is why both happen together.
+  - type: section
+    id: uebung
+    title:
+      de: Jetzt du
+      en: Your turn
+    blocks:
+      - type: single-choice
+        id: magnesium-kupferoxid
+        text:
+          de: "Magnesium reagiert mit Kupferoxid: Mg + CuO → MgO + Cu. Welcher Stoff wird oxidiert?"
+          en: "Magnesium reacts with copper oxide: Mg + CuO → MgO + Cu. Which substance is oxidised?"
+        options:
+          - text:
+              de: Kupferoxid
+              en: Copper oxide
+            correct: false
+            info:
+              de: Kupferoxid hat vorher Sauerstoff und nachher nicht mehr. Schau, was das für die Wörter bedeutet.
+              en: Copper oxide has oxygen before and no longer afterwards. Think about what that means for the words.
+          - text:
+              de: Kupfer
+              en: Copper
+            correct: false
+            info:
+              de: Kupfer ist ein Produkt. Oxidiert wird ein Ausgangsstoff, der Sauerstoff aufnimmt.
+              en: Copper is a product. What gets oxidised is a reactant that takes up oxygen.
+          - text:
+              de: Magnesium
+              en: Magnesium
+            correct: true
+            info:
+              de: Magnesium hat vorher keinen Sauerstoff und steckt nachher in MgO.
+              en: Magnesium has no oxygen before and ends up in MgO.
+          - text:
+              de: Magnesiumoxid
+              en: Magnesium oxide
+            correct: false
+            info:
+              de: Magnesiumoxid entsteht erst. Es ist das Produkt, nicht der oxidierte Ausgangsstoff.
+              en: Magnesium oxide is only formed. It is the product, not the reactant that is oxidised.
+        explanation:
+          de: Oxidiert wird der Ausgangsstoff, der den Sauerstoff bekommt.
+          en: The reactant that receives the oxygen is the one oxidised.
+        hint:
+          de: Vergleiche, wer vor und nach dem Pfeil ein O bei sich hat.
+          en: Compare who has an O before and after the arrow.
+      - type: matching
+        id: rollen-zink
+        text:
+          de: "Neue Reaktion: ZnO + Mg → MgO + Zn (Zn = Zink). Was passt zu welchem Stoff?"
+          en: "A new reaction: ZnO + Mg → MgO + Zn (Zn = zinc). Match each substance."
+        pairs:
+          - left:
+              de: Zinkoxid (ZnO)
+              en: Zinc oxide (ZnO)
+            right:
+              de: wird reduziert
+              en: is reduced
+          - left:
+              de: Magnesium (Mg)
+              en: Magnesium (Mg)
+            right:
+              de: wird oxidiert
+              en: is oxidised
+          - left:
+              de: Zink (Zn)
+              en: Zinc (Zn)
+            right:
+              de: Metall, das frei wird
+              en: metal that is set free
+          - left:
+              de: Magnesiumoxid (MgO)
+              en: Magnesium oxide (MgO)
+            right:
+              de: neu entstandenes Oxid
+              en: newly formed oxide
+        explanation:
+          de: Zinkoxid gibt Sauerstoff ab, Magnesium nimmt ihn auf.
+          en: Zinc oxide gives oxygen away, magnesium takes it.
+        hint:
+          de: Folge dem O von links nach rechts.
+          en: Follow the O from left to right.
+      - type: true-false
+        id: sauerstoff-verschwindet
+        text:
+          de: Beim Glühen verschwindet der Sauerstoff aus dem Kupferoxid. Deshalb bleibt Kupfer übrig.
+          en: During glowing the oxygen disappears from the copper oxide. That is why copper is left.
+        answer: false
+        explanation:
+          de: Kein Atom verschwindet. Der Sauerstoff steckt danach im Eisenoxid.
+          en: No atom disappears. Afterwards the oxygen is in the iron oxide.
+        hint:
+          de: Zähl die O-Atome auf beiden Seiten.
+          en: Count the O atoms on both sides.
+      - type: number
+        id: aluminium-atome
+        text:
+          de: Aluminium nimmt Kupferoxid den Sauerstoff ab und bildet Al₂O₃. Wie viele Al-Atome braucht man für 6 CuO?
+          en: Aluminium takes the oxygen from copper oxide and forms Al₂O₃. How many Al atoms are needed for 6 CuO?
+        answer: 4
+        tolerance: 0
+        mistakes:
+          - answer: 6
+            message:
+              de: "Du hast je O-Atom ein Al-Atom gerechnet. Schau in die Formel Al₂O₃: Wie viele O kommen auf 2 Al?"
+              en: "You counted one Al atom per O atom. Look at Al₂O₃: how many O go with 2 Al?"
+          - answer: 2
+            message:
+              de: Du hast die Al₂O₃-Einheiten gezählt. Gefragt sind die Atome.
+              en: You counted the Al₂O₃ units. The question asks for atoms.
+          - answer: 12
+            message:
+              de: Du hast zu jedem O zwei Al genommen. Die 2 und die 3 in Al₂O₃ gehören zu einer Einheit.
+              en: You took two Al for every O. The 2 and the 3 in Al₂O₃ belong to one unit.
+        explanation:
+          de: "6 CuO liefern 6 O-Atome. Je 3 O verbinden sich mit 2 Al: Das sind 2 Einheiten Al₂O₃ mit 4 Al-Atomen."
+          en: "6 CuO supply 6 O atoms. Every 3 O combine with 2 Al: that is 2 units of Al₂O₃ with 4 Al atoms."
+        hint:
+          de: Zähl zuerst die O-Atome.
+          en: Count the O atoms first.
+      - type: text
+        text:
+          de: Geschafft? Dann geht es weiter mit der Frage, welches Metall einem anderen den Sauerstoff wegnehmen kann.
+          en: Done? Next comes the question of which metal can take oxygen away from another.

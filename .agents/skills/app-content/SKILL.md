@@ -28,6 +28,10 @@ Keine Klassenstufe in Titel, Texten, README oder Katalog.
 
 Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauende Session und trägt sie hier nach.
 
+- `sauerstoff/oxidation-und-reduktion` (Musterseite): `woher-kupfer`, `magnesium-kupferoxid`, `rollen-zink`,
+  `sauerstoff-verschwindet`, `aluminium-atome`. Aufbau: C-02, Vorher-Nachher-Tabelle (zwei Spalten, passt bei 360 px),
+  C-06, `definition`-Blöcke, C-04 mit `fest: true`, Merkkasten.
+
 ## Content structure
 
 - Abschnitte je Seite, gleiche ids: `einstieg` (erste Aufgabe vor der Erklärung, die Seite beantwortet sie),
