@@ -39,13 +39,13 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Noble and base metals”
 
-Which metal takes oxygen away from another? Experiments give us a series.
+Welding rails with powder. Experiments with metals and oxides give us a series.
 
 ### Welding without a factory
 
-Two rails are to be welded, far from any factory. For that a powder of **aluminium** and **iron oxide** is ignited.
+Railway rails can be welded right beside the track. For this, a powder of **aluminium** and **iron oxide** is ignited. Iron oxide is a compound of iron and oxygen.
 
-By the end you can predict which metal takes oxygen away from another.
+By the end you can predict whether substances like these react with each other.
 
 Interactive: Guess: what happens to the oxygen? It moves to the aluminium, the iron is left over / It stays with the iron, only the aluminium melts / It burns up along the way, both metals are left over. Keep your guess in mind.
 

@@ -43,7 +43,9 @@ Ein Eisennagel steht in blauer Lösung. Was geschieht, wenn niemand Sauerstoff d
 
 ### Ein Nagel im blauen Glas
 
-In der Werkstatt steht ein Glas mit blauer **Kupfersulfat-Lösung**. Darin sind Kupfer-Ionen (Cu²⁺) und Sulfat-Ionen (SO₄²⁻). Jemand stellt einen Eisennagel hinein. Am Ende dieser Seite kannst du vorhersagen, ob zwischen solchen Teilchen etwas übergeht.
+Ein grauer Eisennagel liegt neben einem Glas mit blauer Flüssigkeit. Sie heißt **Kupfersulfat-Lösung**. Kupfersulfat ist ein Salz. Gleich stellt eine Lehrkraft den Nagel hinein.
+
+Am Ende dieser Seite kannst du vorhersagen, ob ein Metall in solcher Lösung reagiert.
 
 Interaktiv: Vermute: Was passiert am Nagel? Er überzieht sich blau, wie die Lösung / Er überzieht sich rötlich, wie Kupfer / Er bleibt grau, weil Sauerstoff fehlt. Merk dir deine Vermutung.
 
@@ -56,6 +58,8 @@ Interaktiv: Versuch mit Schutzbrille (Kupfersulfat-Lösung 0,1 mol/L, Achtung: r
 Bild: Zwei Gläser mit blauer Lösung und je einem Eisennagel. Im Glas 1 ist der Nagel grau, im Glas 2 hat er unten einen rötlichen Belag. Bildunterschrift: **Stoff.** 1: am Anfang. 2: später. Der Belag ist Kupfer.
 
 ### So erklärst du es
+
+In der blauen Lösung sind geladene Teilchen. Es sind Kupfer-Ionen (Cu²⁺) und Sulfat-Ionen (SO₄²⁻).
 
 Am Anfang sind Eisen-Atome (Fe) und Kupfer-Ionen (Cu²⁺) da, am Ende Eisen-Ionen (Fe²⁺) und Kupfer-Atome (Cu). Überlege zuerst: Was muss dabei von wem zu wem wandern? Dann schalte im Bild die drei Zeitpunkte durch.
 

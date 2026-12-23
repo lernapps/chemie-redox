@@ -39,17 +39,19 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The galvanic cell”
 
-From a lemon to the Daniell cell. Where does the voltage come from?
+Two metals are stuck into a lemon. Where does the voltage come from?
 
 ### Current from a lemon
 
-Someone pushes a zinc sheet and a copper sheet into a lemon and connects both to a **voltmeter**, a device that measures voltage (in volts, V). The two sheets are the **terminals**: the voltage is between them. By the end of this page you can explain where the voltage comes from.
+You know lemons from the kitchen. Someone pushes two metal sheets into one, one zinc and one copper. Both sheets are then connected to a **voltmeter**. This device measures **voltage**. Voltage is what drives a current.
+
+By the end you can explain where the voltage comes from.
 
 Interactive: Guess: what supplies the electrical energy here? Stored electricity in the lemon juice / A small battery inside the voltmeter / A chemical reaction at the metal sheets. Keep your guess in mind.
 
 ### What you see
 
-The voltmeter shows a voltage. A single lemon, however, does not light an ordinary lamp or LED. The experiment is harmless to repeat; do not eat the lemon afterwards.
+The sheets are the **terminals**. The voltmeter shows a voltage between them. A single lemon, however, does not light an ordinary lamp or LED. The experiment is harmless to repeat; do not eat the lemon afterwards.
 
 Picture: A lemon with a grey zinc sheet (Zn) and a reddish copper sheet (Cu), both connected by wires to a voltmeter. Caption: **Substance.** A lemon with a zinc sheet (grey) and a copper sheet (reddish).
 

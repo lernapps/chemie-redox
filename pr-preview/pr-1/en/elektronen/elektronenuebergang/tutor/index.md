@@ -43,7 +43,9 @@ An iron nail stands in a blue solution. What happens when nobody adds any oxygen
 
 ### A nail in a blue glass
 
-In the workshop there is a glass of blue **copper sulfate solution**. It contains copper ions (Cu²⁺) and sulfate ions (SO₄²⁻). Someone puts an iron nail into it. By the end of this page you can predict whether something passes between such particles.
+A grey iron nail lies next to a glass with a blue liquid. It is called **copper sulfate solution**. Copper sulfate is a salt. A teacher is about to put the nail into it.
+
+By the end of this page you can predict whether a metal reacts in such a solution.
 
 Interactive: Guess: what happens at the nail? It gets a blue coat, like the solution / It gets a reddish coat, like copper / It stays grey, because oxygen is missing. Keep your guess in mind.
 
@@ -56,6 +58,8 @@ Interactive: Experiment with safety goggles (copper sulfate solution 0.1 mol/L, 
 Picture: Two glasses of blue solution, each with an iron nail. In glass 1 the nail is grey, in glass 2 its lower part has a reddish coating. Caption: **Substance.** 1: at the start. 2: later. The coating is copper.
 
 ### How to explain it
+
+The blue solution contains charged particles. They are copper ions (Cu²⁺) and sulfate ions (SO₄²⁻).
 
 At the start there are iron atoms (Fe) and copper ions (Cu²⁺), at the end iron ions (Fe²⁺) and copper atoms (Cu). Think first: what has to move from whom to whom? Then step through the three moments in the picture.
 

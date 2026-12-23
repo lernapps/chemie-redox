@@ -43,9 +43,9 @@ Sauerstoff wechselt den Partner: an einem Versuch sehen, wer ihn abgibt und wer 
 
 ### Schwarz rein, Rot raus
 
-Stell dir vor, du brauchst Kupfer für einen Draht, hast aber nur ein schwarzes Pulver: **Kupferoxid**, eine Verbindung aus Kupfer und Sauerstoff. Jemand mischt graues Eisenpulver dazu und erhitzt beides. Danach ist rotes Kupfer da.
+In vielen Stromkabeln steckt das Metall Kupfer. Stell dir vor, du brauchst Kupfer, hast aber nur schwarzes Pulver. Darin ist das Kupfer mit Sauerstoff verbunden: Es ist **Kupferoxid**. Im Chemieraum mischt eine Lehrkraft graues Eisenpulver dazu und erhitzt beides. Danach ist rotes Kupfer da.
 
-Am Ende dieser Seite kannst du sagen, welcher Stoff dabei was abgibt und was aufnimmt.
+Am Ende dieser Seite kannst du sagen, welcher Stoff dabei was abgibt und aufnimmt.
 
 Interaktiv: Vermute: Wer nimmt dem Kupferoxid den Sauerstoff ab? Die Luft über dem Gemisch / Die Flamme unter dem Glas / Das Eisen aus dem Gemisch. Merk dir deine Vermutung.
 

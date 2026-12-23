@@ -39,13 +39,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Edle und unedle Metalle“
 
-Welches Metall nimmt einem anderen den Sauerstoff weg? Aus Versuchen entsteht eine Reihe.
+Schienen schweißen mit Pulver. Aus Versuchen mit Metallen und Oxiden entsteht eine Reihe.
 
 ### Schweißen ohne Fabrik
 
-Zwei Schienen sollen verschweißt werden, weit weg von jeder Fabrik. Dafür zündet man ein Pulver aus **Aluminium** und **Eisenoxid**.
+Bahnschienen lassen sich direkt an der Strecke verschweißen. Dafür zündet man ein Pulver aus **Aluminium** und **Eisenoxid**. Eisenoxid ist eine Verbindung aus Eisen und Sauerstoff.
 
-Am Ende kannst du vorhersagen, welches Metall einem anderen den Sauerstoff wegnimmt.
+Am Ende kannst du vorhersagen, ob solche Stoffe miteinander reagieren.
 
 Interaktiv: Vermute: Was passiert mit dem Sauerstoff? Er geht zum Aluminium, das Eisen bleibt übrig / Er bleibt beim Eisen, das Aluminium schmilzt / Er verbrennt mit, beide Metalle bleiben übrig. Merk dir deine Vermutung.
 

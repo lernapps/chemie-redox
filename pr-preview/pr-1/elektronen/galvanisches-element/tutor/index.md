@@ -39,17 +39,19 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Das galvanische Element“
 
-Von der Zitrone zum Daniell-Element. Woher kommt die Spannung?
+Zwei Metalle stecken in einer Zitrone. Woher kommt die Spannung?
 
 ### Strom aus der Zitrone
 
-Jemand steckt ein Zinkblech und ein Kupferblech in eine Zitrone und verbindet beide mit einem **Voltmeter**, einem Messgerät für Spannung (in Volt, V). Die beiden Bleche sind die **Pole**: Zwischen ihnen liegt die Spannung. Am Ende dieser Seite kannst du erklären, woher die Spannung kommt.
+Eine Zitrone kennst du aus der Küche. Jemand steckt zwei Bleche hinein, eines aus Zink, eines aus Kupfer. Beide Bleche werden mit einem **Voltmeter** verbunden. Dieses Gerät misst die **Spannung**. Spannung ist das, was Strom antreibt.
+
+Am Ende kannst du erklären, woher die Spannung kommt.
 
 Interaktiv: Vermute: Was liefert hier die elektrische Energie? Gespeicherter Strom im Saft der Zitrone / Eine kleine Batterie in dem Voltmeter / Eine chemische Reaktion an den Blechen. Merk dir deine Vermutung.
 
 ### Das siehst du
 
-Das Voltmeter zeigt eine Spannung. Eine einzelne Zitrone bringt aber keine gewöhnliche Lampe oder LED zum Leuchten. Zum Nachmachen ist der Versuch harmlos; iss die Zitrone danach nicht mehr.
+Die Bleche sind die **Pole**. Zwischen ihnen zeigt das Voltmeter eine Spannung. Eine einzelne Zitrone bringt aber keine gewöhnliche Lampe oder LED zum Leuchten. Zum Nachmachen ist der Versuch harmlos; iss die Zitrone danach nicht mehr.
 
 Bild: Eine Zitrone mit einem grauen Zinkblech (Zn) und einem rötlichen Kupferblech (Cu), beide durch Drähte mit einem Voltmeter verbunden. Bildunterschrift: **Stoff.** Eine Zitrone mit Zinkblech (grau) und Kupferblech (rötlich).
 

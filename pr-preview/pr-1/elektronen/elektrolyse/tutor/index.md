@@ -43,7 +43,9 @@ Aus Metall und Iod ist ein Salz geworden. Wie holt man das Metall zurück?
 
 ### Das Salz ist da, das Metall fehlt
 
-Zink und Iod reagieren von selbst zu Zinkiodid, einem Salz. Jetzt liegt nur das Salz vor, gelöst in Wasser. Du willst das Metall zurück. Am Ende dieser Seite kannst du sagen, wie man die Reaktion umkehrt.
+Aus dem Metall Zink und dem Stoff Iod ist ein Salz geworden. Die beiden haben von selbst reagiert. Das Salz heißt **Zinkiodid** und ist in Wasser gelöst. Du willst das Metall zurückhaben.
+
+Am Ende dieser Seite kannst du sagen, wie man die Reaktion umkehrt.
 
 Interaktiv: Vermute: Wie bekommst du Zink und Iod zurück? Lange warten, bis sie sich umkehrt / Ein Kupferblech hineinstellen / Strom von außen hindurchschicken / Das Wasser ganz verdampfen lassen. Merk dir deine Vermutung.
 

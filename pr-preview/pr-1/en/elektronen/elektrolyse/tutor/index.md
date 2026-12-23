@@ -43,7 +43,9 @@ Metal and iodine have turned into a salt. How do you get the metal back?
 
 ### The salt is there, the metal is missing
 
-Zinc and iodine react by themselves to zinc iodide, a salt. Now you only have the salt, dissolved in water. You want the metal back. By the end of this page you can say how the reaction is reversed.
+The metal zinc and the substance iodine have turned into a salt. The two reacted by themselves. The salt is called **zinc iodide** and is dissolved in water. You want the metal back.
+
+By the end of this page you can say how the reaction is reversed.
 
 Interactive: Guess: how do you get zinc and iodine back? Wait long until it reverses / Put a copper sheet in / Send current through from outside / Let all of the water evaporate away. Keep your guess in mind.
 

@@ -43,9 +43,9 @@ Oxygen changes partners: use an experiment to see who gives it away and who take
 
 ### Black in, red out
 
-Imagine you need copper for a wire, but you only have a black powder: **copper oxide**, a compound of copper and oxygen. Someone mixes grey iron powder into it and heats both. Afterwards there is red copper.
+Many electric cables contain the metal copper. Imagine you need copper, but you only have black powder. In it, the copper is joined with oxygen: it is **copper oxide**. In the chemistry room a teacher mixes in grey iron powder and heats both. Afterwards there is red copper.
 
-By the end of this page you can say which substance gives something away and which one takes it.
+By the end of this page you can say which substance gives and takes what.
 
 Interactive: Guess: who takes the oxygen from the copper oxide? The air above the mixture / The flame under the glass / The iron in the mixture. Keep your guess in mind.
 
