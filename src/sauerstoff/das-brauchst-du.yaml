@@ -3,6 +3,10 @@ title:
   de: "Das brauchst du: Sauerstoff"
   en: "What you need: oxygen"
 recap: [chemie/reaktionsgleichung-aufstellen, chemie/verbrennung, chemie/metalle-und-nichtmetalle]
+recapTitles:
+  chemie/reaktionsgleichung-aufstellen: { de: Reaktionsgleichungen aufstellen, en: Balancing chemical equations }
+  chemie/verbrennung: { de: Verbrennung, en: Combustion }
+  chemie/metalle-und-nichtmetalle: { de: Metalle und Nichtmetalle, en: Metals and non-metals }
 blocks:
   - type: text
     text:

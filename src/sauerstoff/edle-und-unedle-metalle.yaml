@@ -10,7 +10,7 @@ competencies:
 blocks:
   - type: section
     id: einstieg
-    title: { de: Eisen mitten auf der Strecke, en: Iron in the middle of the track }
+    title: { de: Schweißen ohne Fabrik, en: Welding without a factory }
     blocks:
       - type: text
         text:
@@ -22,13 +22,6 @@ blocks:
         options:
           - text:
               {
-                de: "Er geht zum Aluminium, übrig bleibt Eisen.",
-                en: "It moves to the aluminium and iron is left over.",
-              }
-            correct: true
-            info: { de: "So entsteht das flüssige Eisen.", en: "That is how the liquid iron forms." }
-          - text:
-              {
                 de: "Er bleibt beim Eisen, denn Eisen hält ihn fest.",
                 en: "It stays with the iron, because iron holds on to it.",
               }
@@ -38,6 +31,13 @@ blocks:
                 de: "Dann gäbe es kein flüssiges Eisen zum Schweißen.",
                 en: "Then there would be no liquid iron for welding.",
               }
+          - text:
+              {
+                de: "Er geht zum Aluminium, übrig bleibt Eisen.",
+                en: "It moves to the aluminium and iron is left over.",
+              }
+            correct: true
+            info: { de: "So entsteht das flüssige Eisen.", en: "That is how the liquid iron forms." }
           - text: { de: "Er verbrennt und ist danach weg.", en: "It burns up and is gone afterwards." }
             correct: false
             info:
@@ -60,7 +60,7 @@ blocks:
         term: { de: Thermit-Verfahren, en: Thermite process }
         explanation:
           {
-            de: "Aluminium holt Eisenoxid den Sauerstoff, dabei wird Eisen flüssig.",
+            de: "Aluminium holt dem Eisenoxid den Sauerstoff weg, dabei wird das Eisen flüssig.",
             en: "Aluminium takes oxygen from iron oxide, and the iron melts.",
           }
       - type: figure
@@ -75,22 +75,24 @@ blocks:
         licence: CC0-1.0
       - type: text
         text:
-          de: "Auch andere Paare wurden erhitzt: Manchmal passiert etwas, manchmal nichts."
-          en: "Other pairs have been heated too: sometimes something happens, sometimes nothing."
+          de: "Bei anderen Paaren passiert manchmal etwas, manchmal nichts."
+          en: "With other pairs, sometimes something happens, sometimes nothing."
       - type: table
-        caption: { de: "Stoff: Metall + Oxid erhitzt", en: "Substance: metal + oxide heated" }
+        caption: { de: "Stoff: Metall und Oxid erhitzt", en: "Substance: metal and oxide heated" }
         header:
-          - { de: Metall, en: Metal }
-          - { de: Oxid, en: Oxide }
+          - { de: Metall + Oxid, en: Metal + oxide }
           - { de: "Reaktion?", en: "Reaction?" }
         rows:
-          - [{ de: Magnesium, en: Magnesium }, { de: Aluminiumoxid, en: Aluminium oxide }, { de: ja, en: "yes" }]
-          - [{ de: Aluminium, en: Aluminium }, { de: Zinkoxid, en: Zinc oxide }, { de: ja, en: "yes" }]
-          - [{ de: Zink, en: Zinc }, { de: Eisenoxid, en: Iron oxide }, { de: ja, en: "yes" }]
-          - [{ de: Eisen, en: Iron }, { de: Kupferoxid, en: Copper oxide }, { de: ja, en: "yes" }]
-          - [{ de: Kupfer, en: Copper }, { de: Silberoxid, en: Silver oxide }, { de: ja, en: "yes" }]
-          - [{ de: Kupfer, en: Copper }, { de: Eisenoxid, en: Iron oxide }, { de: nein, en: "no" }]
-          - [{ de: Eisen, en: Iron }, { de: Aluminiumoxid, en: Aluminium oxide }, { de: nein, en: "no" }]
+          - [{ de: Magnesium + Zinkoxid, en: Magnesium + zinc oxide }, { de: ja, en: "yes" }]
+          - [{ de: Aluminium + Zinkoxid, en: Aluminium + zinc oxide }, { de: ja, en: "yes" }]
+          - [{ de: Zink + Eisenoxid, en: Zinc + iron oxide }, { de: ja, en: "yes" }]
+          - [{ de: Eisen + Kupferoxid, en: Iron + copper oxide }, { de: ja, en: "yes" }]
+          - [{ de: Kupfer + Eisenoxid, en: Copper + iron oxide }, { de: nein, en: "no" }]
+          - [{ de: Eisen + Aluminiumoxid, en: Iron + aluminium oxide }, { de: nein, en: "no" }]
+      - type: text
+        text:
+          de: "Silberoxid gibt seinen Sauerstoff schon beim Erhitzen ab, ohne zweites Metall. Silber hält ihn also noch schwächer als Kupfer."
+          en: "Silver oxide gives off its oxygen just by heating, with no second metal. So silver holds it even more weakly than copper."
   - type: section
     id: deutung
     title: { de: So erklärst du es, en: How to explain it }
@@ -117,36 +119,66 @@ blocks:
       - type: definition
         term: { de: Unedles Metall, en: Base metal }
         explanation:
-          de: Ein Metall, das leicht mit Sauerstoff reagiert und anderen Oxiden den Sauerstoff wegnehmen kann.
-          en: A metal that reacts readily with oxygen and can take oxygen from other oxides.
+          de: Ein Metall, das leicht mit Sauerstoff reagiert und den Oxiden vieler anderer Metalle den Sauerstoff wegnehmen kann.
+          en: A metal that reacts readily with oxygen and can take oxygen from the oxides of many other metals.
       - type: definition
         term: { de: Edles Metall, en: Noble metal }
         explanation:
-          de: Ein Metall, das Sauerstoff nur schwach bindet. An der Luft reagiert Gold gar nicht, Kupfer erst beim Erhitzen deutlich.
-          en: A metal that binds oxygen only weakly. In air gold does not react at all, copper clearly only when heated.
+          de: "Ein Metall, das Sauerstoff nur schwach bindet. An der Luft reagiert Gold gar nicht, Kupfer erst beim Erhitzen deutlich. Edel und unedel vergleichen: Kupfer steht links vom noch edleren Silber."
+          en: "A metal that binds oxygen only weakly. In air gold does not react at all, copper clearly only when heated. Noble and base compare: copper is left of silver, which is nobler still."
       - type: note
-        title: { de: "Warum rostet Alufolie nicht?", en: "Why does aluminium foil not rust?" }
+        title:
+          {
+            de: "Warum wird Alufolie an der Luft nicht zerfressen?",
+            en: "Why is aluminium foil not eaten away in air?",
+          }
         blocks:
           - type: text
             text:
               de: "Aluminium ist unedel, bildet an der Luft aber sofort eine feste Oxidschicht. Sie schützt das Metall."
               en: "Aluminium is a base metal, but in air it instantly forms a firm oxide layer. It protects the metal."
-      - type: ordering
-        id: chrom-einordnen
+      - type: multiple-choice
+        id: welche-paare
         text:
-          de: "Neu dabei ist Chrom. Zwei Versuche: Aluminium nimmt Chromoxid den Sauerstoff weg. Chrom nimmt Eisenoxid den Sauerstoff weg. Ordne von unedel (oben) nach edel (unten)."
-          en: "Chromium is new. Two experiments: aluminium takes oxygen from chromium oxide. Chromium takes oxygen from iron oxide. Order from base (top) to noble (bottom)."
-        items:
-          - { de: Aluminium, en: Aluminium }
-          - { de: Chrom, en: Chromium }
-          - { de: Eisen, en: Iron }
-          - { de: Kupfer, en: Copper }
+          de: "Bei welchen Paaren nimmt das Metall dem Oxid den Sauerstoff weg? Wähle alle."
+          en: "In which pairs does the metal take oxygen from the oxide? Choose all."
+        options:
+          - text: { de: "Silber und Aluminiumoxid", en: "Silver and aluminium oxide" }
+            correct: false
+            info:
+              {
+                de: "Vergleiche die Plätze: Welches Metall steht weiter links?",
+                en: "Compare the positions: which metal is further left?",
+              }
+          - text: { de: "Magnesium und Kupferoxid", en: "Magnesium and copper oxide" }
+            correct: true
+            info: { de: "Magnesium steht weit links von Kupfer.", en: "Magnesium is far to the left of copper." }
+          - text: { de: "Aluminium und Silberoxid", en: "Aluminium and silver oxide" }
+            correct: true
+            info: { de: "Aluminium steht weit links von Silber.", en: "Aluminium is far to the left of silver." }
+          - text: { de: "Kupfer und Zinkoxid", en: "Copper and zinc oxide" }
+            correct: false
+            info:
+              {
+                de: "Vergleiche die Plätze: Welches Metall steht weiter links?",
+                en: "Compare the positions: which metal is further left?",
+              }
+          - text: { de: "Eisen und Magnesiumoxid", en: "Iron and magnesium oxide" }
+            correct: false
+            info:
+              {
+                de: "Vergleiche die Plätze: Welches Metall steht weiter links?",
+                en: "Compare the positions: which metal is further left?",
+              }
+          - text: { de: "Zink und Silberoxid", en: "Zinc and silver oxide" }
+            correct: true
+            info: { de: "Zink steht links von Silber.", en: "Zinc is to the left of silver." }
         explanation:
-          de: "Wer dem anderen den Sauerstoff wegnimmt, steht davor."
-          en: "Whoever takes the oxygen from the other comes first."
+          de: "Es reagiert nur, wenn das freie Metall in der Reihe links vom Metall im Oxid steht."
+          en: "A reaction happens only if the free metal is left of the metal in the oxide."
         hint:
-          de: "Lies jeden Versuch als „A steht vor B“. Kupfer und Eisen kennst du aus der Tabelle."
-          en: "Read each experiment as “A comes before B”. The table tells you about copper and iron."
+          de: "Such in jedem Paar beide Metalle in der Reihe. Das Oxid nennt sein Metall im Namen."
+          en: "Find both metals of each pair in the series. The oxide names its metal."
       - type: text
         text:
           de: "Eisen steckt in der Natur im **Erz**, meist als Eisenoxid. Im **Hochofen** kommen oben Erz und **Koks** hinein, unten heiße Luft. Aus dem Koks entsteht das Gas Kohlenstoffmonoxid (CO). Es nimmt dem Erz den Sauerstoff weg, und flüssiges **Roheisen** sammelt sich unten."
@@ -167,14 +199,26 @@ blocks:
           de: "Schnitt durch einen Hochofen: abwechselnde Schichten, oben Zugabe von Fe₂O₃ und C, unten heiße Luft (O₂) und flüssiges Eisen, CO steigt auf, CO₂ entweicht oben."
           en: "Section of a blast furnace: alternating layers, Fe₂O₃ and C added at the top, hot air (O₂) and liquid iron at the bottom, CO rises, CO₂ escapes at the top."
         caption:
-          de: "**Formel.** Braun ist Erz, schwarz Koks. Verfolge das O vom Erz bis nach oben."
-          en: "**Formula.** Brown is ore, black is coke. Follow the O from the ore to the top."
+          de: "**Stoff.** Braun ist Erz, schwarz Koks. Verfolge das O vom Erz bis nach oben."
+          en: "**Substance.** Brown is ore, black is coke. Follow the O from the ore to the top."
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
+      - type: text
+        text:
+          de: "Unten verbrennt Koks in der heißen Luft zu Kohlenstoffdioxid (CO₂):"
+          en: "At the bottom coke burns in the hot air to carbon dioxide (CO₂):"
       - type: formula
         formula: '\ce{C + O2 -> CO2}'
+      - type: text
+        text:
+          de: "Das CO₂ steigt auf, trifft auf glühenden Koks und wird zu CO:"
+          en: "The CO₂ rises, meets glowing coke and turns into CO:"
       - type: formula
         formula: '\ce{CO2 + C -> 2CO}'
+      - type: text
+        text:
+          de: "Das CO nimmt dem Eisenoxid den Sauerstoff weg:"
+          en: "The CO takes the oxygen from the iron oxide:"
       - type: formula
         formula: '\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}'
       - type: definition
@@ -188,48 +232,29 @@ blocks:
     id: uebung
     title: { de: Jetzt du, en: Your turn }
     blocks:
-      - type: multiple-choice
-        id: welche-paare
+      - type: matching
+        id: hochofen-aufgaben
         text:
-          de: "Bei welchen Paaren nimmt das Metall dem Oxid den Sauerstoff weg? Wähle alle."
-          en: "In which pairs does the metal take oxygen from the oxide? Choose all."
-        options:
-          - text: { de: "Magnesium und Kupferoxid", en: "Magnesium and copper oxide" }
-            correct: true
-            info: { de: "Magnesium steht weit links von Kupfer.", en: "Magnesium is far to the left of copper." }
-          - text: { de: "Silber und Aluminiumoxid", en: "Silver and aluminium oxide" }
-            correct: false
-            info:
-              {
-                de: "Vergleiche die Plätze: Welches Metall steht weiter links?",
-                en: "Compare the positions: which metal is further left?",
-              }
-          - text: { de: "Aluminium und Silberoxid", en: "Aluminium and silver oxide" }
-            correct: true
-            info: { de: "Aluminium steht weit links von Silber.", en: "Aluminium is far to the left of silver." }
-          - text: { de: "Kupfer und Zinkoxid", en: "Copper and zinc oxide" }
-            correct: false
-            info:
-              {
-                de: "Vergleiche die Plätze: Welches Metall steht weiter links?",
-                en: "Compare the positions: which metal is further left?",
-              }
-          - text: { de: "Zink und Silberoxid", en: "Zinc and silver oxide" }
-            correct: true
-            info: { de: "Zink steht links von Silber.", en: "Zinc is to the left of silver." }
-          - text: { de: "Eisen und Magnesiumoxid", en: "Iron and magnesium oxide" }
-            correct: false
-            info:
-              {
-                de: "Vergleiche die Plätze: Welches Metall steht weiter links?",
-                en: "Compare the positions: which metal is further left?",
-              }
+          de: "Hochofen: Ordne jedem Stoff zu, was er tut."
+          en: "Blast furnace: match each substance with what it does."
+        pairs:
+          - left: { de: Eisenoxid im Erz, en: Iron oxide in the ore }
+            right: { de: Gibt Sauerstoff ab und wird reduziert, en: Gives oxygen away and is reduced }
+          - left: { de: Koks, en: Coke }
+            right: { de: Liefert den Kohlenstoff für das Gas, en: Supplies the carbon for the gas }
+          - left: { de: Heiße Luft, en: Hot air }
+            right: { de: Liefert den Sauerstoff zum Verbrennen, en: Supplies the oxygen for burning }
+          - left: { de: Kohlenstoffmonoxid, en: Carbon monoxide }
+            right: { de: Nimmt dem Erz Sauerstoff weg und wird oxidiert, en: Takes oxygen from the ore and is oxidised }
+        distractors:
+          - { de: Gibt dem Eisen Sauerstoff und wird reduziert, en: Gives oxygen to the iron and is reduced }
+          - { de: "Wird selbst zu Eisen, weil es edel ist", en: "Turns into iron itself because it is noble" }
         explanation:
-          de: "Es reagiert nur, wenn das freie Metall in der Reihe links vom Metall im Oxid steht."
-          en: "A reaction happens only if the free metal is left of the metal in the oxide."
+          de: "Das Kohlenstoffmonoxid nimmt dem Eisenoxid den Sauerstoff weg und wird zu Kohlenstoffdioxid."
+          en: "Carbon monoxide takes oxygen from the iron oxide and becomes carbon dioxide."
         hint:
-          de: "Such in jedem Paar beide Metalle in der Reihe. Das Oxid nennt sein Metall im Namen."
-          en: "Find both metals of each pair in the series. The oxide names its metal."
+          de: "Verfolge im Bild, woher jeder Stoff kommt und was aus ihm wird."
+          en: "In the picture, follow where each substance comes from and what becomes of it."
       - type: generated
         id: oxide-zaehlen
         given:
@@ -256,29 +281,23 @@ blocks:
         hint:
           de: "Prüfe jedes Oxid einzeln: Steht {{m.name}} in der Redoxreihe links vom Metall im Oxid?"
           en: "Check each oxide on its own: is {{m.name}} left of the metal in the oxide in the redox series?"
-      - type: matching
-        id: hochofen-aufgaben
+      - type: ordering
+        id: chrom-einordnen
         text:
-          de: "Hochofen: Ordne jedem Stoff zu, was er tut."
-          en: "Blast furnace: match each substance with what it does."
-        pairs:
-          - left: { de: Eisenoxid im Erz, en: Iron oxide in the ore }
-            right: { de: Gibt Sauerstoff ab und wird reduziert, en: Gives oxygen away and is reduced }
-          - left: { de: Koks, en: Coke }
-            right: { de: Liefert den Kohlenstoff für das Gas, en: Supplies the carbon for the gas }
-          - left: { de: Heiße Luft, en: Hot air }
-            right: { de: Liefert den Sauerstoff zum Verbrennen, en: Supplies the oxygen for burning }
-          - left: { de: Kohlenstoffmonoxid, en: Carbon monoxide }
-            right: { de: Nimmt dem Erz Sauerstoff weg und wird oxidiert, en: Takes oxygen from the ore and is oxidised }
-        distractors:
-          - { de: Gibt dem Eisen Sauerstoff und wird reduziert, en: Gives oxygen to the iron and is reduced }
-          - { de: "Wird selbst zu Eisen, weil es edel ist", en: "Turns into iron itself because it is noble" }
+          de: "Neu dabei ist Chrom. Zwei Versuche: Aluminium nimmt Chromoxid den Sauerstoff weg. Chrom nimmt Eisenoxid den Sauerstoff weg. Ordne von unedel (oben) nach edel (unten)."
+          en: "Chromium is new. Two experiments: aluminium takes oxygen from chromium oxide. Chromium takes oxygen from iron oxide. Order from base (top) to noble (bottom)."
+        items:
+          - { de: Aluminium, en: Aluminium }
+          - { de: Chrom, en: Chromium }
+          - { de: Eisen, en: Iron }
+          - { de: Kupfer, en: Copper }
+          - { de: Silber, en: Silver }
         explanation:
-          de: "Das Kohlenstoffmonoxid nimmt dem Eisenoxid den Sauerstoff weg und wird zu Kohlenstoffdioxid."
-          en: "Carbon monoxide takes oxygen from the iron oxide and becomes carbon dioxide."
+          de: "Wer dem anderen den Sauerstoff wegnimmt, steht davor."
+          en: "Whoever takes the oxygen from the other comes first."
         hint:
-          de: "Verfolge im Bild, woher jeder Stoff kommt und wohin er sein O gibt."
-          en: "In the picture, follow where each substance comes from and where its O goes."
+          de: "Lies jeden Versuch als „A steht vor B“. Eisen und Kupfer findest du in der Tabelle, Silber im Bild der Reihe."
+          en: "Read each experiment as “A comes before B”. The table tells you about iron and copper, the picture of the series about silver."
       - type: text
         text:
           de: "Geschafft! Rückblick: Sauerstoff wechselt den Partner. Wer ihn aufnimmt, wird oxidiert, wer ihn abgibt, reduziert. Und die Redoxreihe sagt, in welche Richtung er wandert. Offen bleibt: Gibt es Redoxreaktionen ganz ohne Sauerstoff? Das klärt das nächste Kapitel."

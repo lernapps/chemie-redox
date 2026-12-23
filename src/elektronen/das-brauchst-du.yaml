@@ -3,6 +3,10 @@ title:
   de: "Das brauchst du: Elektronen"
   en: "What you need: electrons"
 recap: [chemie/ionen-bilden, chemie/elektrische-leitfaehigkeit, chemie/energieumwandlung-bei-reaktionen]
+recapTitles:
+  chemie/ionen-bilden: { de: Ionenbildung, en: Formation of ions }
+  chemie/elektrische-leitfaehigkeit: { de: Elektrische Leitfähigkeit, en: Electrical conductivity }
+  chemie/energieumwandlung-bei-reaktionen: { de: Energieumwandlung bei Reaktionen, en: Energy conversion in reactions }
 blocks:
   - type: text
     text:

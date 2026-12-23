@@ -1,4 +1,5 @@
 <script setup lang="ts">
+// Copy of C-04 from lernapps/chemie-gleichungen, commit 08b4be8 (origin/vorgaben:konzepte/komponenten/C-04/README.md).
 // C-04 Atom-Bilanz (konzepte/C-04-atom-bilanz.md): the learner changes the numbers before the formulas; the particles
 // and the counting table show at once whether as many atoms stand left as right. The formulas never change. It is a
 // figure to try out, not an exercise. Copy template: all texts come as props, the colours of the page from its variables.

@@ -34,20 +34,21 @@ blocks:
           en: "Guess: where does the copper come from?"
         options:
           - text:
+              de: Aus dem Kupferoxid, in dem es schon gebunden war
+              en: From the copper oxide, where it was already bound
+            correct: true
+            info:
+              de:
+                Die Kupfer-Atome waren die ganze Zeit da, gebunden an Sauerstoff. Deshalb sah der Stoff nicht wie Kupfer
+                aus.
+              en: The copper atoms were there all along, bound to oxygen. That is why the substance did not look like copper.
+          - text:
               de: Aus dem Eisen, das sich durch die Hitze in Kupfer verwandelt
               en: From the iron, which heat turns into copper
             correct: false
             info:
               de: Eisen und Kupfer sind verschiedene Elemente. Eine chemische Reaktion macht aus Eisen-Atomen keine Kupfer-Atome.
               en: Iron and copper are different elements. A chemical reaction does not turn iron atoms into copper atoms.
-          - text:
-              de: Aus dem Kupferoxid, in dem es schon gebunden war
-              en: From the copper oxide, where it was already bound
-            correct: true
-            info:
-              de: Die Kupfer-Atome waren die ganze Zeit da. Als Verbindung mit Sauerstoff sehen sie nur nicht wie Kupfer
-                aus.
-              en: The copper atoms were there all along. Bound to oxygen, they just do not look like copper.
           - text:
               de: Aus der Wärme der Flamme
               en: From the heat of the flame
@@ -78,6 +79,8 @@ blocks:
             - brenner
           sicherheit:
             - schutzbrille
+            - ghs02
+            - ghs09
           texte:
             bild:
               de: Aufbau des Versuchs, vereinfacht gezeichnet. Was man sieht, steht im Satz darunter.
@@ -98,6 +101,12 @@ blocks:
               schutzbrille:
                 de: Schutzbrille tragen
                 en: Wear safety goggles
+              ghs02:
+                de: "Gefahr: Eisenpulver ist entzündbar"
+                en: "Danger: iron powder is flammable"
+              ghs09:
+                de: "Achtung: Kupferoxid ist sehr giftig für Wasserlebewesen"
+                en: "Warning: copper oxide is very toxic to aquatic life"
             brennerAn:
               de: Brenner an
               en: Burner on
@@ -117,6 +126,7 @@ blocks:
                 en: The burner heats the mixture. It starts to glow brightly and the glow spreads. See picture 1 below.
               inhalt:
                 feststoff: schwarz
+                glut: true
               stand:
                 brenner: true
             - satz:
@@ -127,10 +137,13 @@ blocks:
               stand:
                 brenner: false
         nojs:
-          de: "Versuch in drei Schritten, mit Schutzbrille: Im Reagenzglas liegt ein Gemisch aus schwarzem Kupferoxid
+          de: "Versuch in drei Schritten, mit Schutzbrille (Eisenpulver ist entzündbar, Kupferoxid sehr giftig für
+            Wasserlebewesen): Im Reagenzglas liegt ein Gemisch aus schwarzem Kupferoxid
             und grauem Eisenpulver. Der Brenner erhitzt es, es glüht hell auf. Nach dem Abkühlen sieht man rötliches
             Metall zwischen dunklen Körnern."
-          en: "Experiment in three steps, with safety goggles: the test tube holds a mixture of black copper oxide and
+          en:
+            "Experiment in three steps, with safety goggles (iron powder is flammable, copper oxide very toxic to aquatic
+            life): the test tube holds a mixture of black copper oxide and
             grey iron powder. The burner heats it and it glows brightly. After cooling you see reddish metal among
             dark grains."
       - type: figure
@@ -182,8 +195,8 @@ blocks:
           de: Oxid
           en: Oxide
         explanation:
-          de: Eine Verbindung eines Stoffes mit Sauerstoff. Kupferoxid und Eisenoxid sind Oxide.
-          en: A compound of a substance with oxygen. Copper oxide and iron oxide are oxides.
+          de: Eine Verbindung eines Elements mit Sauerstoff. Kupferoxid und Eisenoxid sind Oxide.
+          en: A compound of an element with oxygen. Copper oxide and iron oxide are oxides.
       - type: text
         text:
           de: "Entscheide dich zuerst: Welcher Ausgangsstoff gibt Sauerstoff ab, welcher nimmt ihn auf? Die Tabelle oben
@@ -205,28 +218,28 @@ blocks:
             vorher: CuO
             nachher: Cu
             nameVorher:
-              de: Kupferoxid
-              en: Copper oxide
+              de: Kupfer mit O
+              en: Copper with O
             nameNachher:
-              de: Kupfer
-              en: Copper
+              de: Kupfer-Atom
+              en: Copper atom
           nehmer:
             vorher: Fe
             nachher: FeO
             nameVorher:
-              de: Eisen
-              en: Iron
+              de: Eisen-Atom
+              en: Iron atom
             nameNachher:
-              de: Eisenoxid
-              en: Iron oxide
+              de: Eisen mit O
+              en: Iron with O
           was: O
           saetze:
-            - de: Kupferoxid enthält Sauerstoff. Eisen hat keinen.
-              en: Copper oxide contains oxygen. Iron has none.
-            - de: Kupferoxid gibt Sauerstoff ab. Eisen nimmt ihn auf.
-              en: Copper oxide gives oxygen away. Iron takes it.
-            - de: Kupfer ist übrig, Eisenoxid ist entstanden.
-              en: Copper is left and iron oxide has formed.
+            - de: Am Kupfer-Atom hängt ein O-Atom, am Eisen-Atom keines.
+              en: The copper atom carries an O atom, the iron atom has none.
+            - de: Das Kupfer-Atom gibt das O-Atom ab. Das Eisen-Atom nimmt es auf.
+              en: The copper atom gives the O atom away. The iron atom takes it.
+            - de: Übrig ist ein Kupfer-Atom. Das Eisen-Atom trägt jetzt das O-Atom.
+              en: A copper atom is left. The iron atom now carries the O atom.
           gleichung: CuO + Fe → Cu + FeO
           worte:
             geber:
@@ -428,13 +441,6 @@ blocks:
               de: "Kommt bei Magnesium ein O dazu oder geht eines weg?"
               en: "Does magnesium gain or lose an O?"
           - text:
-              de: "Wasser"
-              en: "Water"
-            correct: true
-            info:
-              de: "Es gibt sein O ab."
-              en: "It gives its O away."
-          - text:
               de: "Magnesiumoxid"
               en: "Magnesium oxide"
             correct: false
@@ -448,9 +454,16 @@ blocks:
             info:
               de: "Wasserstoff entsteht erst."
               en: "Hydrogen is only formed."
+          - text:
+              de: "Wasser"
+              en: "Water"
+            correct: true
+            info:
+              de: "Es gibt sein O ab."
+              en: "It gives its O away."
         explanation:
-          de: "Auch ein Stoff ohne „Oxid“ im Namen kann reduziert werden."
-          en: "Even a substance without “oxide” in its name can be reduced."
+          de: "Auch Stoffe ohne „Oxid“ im Namen."
+          en: "Even without “oxide” in the name."
         hint:
           de: "Welcher Ausgangsstoff enthält überhaupt ein O?"
           en: "First find which reactant contains an O at all."
@@ -461,19 +474,19 @@ blocks:
           en: "Copper oxide is heated with carbon (C): 2 CuO + C → 2 Cu + CO₂. Which sentences are true? Choose all."
         options:
           - text:
-              de: "Kupfer gibt Sauerstoff ab."
-              en: "Copper gives oxygen away."
-            correct: false
-            info:
-              de: "Kupfer entsteht erst und hatte nie Sauerstoff."
-              en: "Copper is only formed and never had oxygen."
-          - text:
               de: "Kohlenstoff nimmt Sauerstoff auf."
               en: "Carbon takes up oxygen."
             correct: true
             info:
               de: "C hat vorher kein O, in CO₂ sind zwei dabei."
               en: "C has no O before, CO₂ has two."
+          - text:
+              de: "Kupfer gibt Sauerstoff ab."
+              en: "Copper gives oxygen away."
+            correct: false
+            info:
+              de: "Kupfer entsteht erst und hatte nie Sauerstoff."
+              en: "Copper is only formed and never had oxygen."
           - text:
               de: "Kohlenstoff wird reduziert."
               en: "Carbon is reduced."
@@ -489,19 +502,19 @@ blocks:
               de: "CuO hat ein O, Cu danach nicht mehr."
               en: "CuO has an O, the Cu afterwards has none."
           - text:
-              de: "Kupferoxid wird oxidiert, weil es ein Oxid ist."
-              en: "Copper oxide is oxidised because it is an oxide."
-            correct: false
-            info:
-              de: "Der Name zählt nicht, nur was in der Reaktion dazukommt."
-              en: "The name does not count, only what is added in the reaction."
-          - text:
               de: "Kohlenstoff wird oxidiert."
               en: "Carbon is oxidised."
             correct: true
             info:
               de: "Er nimmt Sauerstoff auf."
               en: "It takes up oxygen."
+          - text:
+              de: "Kupferoxid wird oxidiert, weil es ein Oxid ist."
+              en: "Copper oxide is oxidised because it is an oxide."
+            correct: false
+            info:
+              de: "Der Name zählt nicht, nur das O."
+              en: "The name does not count, only the O."
         explanation:
           de: "Abgeben heißt reduziert, aufnehmen heißt oxidiert."
           en: "Giving means reduced, taking means oxidised."
@@ -547,8 +560,8 @@ blocks:
           de: "Oxidation: Sauerstoff kommt dazu. Reduktion: er geht weg."
           en: "Oxidation: oxygen is added. Reduction: it is removed."
         hint:
-          de: "Zwei Möglichkeiten zum Auswählen laufen in die falsche Richtung. Was steht vor dem Pfeil?"
-          en: "Two of the choices run the wrong way. What stands before the arrow?"
+          de: "Achte darauf, was vor dem Pfeil steht."
+          en: "Watch what stands before the arrow."
       - type: number
         id: kohlenstoff-nimmt-auf
         text:
@@ -573,11 +586,51 @@ blocks:
               de: "Eisen nimmt keinen Sauerstoff auf."
               en: "Iron does not take up oxygen."
         explanation:
-          de: "Aus 3 C werden 3 CO₂ mit zusammen 6 O, so viele, wie 2 Fe₂O₃ abgeben."
-          en: "3 C become 3 CO₂ with 6 O in total, as many as 2 Fe₂O₃ give away."
+          de: "3 CO₂ enthalten 6 O, so viele geben 2 Fe₂O₃ ab."
+          en: "3 CO₂ contain 6 O, as many as 2 Fe₂O₃ give away."
         hint:
-          de: "Welcher Ausgangsstoff bekommt O? Zähl es in seinem Produkt, mit der Zahl davor."
-          en: "Which reactant gains O? Count it in its product, with the number in front."
+          de: "Zähl das O im Produkt des Kohlenstoffs."
+          en: "Count the O in the product of carbon."
+      - type: single-choice
+        id: magnesium-brennt-weiter
+        text:
+          de: "Brennendes Magnesium brennt in reinem Kohlenstoffdioxid (CO₂) ohne Luft weiter: 2 Mg + CO₂ → 2 MgO + C. Welche Erklärung stimmt?"
+          en: "Burning magnesium keeps burning in pure carbon dioxide (CO₂), without air: 2 Mg + CO₂ → 2 MgO + C. Which explanation is correct?"
+        options:
+          - text:
+              de: "Mg wird oxidiert, weil es Sauerstoff aus der Luft holt."
+              en: "Mg is oxidised because it takes oxygen from the air."
+            correct: false
+            info:
+              de: "Ohne Luft: Woher kommt das O?"
+              en: "Without air, where does the O come from?"
+          - text:
+              de: "CO₂ wird oxidiert, weil Kohlenstoff entsteht."
+              en: "CO₂ is oxidised because carbon forms."
+            correct: false
+            info:
+              de: "Welcher Stoff verliert O?"
+              en: "Which substance loses O?"
+          - text:
+              de: "CO₂ wird reduziert, weil es Sauerstoff an Mg abgibt."
+              en: "CO₂ is reduced because it gives oxygen to Mg."
+            correct: true
+            info:
+              de: "Aus CO₂ wird C, aus Mg wird MgO."
+              en: "CO₂ turns into C, Mg into MgO."
+          - text:
+              de: "Kein Redox, denn kein Metalloxid gibt Sauerstoff ab."
+              en: "Not a redox reaction: no metal oxide gives oxygen away."
+            correct: false
+            info:
+              de: "Auch ein Gas kann Sauerstoff abgeben."
+              en: "A gas can give oxygen away too."
+        explanation:
+          de: "Deshalb löscht man brennendes Magnesium nicht mit CO₂."
+          en: "That is why CO₂ does not put out burning magnesium."
+        hint:
+          de: "Wohin ist das O gewandert?"
+          en: "Where has the O gone?"
       - type: text
         text:
           de: "Geschafft: Du kannst jetzt sagen, welcher Stoff Sauerstoff abgibt und welcher ihn aufnimmt. Offen bleibt,

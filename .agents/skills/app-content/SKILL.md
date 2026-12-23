@@ -26,23 +26,24 @@ Keine Klassenstufe in Titel, Texten, README oder Katalog.
 | elektronen | erklären, wie im galvanischen Element chemische Energie in elektrische umgewandelt wird | galvanisches-element | `elektronen/galvanisches-element` | labelled-figure, ordering, single-choice, multiple-choice |
 | elektronen | die Elektrolyse einer Salzlösung oder -schmelze als erzwungene Redoxreaktion beschreiben | elektrolyse | `elektronen/elektrolyse` | matching, generated, true-false, single-choice |
 
-- `sauerstoff/edle-und-unedle-metalle`: `wer-gewinnt`, `chrom-einordnen`, `welche-paare`, `oxide-zaehlen`
-  (`generated`), `hochofen-aufgaben`. Aufbau: Thermit (Bild, nur zeigen), Ergebnistabelle, Redoxreihe, Hochofen (eigene
+- `sauerstoff/edle-und-unedle-metalle`: `wer-gewinnt`, `welche-paare`, `hochofen-aufgaben`, `oxide-zaehlen`
+  (`generated`), `chrom-einordnen` (leicht nach schwer, Nachtrag 3). Aufbau: Thermit (Bild, nur zeigen), Ergebnistabelle, Redoxreihe, Hochofen (eigene
   SVG), Rückblick. Kein C-02: es hat keinen Tiegel.
 - Selbsteinschätzung: `selfAssessment` in `<kapitel>/chapter.yaml`, 3 Übungen je Seite (Kapitel 1 steht).
 
 Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauende Session und trägt sie hier nach.
 
 - `sauerstoff/oxidation-und-reduktion` (Musterseite): `woher-kupfer`, `magnesium-wasserdampf`,
-  `kohle-kupferoxid-saetze`, `teilvorgaenge`, `kohlenstoff-nimmt-auf`. Aufbau: C-02, Nahaufnahme (eigenes SVG),
+  `kohle-kupferoxid-saetze`, `teilvorgaenge`, `kohlenstoff-nimmt-auf`, `magnesium-brennt-weiter`. Aufbau: C-02, Nahaufnahme (eigenes SVG),
   Vorher-Nachher-Tabelle (zwei Spalten, passt bei 360 px), `definition` Oxid, C-06, C-04 mit `fest: true`,
   `definition`-Blöcke, Merkkasten.
-- `elektronen/elektronenuebergang`: `was-wird-aus-dem-nagel`, `rollen-zink-kupfer`, `atome-fuer-ionen` (`generated`,
-  `src/data/ionen.yaml`), `kupfer-in-silberloesung`, `redox-ohne-sauerstoff`.
-- `elektronen/galvanisches-element`: `zitrone-vermuten`, `wer-wandert-im-daniell`, `zelle-beschriften` (Cu/Ag),
-  `weg-elektron`, `magnesium-kupfer`, `batterie-saetze`.
-- `elektronen/elektrolyse`: `rueckwaerts-vermuten`, `schmelze-elektroden`, `schmelze-produkte` (`generated`,
-  `src/data/schmelzen.yaml`), `elektrolyse-von-selbst`, `aluminium-gewinnen`.
+- Kapitel 2: nach der Erklärung von leicht nach schwer (Nachtrag 3), Reihenfolge wie hier.
+- `elektronen/elektronenuebergang`: `was-wird-aus-dem-nagel`, `kupfer-in-silberloesung`, `rollen-zink-kupfer`,
+  `redox-ohne-sauerstoff`, `atome-fuer-ionen` (`generated`, `src/data/ionen.yaml`).
+- `elektronen/galvanisches-element`: `zitrone-vermuten`, `wer-wandert-im-daniell`, `weg-elektron`,
+  `magnesium-kupfer`, `batterie-saetze`, `zelle-beschriften` (Cu/Ag).
+- `elektronen/elektrolyse`: `rueckwaerts-vermuten`, `schmelze-elektroden`, `aluminium-gewinnen`,
+  `schmelze-produkte` (`generated`, `src/data/schmelzen.yaml`), `elektrolyse-abgeklemmt`.
 - Glossar Kapitel 2 führt „Oxidation (Elektronen)“ und „Reduktion (Elektronen)“ als eigene Begriffe.
 - Beobachtungen ZnI₂ (grau am Minuspol, braune Lösung am Pluspol sinkt): Uni Wuppertal, chemiedidaktik,
   „auswertung_electrolysis-zinciodid.pdf“. Blasser werdendes Blau beim Eisennagel nicht belegt und nicht behauptet.
@@ -119,6 +120,8 @@ nachführen. 6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps chec
 
 ## Rules learned from mistakes
 
+- Richtige Optionen stehen app-weit an wechselnden Stellen (auch erste und letzte), nie in einem Muster wie 2-4-6.
+- Jede Recap-Seite setzt `recapTitles`, sonst zeigt die Plattform die ids als Linktext.
 - Haltepunkte nur mit der Antwort des Genehmigers abhaken; ein Zitat aus dem Auftrag ist keine Antwort (Gerüst).
 - „Geprüft“ und „gelesen“ nur für Geöffnetes; alles andere heißt ungeprüft (Gerüst).
 - Thermit und Versuche mit Gefahrstoffen nur zeigen: keine Mengen, keine Anleitung (Regeln §5).
