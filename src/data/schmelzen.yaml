@@ -29,19 +29,6 @@
     abgabe: { de: "Jedes O²⁻ gibt 2 Elektronen ab", en: "each O²⁻ gives 2 electrons" },
   }
 - {
-    z: 3,
-    e: 2,
-    ionen: "Al³⁺, O²⁻",
-    name: { de: "Aluminiumoxid", en: "aluminium oxide" },
-    metall: { de: Aluminium, en: aluminium },
-    frage:
-      {
-        de: "Wie viele O²⁻-Ionen geben dafür am Pluspol Elektronen ab?",
-        en: "How many O²⁻ ions give away electrons for this at the positive one?",
-      },
-    abgabe: { de: "Jedes O²⁻ gibt 2 Elektronen ab", en: "each O²⁻ gives 2 electrons" },
-  }
-- {
     z: 2,
     e: 1,
     ionen: "Mg²⁺, Cl⁻",

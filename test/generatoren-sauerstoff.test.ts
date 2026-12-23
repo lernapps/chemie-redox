@@ -1,8 +1,10 @@
-// Generatoren über 67 Seeds: ohne die Seite (naive Löser) liegt man meist falsch (Regeln §4).
+// Generatoren: ohne die Seite (naive Löser) liegt man meist falsch (Regeln §4). Gezählt wird, wie die Seite zieht:
+// jede verschiedene Aufgabe einmal (taskSeeds).
 import { describe, expect, it } from "vite-plus/test";
 
 import { generate } from "../node_modules/@lernapps/app-templates/runtime/explainer/generated/values.ts";
 import type { Generated } from "../node_modules/@lernapps/app-templates/runtime/explainer/generated/types.ts";
+import { taskSeeds } from "../node_modules/@lernapps/app-templates/runtime/explainer/exercises.ts";
 import { loadSite } from "../node_modules/@lernapps/app-templates/runtime/explainer/load.ts";
 
 const site = loadSite(new URL("..", import.meta.url).pathname, 0);
@@ -33,7 +35,7 @@ describe("Generatoren Kapitel 1", () => {
   });
   for (const spec of specs) {
     it(`${spec.id}: naive Antworten treffen höchstens in 30 %`, () => {
-      const answers = Array.from({ length: 67 }, (_, seed) => Number(generate(spec, seed, site.data).answer));
+      const answers = taskSeeds(spec, site.data).map((seed) => Number(generate(spec, seed, site.data).answer));
       for (const fest of naiv[spec.id] ?? []) {
         expect(answers.filter((a) => a === fest).length / answers.length).toBeLessThanOrEqual(0.3);
       }

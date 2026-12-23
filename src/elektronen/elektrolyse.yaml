@@ -25,7 +25,7 @@ blocks:
             - text: { de: "Lange warten, bis sie sich umkehrt", en: "Wait long until it reverses" }
             - text: { de: "Ein Kupferblech hineinstellen", en: "Put a copper sheet in" }
             - text: { de: "Strom von außen hindurchschicken", en: "Send current through from outside" }
-            - text: { de: "Das Wasser ganz verdampfen lassen", en: "Let all the water evaporate" }
+            - text: { de: "Das Wasser ganz verdampfen lassen", en: "Let all of the water evaporate away" }
           worte:
             merken: { de: Vermutung merken, en: Save my guess }
             notiert:
@@ -35,7 +35,7 @@ blocks:
               }
         nojs:
           de: "Vermute: Wie bekommst du Zink und Iod zurück? Lange warten, bis sie sich umkehrt / Ein Kupferblech hineinstellen / Strom von außen hindurchschicken / Das Wasser ganz verdampfen lassen. Merk dir deine Vermutung."
-          en: "Guess: how do you get zinc and iodine back? Wait long until it reverses / Put a copper sheet in / Send current through from outside / Let all the water evaporate. Keep your guess in mind."
+          en: "Guess: how do you get zinc and iodine back? Wait long until it reverses / Put a copper sheet in / Send current through from outside / Let all of the water evaporate away. Keep your guess in mind."
   - type: section
     id: beobachtung
     title: { de: Das siehst du, en: What you see }
@@ -183,8 +183,8 @@ blocks:
       - type: matching
         id: schmelze-elektroden
         text:
-          de: "Eine Schmelze aus Kochsalz (Na⁺ und Cl⁻) wird elektrolysiert. Was passiert wo?"
-          en: "A melt of table salt (Na⁺ and Cl⁻) is electrolysed. What happens where?"
+          de: "Eine Schmelze aus Kochsalz (Natriumchlorid, Na⁺ und Cl⁻) wird elektrolysiert. Was passiert wo?"
+          en: "A melt of table salt (sodium chloride, Na⁺ and Cl⁻) is electrolysed. What happens where?"
         pairs:
           - left: { de: Minuspol, en: Negative terminal }
             right: { de: "Na⁺ + e⁻ → Na", en: "Na⁺ + e⁻ → Na" }
@@ -208,6 +208,17 @@ blocks:
         text:
           de: "Warum holt man Aluminium nicht wie Eisen mit Kohlenstoffmonoxid aus dem Erz, sondern mit Strom?"
           en: "Why is aluminium not obtained from its ore with carbon monoxide like iron, but with current?"
+        material:
+          - type: figure
+            image: images/redoxreihe.svg
+            alt:
+              de: "Die Redoxreihe: Mg, Al, Zn, Fe, Cu, Ag, Au. Links unedel, rechts edel."
+              en: "The redox series: Mg, Al, Zn, Fe, Cu, Ag, Au. Base on the left, noble on the right."
+            caption:
+              de: "**Stoff.** Links unedel, rechts edel."
+              en: "**Substance.** Base on the left, noble on the right."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
         options:
           - text:
               {
@@ -262,8 +273,8 @@ blocks:
           m: { oneOf: [4, 8, 12, 16, 20, 24, 28] }
         task:
           text:
-            de: "Eine Schmelze mit {{s.name}} (Ionen {{s.ionen}}) wird elektrolysiert. Am Minuspol entstehen {{m}} {{s.metall}}-Atome. {{s.frage}}"
-            en: "A melt containing {{s.name}} (ions {{s.ionen}}) is electrolysed. {{m}} {{s.metall}} atoms form at the negative terminal. {{s.frage}}"
+            de: "Eine Schmelze mit {{s.name}}, Ionen {{s.ionen}}, wird elektrolysiert. Am Minuspol entstehen {{m}} {{s.metall}}-Atome. {{s.frage}}"
+            en: "A melt containing {{s.name}}, ions {{s.ionen}}, is electrolysed. {{m}} {{s.metall}} atoms form at the negative terminal. {{s.frage}}"
         answer:
           value: "m * s.z / s.e"
           compare: { number: { format: integer, unit: { de: Teilchen, en: particles } } }
@@ -294,8 +305,8 @@ blocks:
       - type: multiple-choice
         id: elektrolyse-abgeklemmt
         text:
-          de: "Nach der Elektrolyse von Zinkiodid klemmst du die Spannungsquelle ab. Die belegten Stäbe verbindest du über einen kleinen Motor. Was stimmt jetzt? Wähle alle."
-          en: "After the electrolysis of zinc iodide you disconnect the voltage source. You connect the coated rods through a small motor. What is true now? Choose all."
+          de: "Nach der Elektrolyse von Zinkiodid klemmst du die Spannungsquelle ab. Die belegten Stäbe (Stab 1 mit Zink, Stab 2 mit Iod) verbindest du über einen kleinen Motor. Was stimmt jetzt? Wähle alle."
+          en: "After the electrolysis of zinc iodide you disconnect the voltage source. You connect the coated rods (rod 1 with zinc, rod 2 with iodine) through a small motor. What is true now? Choose all."
         options:
           - text:
               {

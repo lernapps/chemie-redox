@@ -10,7 +10,7 @@ Seiten, de und en, samt Selbsteinschätzung. Geprüft und behoben von derselben 
 | N1 Pole | `galvanisches-element`, `einstieg`: Die beiden Bleche sind die Pole, nicht die Anschlüsse des Voltmeters. |
 | N2 `oxide-zaehlen` | Meldungen „eins zu viel“ und „eins fehlt“ gestrichen (auch ohne Richtung legte der Text die Zahl nahe; es kommt der Tipp). Die Meldung zur Gegenzahl nennt nur noch die Richtung der Reihe. |
 | N3 Beispielschluss | „Bei Aluminiumoxid gibt jedes O²⁻-Ion 2 e⁻ ab.“ |
-| N4 Antwort = gegebene Zahl | Kochsalz mit Cl⁻-Ionen gestrichen (Magnesiumchlorid mit Cl₂, 2 gegen 2, bleibt). |
+| N4 Antwort = gegebene Zahl | Kochsalz mit Cl⁻-Ionen gestrichen. Es bleiben zwei Fälle (Magnesium- und Calciumchlorid mit Cl₂, 2 gegen 2): 2 von 7, 28,6 %. |
 | N5 `reihe-bauen` | „Bau ein Stück der Reihe selbst“; Erklärung nennt Zink/Eisenoxid und Eisen/Kupferoxid. |
 | N6 richtige Option fällt auf | Optionen von `rueckwaerts` und Nagel gleich gebaut; „Netzgerät“ steht beim Versuch. |
 | N7 Beispiel = Aufgabe | `atome-fuer-ionen` zieht Zink mit Silber nicht mehr. |
@@ -36,7 +36,7 @@ Kosten: Die Vermutungen haben keine Übungs-id mehr und zählen nicht zum Ergebn
 
 - Kapitel 1: `wo-steht-chrom` (zwei Versuche und die Reihe verbinden). Unverändert.
 - Kapitel 2: `elektrolyse-abgeklemmt` war eine Wahl aus vier mit zweimal „Nichts“, zweimal „Spannung“. Jetzt
-  `multiple-choice` mit sechs Aussagen (Pole, Richtung, Oxidation und Reduktion kehren sich um), mit kleinem Motor statt
+  `multiple-choice` mit sechs Aussagen (Elektronenrichtung, Anode und Kathode, Oxidation und Reduktion kehren sich gegenüber der Elektrolyse um; die Pole kehren sich nicht um: Der Zink-Stab ist vorher und nachher Minuspol), mit kleinem Motor statt
   Voltmeter. Neu in der Selbsteinschätzung als letzte Aufgabe.
 
 ### 3 Jedes Lernziel wird geübt
@@ -102,7 +102,26 @@ Sauerstoff abgeben“), `aluminium-gewinnen` („Aluminium ist unedel“, „ent
 
 `npx vp check`, `npx vp test run`, `npx --no -- lernapps check` (Hinweise `explainer-text-load` zu Textblöcken in Folge
 in `elektronenuebergang` und `galvanisches-element`), e2e mit dem vorhandenen Chromium über eine vorübergehende
-Konfiguration, Browser bei 360 px. `schmelzen.yaml`: Die Reihenfolge der Einträge ist so gewählt, dass über die 67 Seeds
-des Tests kein fester Faktor öfter als in 30 % stimmt.
+Konfiguration, Browser bei 360 px. Die Tests zählten damals die Seeds 0–66 und nicht so, wie die Seite zieht (siehe C).
 
 Ungeprüft: Screenreader, Tastatur der neuen Komponente von Hand, Selbsteinschätzung bis zum Ergebnis.
+
+## C · Zweite Nachprüfung (`.vibe/lernpruefung-nach2.md`)
+
+| Fund | Änderung |
+|---|---|
+| M1 Antwort = gegebene Zahl | `atome-fuer-ionen`: Magnesium, Zink, Eisen mit Cu²⁺ nur noch mit k = 6 oder 12; Magnesium und Eisen mit Ag⁺ nur mit k = 24, 30, 36. So hat jede Rechenart 6 von 24 Aufgaben: „abschreiben“ stimmt in 25 %, halbieren auch. Streichen zweier Paare (Vorschlag) hätte „halbieren“ auf 40 % gehoben. |
+| Zählweise | Alle drei Generatoren zählen im Test über `taskSeeds`, also jede verschiedene Aufgabe einmal, wie die Seite zieht. |
+| Seitenzählung | Danach stimmte bei `oxide-zaehlen` die feste Antwort 2 in 31 %. `given` zieht jetzt m zuletzt (andere 67 von 360 Aufgaben): höchstens 28 %. |
+| K1 | Doppelter Eintrag Aluminiumoxid entfernt. Calciumchlorid mit Cl₂ bleibt: Ohne ihn stimmte „verdoppeln“ in 2 von 6 (33 %). |
+| K2 | „Schmelze mit …, Ionen …“ statt zweier Klammern; `schmelze-elektroden` nennt „Natriumchlorid“. |
+| K3 | Drei Sätze in `galvanisches-element` neu (Spannung zwischen den Polen, „Was genau“, Motor im Draht). |
+| K4 | `elektrolyse-abgeklemmt` nennt Stab 1 (Zink) und Stab 2 (Iod). „Pole kehren sich um“ in B 2 korrigiert: Das gilt nicht und steht nicht in der App. |
+| K5 | Thermit-Optionen ohne Punkt (kein „..“ mehr ohne JavaScript); englische Optionen bei Thermit und Elektrolyse so verlängert, dass die zutreffende nicht die längste ist. Offen: Die Wahl ist nach Neuladen und Sprachwechsel weg (bräuchte Speicher); beim Daniell-Element steht das Bild auf breiten Schirmen neben der Frage in Sicht. |
+| K6 | `aluminium-gewinnen` zeigt die Redoxreihe als Material. |
+| K7 | Offen: „1 Oxide“. Die Einheit eines Zahlenfelds kennt keine Einzahl (Vorlage). |
+
+Geprüft nach C: `npx vp check`, `npx vp test run` (55 bestehen), `npx --no -- lernapps check` (nur die zwei Hinweise
+`explainer-text-load`), e2e (109 bestanden, 9 übersprungen), Browser bei 360 px, de und en: geänderte Aufgaben
+angesehen; `atome-fuer-ionen` Aufgabe 1 bis 24 mit der gegebenen Zahl beantwortet: 6 richtig. Keine unabhängige
+Nachprüfung von C.

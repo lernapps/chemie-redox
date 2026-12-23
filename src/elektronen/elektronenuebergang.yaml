@@ -294,6 +294,10 @@ blocks:
           - "g.rang <= 4 and n.rang >= 5"
           # Zink mit Silber ist das Beispiel oben.
           - "g.rang != 3 or n.rang == 5"
+          # Die Seite zieht jede verschiedene Aufgabe gleich oft. Diese zwei Zeilen geben jeder Rechenart (gleich viele,
+          # Hälfte, ein Drittel, zwei Drittel) je 6 der 24 Aufgaben.
+          - "g.z != n.z or k <= 12"
+          - "g.z != 2 or n.z != 1 or k >= 24"
         task:
           text:
             de: "Ein Stück {{g.name}} steht in {{n.loesung}} (mit {{n.ion}}). Es entstehen {{k}} {{n.name}}-Atome. Wie viele {{g.name}}-Atome haben dafür Elektronen abgegeben? ({{g.name}} wird zu {{g.ion}}.)"

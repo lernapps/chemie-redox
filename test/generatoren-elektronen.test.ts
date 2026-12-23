@@ -1,9 +1,11 @@
 // Generatoren Kapitel 2: wer ohne die Seite rechnet (Zahl übernehmen, verdoppeln, halbieren, feste Zahl),
-// liegt über 67 Seeds in mindestens 70 % der Fälle falsch (Regeln §4).
+// liegt in mindestens 70 % der
+// Aufgaben falsch (Regeln §4). Gezählt wird, wie die Seite zieht: jede verschiedene Aufgabe einmal (taskSeeds).
 import { describe, expect, it } from "vite-plus/test";
 
 import { generate } from "../node_modules/@lernapps/app-templates/runtime/explainer/generated/values.ts";
 import type { Generated } from "../node_modules/@lernapps/app-templates/runtime/explainer/generated/types.ts";
+import { taskSeeds } from "../node_modules/@lernapps/app-templates/runtime/explainer/exercises.ts";
 import { loadSite } from "../node_modules/@lernapps/app-templates/runtime/explainer/load.ts";
 
 const site = loadSite(new URL("..", import.meta.url).pathname, 0);
@@ -24,7 +26,7 @@ describe("Generatoren Kapitel 2", () => {
   for (const [id, name] of Object.entries(zahl)) {
     it(`${id}: naive Antworten treffen höchstens in 30 %`, () => {
       const spec = blocks.find((b) => b.id === id) as unknown as Generated;
-      const tasks = Array.from({ length: 67 }, (_, seed) => generate(spec, seed, site.data));
+      const tasks = taskSeeds(spec, site.data).map((seed) => generate(spec, seed, site.data));
       // naiv(task): die gegebene Zahl mit einem festen Faktor, ohne auf die Ladungen zu schauen.
       for (const faktor of [1, 2, 1 / 2, 3 / 2, 1 / 3, 2 / 3, 3 / 4, 3]) {
         const treffer = tasks.filter((t) => Math.abs(Number(t.answer) - faktor * Number(t.values[name])) < 1e-9);

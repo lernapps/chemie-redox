@@ -23,16 +23,19 @@ blocks:
           optionen:
             - text:
                 {
-                  de: "Er geht zum Aluminium, das Eisen bleibt übrig.",
-                  en: "It moves to the aluminium, the iron is left over.",
+                  de: "Er geht zum Aluminium, das Eisen bleibt übrig",
+                  en: "It moves to the aluminium, the iron is left over",
                 }
             - text:
                 {
-                  de: "Er bleibt beim Eisen, das Aluminium schmilzt.",
-                  en: "It stays with the iron, the aluminium melts.",
+                  de: "Er bleibt beim Eisen, das Aluminium schmilzt",
+                  en: "It stays with the iron, only the aluminium melts",
                 }
             - text:
-                { de: "Er verbrennt mit, beide Metalle bleiben übrig.", en: "It burns up, both metals are left over." }
+                {
+                  de: "Er verbrennt mit, beide Metalle bleiben übrig",
+                  en: "It burns up along the way, both metals are left over",
+                }
           worte:
             merken: { de: Vermutung merken, en: Save my guess }
             notiert:
@@ -41,8 +44,8 @@ blocks:
                 en: "Noted. This page will soon show you whether you are right.",
               }
         nojs:
-          de: "Vermute: Was passiert mit dem Sauerstoff? Er geht zum Aluminium, das Eisen bleibt übrig. / Er bleibt beim Eisen, das Aluminium schmilzt. / Er verbrennt mit, beide Metalle bleiben übrig.. Merk dir deine Vermutung."
-          en: "Guess: what happens to the oxygen? It moves to the aluminium, the iron is left over. / It stays with the iron, the aluminium melts. / It burns up, both metals are left over.. Keep your guess in mind."
+          de: "Vermute: Was passiert mit dem Sauerstoff? Er geht zum Aluminium, das Eisen bleibt übrig / Er bleibt beim Eisen, das Aluminium schmilzt / Er verbrennt mit, beide Metalle bleiben übrig. Merk dir deine Vermutung."
+          en: "Guess: what happens to the oxygen? It moves to the aluminium, the iron is left over / It stays with the iron, only the aluminium melts / It burns up along the way, both metals are left over. Keep your guess in mind."
   - type: section
     id: beobachtung
     title: { de: Das siehst du, en: What you see }
@@ -264,10 +267,12 @@ blocks:
       - type: generated
         id: oxide-zaehlen
         given:
-          m: { pick: 1, from: { data: redoxreihe } }
+          # Die Seite zeigt die ersten 67 verschiedenen Aufgaben. In dieser Reihenfolge (m zuletzt) kommt keine Antwort
+          # öfter als in 30 % vor (Test).
           a: { pick: 1, from: { data: redoxreihe } }
           b: { pick: 1, from: { data: redoxreihe } }
           c: { pick: 1, from: { data: redoxreihe } }
+          m: { pick: 1, from: { data: redoxreihe } }
         where:
           - "m.rang < 7 and a.rang < 7 and b.rang < 7 and c.rang < 7"
           - "m.rang != a.rang and m.rang != b.rang and m.rang != c.rang"
