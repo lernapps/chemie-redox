@@ -43,7 +43,7 @@ Ein Eisennagel steht in blauer Lösung. Was geschieht, wenn niemand Sauerstoff d
 
 ### Ein Nagel im blauen Glas
 
-Ein grauer Eisennagel liegt neben einem Glas mit blauer Flüssigkeit. Sie heißt **Kupfersulfat-Lösung**. Kupfersulfat ist ein Salz. Gleich stellt eine Lehrkraft den Nagel hinein.
+Im Chemieraum liegt ein Eisennagel neben einem Glas mit blauer **Kupfersulfat-Lösung**. Darin ist ein Salz gelöst, aber kein Kochsalz. Gleich stellt eine Lehrkraft den Nagel hinein.
 
 Am Ende dieser Seite kannst du vorhersagen, ob ein Metall in solcher Lösung reagiert.
 
@@ -54,6 +54,8 @@ Interaktiv: Vermute: Was passiert am Nagel? Er überzieht sich blau, wie die Lö
 Diesen Versuch zeigt eine Lehrkraft. Tippe auf „Nächster Schritt“ und achte auf das Eisen. Lösung: 0,1 mol/L. Reste sammeln, nicht in den Ausguss. Mach den Versuch nicht nach.
 
 Interaktiv: Versuch mit Schutzbrille (Kupfersulfat-Lösung 0,1 mol/L, Achtung: reizt die Augen stark, sehr giftig für Wasserlebewesen mit langer Wirkung; Reste sammeln, nicht in den Ausguss): In blauer Kupfersulfat-Lösung liegt graues Eisen. Nach einiger Zeit hat es einen rötlichen Belag.
+
+Interaktiv: Die Auflösung folgt direkt darunter.
 
 Bild: Zwei Gläser mit blauer Lösung und je einem Eisennagel. Im Glas 1 ist der Nagel grau, im Glas 2 hat er unten einen rötlichen Belag. Bildunterschrift: **Stoff.** 1: am Anfang. 2: später. Der Belag ist Kupfer.
 
@@ -79,11 +81,7 @@ $\ce{Cu^2+ + 2e- -> Cu}$
 
 - **Reduktion (Elektronen)**: Ein Teilchen **nimmt** Elektronen auf. Hier wird das Kupfer-Ion reduziert.
 
-Stoff: Metall in Salzlösung (nur gezeigt):
-- Metall | Ionen in der Lösung | Belag?
-- Zink | Cu²⁺ | ja
-- Kupfer | Ag⁺ | ja
-- Kupfer | Zn²⁺ | nein
+Interaktiv: Stoff: Metall in Salzlösung (nur gezeigt). Metall: Zink; Ionen in der Lösung: Cu²⁺; Belag?: ja. Metall: Kupfer; Ionen in der Lösung: Ag⁺; Belag?: ja. Metall: Kupfer; Ionen in der Lösung: Zn²⁺; Belag?: nein.
 
 Von selbst gibt ein Metall Elektronen nur an Ionen edlerer Metalle ab.
 
@@ -95,11 +93,7 @@ Von selbst gibt ein Metall Elektronen nur an Ionen edlerer Metalle ab.
 
 Zurück zum Kupferoxid und Eisen: CuO + Fe → Cu + FeO. Metalloxide wie diese bestehen aus Ionen: CuO aus Cu²⁺ und O²⁻, FeO aus Fe²⁺ und O²⁻. Dieselbe Reaktion kannst du deshalb zweimal lesen.
 
-Teilchen: eine Reaktion, zwei Blickweisen:
-- Sauerstoff wird übergeben | Elektronen werden übergeben
-- CuO gibt O ab | Cu²⁺ + 2 e⁻ → Cu
-- Fe nimmt O auf | Fe → Fe²⁺ + 2 e⁻
-- Das O wandert zum Eisen | O²⁻ bleibt unverändert
+Interaktiv: Teilchen: eine Reaktion, zwei Blickweisen. Sauerstoff wird übergeben: CuO gibt O ab; Elektronen werden übergeben: Cu²⁺ + 2 e⁻ → Cu. Sauerstoff wird übergeben: Fe nimmt O auf; Elektronen werden übergeben: Fe → Fe²⁺ + 2 e⁻. Sauerstoff wird übergeben: Das O wandert zum Eisen; Elektronen werden übergeben: O²⁻ bleibt unverändert.
 
 **Merke: Nehmer und Geber: Was wird übergeben?**
 

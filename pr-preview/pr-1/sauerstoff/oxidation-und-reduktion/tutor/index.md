@@ -39,13 +39,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Oxidation und Reduktion“
 
-Sauerstoff wechselt den Partner: an einem Versuch sehen, wer ihn abgibt und wer ihn aufnimmt.
+Sieh an einem Versuch, wer Sauerstoff abgibt und wer ihn aufnimmt.
 
 ### Schwarz rein, Rot raus
 
-In vielen Stromkabeln steckt das Metall Kupfer. Stell dir vor, du brauchst Kupfer, hast aber nur schwarzes Pulver. Darin ist das Kupfer mit Sauerstoff verbunden: Es ist **Kupferoxid**. Im Chemieraum mischt eine Lehrkraft graues Eisenpulver dazu und erhitzt beides. Danach ist rotes Kupfer da.
+In vielen Stromkabeln steckt das Metall Kupfer. Stell dir vor, du brauchst Kupfer, hast aber nur schwarzes Pulver. Das Pulver heißt **Kupferoxid**: Kupfer, verbunden mit Sauerstoff. Im Chemieraum siehst du einer Lehrkraft zu. Sie mischt graues Eisenpulver dazu und erhitzt beides. Danach ist rotes Kupfer da.
 
-Am Ende dieser Seite kannst du sagen, welcher Stoff dabei was abgibt und aufnimmt.
+Am Ende dieser Seite kannst du sagen, welcher Stoff Sauerstoff abgibt und welcher ihn aufnimmt.
 
 Interaktiv: Vermute: Wer nimmt dem Kupferoxid den Sauerstoff ab? Die Luft über dem Gemisch / Die Flamme unter dem Glas / Das Eisen aus dem Gemisch. Merk dir deine Vermutung.
 
@@ -55,12 +55,11 @@ Eine Lehrkraft zeigt diesen Versuch; mach ihn nicht selbst nach. Du gehst ihn hi
 
 Interaktiv: Versuch in drei Schritten, mit Schutzbrille (Eisenpulver ist entzündbar, Kupferoxid sehr giftig für Wasserlebewesen): Im Reagenzglas liegt ein Gemisch aus schwarzem Kupferoxid und grauem Eisenpulver. Der Brenner erhitzt es, es glüht hell auf. Nach dem Abkühlen sieht man rötliches Metall zwischen dunklen Körnern.
 
+Interaktiv: Die Auflösung folgt direkt darunter.
+
 Bild: Zwei Nahaufnahmen eines Reagenzglases. Bild 1: Das Gemisch glüht hell orange. Bild 2: Nach dem Abkühlen liegen runde rötliche Körner zwischen eckigen dunklen Körnern. Bildunterschrift: **Stoff.** Bild 1: beim Erhitzen. Bild 2: danach. Rund und rötlich ist Kupfer, eckig und dunkel ist vor allem Eisenoxid.
 
-Stoff: vorher und nachher:
-- Vorher: Ausgangsstoffe | Nachher: Produkte
-- Kupferoxid: schwarzes Pulver | Kupfer: rötliches Metall
-- Eisen: graues Pulver | Eisenoxid: dunkler Stoff
+Interaktiv: Stoff: vorher und nachher. Vorher: Ausgangsstoffe: Kupferoxid: schwarzes Pulver; Nachher: Produkte: Kupfer: rötliches Metall. Vorher: Ausgangsstoffe: Eisen: graues Pulver; Nachher: Produkte: Eisenoxid: dunkler Stoff.
 
 Als Wortgleichung: Kupferoxid + Eisen → Kupfer + Eisenoxid. Den Pfeil liest du „reagieren zu“. Formeln kommen gleich im Modell. Wo ist der Sauerstoff jetzt? Vergleiche mit deiner Vermutung.
 

@@ -43,7 +43,7 @@ Two metals are stuck into a lemon. Where does the voltage come from?
 
 ### Current from a lemon
 
-You know lemons from the kitchen. Someone pushes two metal sheets into one, one zinc and one copper. Both sheets are then connected to a **voltmeter**. This device measures **voltage**. Voltage is what drives a current.
+Someone pushes a zinc sheet and a copper sheet into a lemon. A **voltmeter** is a measuring device and measures the **voltage** between them. Voltage is what drives a current.
 
 By the end you can explain where the voltage comes from.
 
@@ -59,6 +59,8 @@ Picture: A lemon with a grey zinc sheet (Zn) and a reddish copper sheet (Cu), bo
 
 - **Electrolyte**: A liquid with ions that conducts current, like the juice here.
 
+Interactive: The answer follows right below.
+
 ### How to explain it
 
 Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up: at it, something from the juice takes the electrons. Which particle that is stays open here. This reaction supplies the energy.
@@ -66,6 +68,8 @@ Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not 
 In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate solution, copper in copper sulfate solution. A porous wall (with very fine holes), the **diaphragm**, does not separate the solutions completely. Each side is called a **half-cell**. Here zinc is the negative terminal (anode), copper the positive one (cathode).
 
 Interactive: Guess: at the zinc Zn²⁺ ions enter the solution, at the copper Cu²⁺ ions disappear. What moves through the wall to the zinc so that the charge balances? Sulfate ions / Electrons / Copper ions / Zinc atoms. Keep your guess in mind.
+
+Interactive: The answer follows right below.
 
 It is built in the lab with solutions of 0.1 mol/L. Safety first:
 

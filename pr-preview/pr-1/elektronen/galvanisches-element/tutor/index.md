@@ -43,7 +43,7 @@ Zwei Metalle stecken in einer Zitrone. Woher kommt die Spannung?
 
 ### Strom aus der Zitrone
 
-Eine Zitrone kennst du aus der Küche. Jemand steckt zwei Bleche hinein, eines aus Zink, eines aus Kupfer. Beide Bleche werden mit einem **Voltmeter** verbunden. Dieses Gerät misst die **Spannung**. Spannung ist das, was Strom antreibt.
+In eine Zitrone steckt jemand ein Blech aus Zink und eines aus Kupfer. Ein **Voltmeter** ist ein Messgerät und misst zwischen ihnen die **Spannung**. Spannung ist das, was Strom antreibt.
 
 Am Ende kannst du erklären, woher die Spannung kommt.
 
@@ -59,6 +59,8 @@ Bild: Eine Zitrone mit einem grauen Zinkblech (Zn) und einem rötlichen Kupferbl
 
 - **Elektrolyt**: Eine Flüssigkeit mit Ionen, die Strom leitet, wie hier der Saft.
 
+Interaktiv: Die Auflösung folgt direkt darunter.
+
 ### So erklärst du es
 
 Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht: An ihm nimmt etwas aus dem Saft die Elektronen auf. Was, bleibt offen. Diese Reaktion liefert die Energie.
@@ -66,6 +68,8 @@ Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei 
 Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Eine poröse Trennwand (mit feinen Löchern), das **Diaphragma**, trennt die Lösungen nicht ganz. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode).
 
 Interaktiv: Vermute: Am Zink kommen Zn²⁺-Ionen in die Lösung, am Kupfer verschwinden Cu²⁺-Ionen. Was wandert durch die Trennwand zum Zink, damit die Ladung stimmt? Sulfat-Ionen / Elektronen / Kupfer-Ionen / Zink-Atome. Merk dir deine Vermutung.
+
+Interaktiv: Die Auflösung folgt direkt darunter.
 
 Man baut es im Labor mit Lösungen von 0,1 mol/L. Zuerst die Sicherheit:
 

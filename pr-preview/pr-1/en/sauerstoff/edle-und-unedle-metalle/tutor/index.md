@@ -39,11 +39,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Noble and base metals”
 
-Welding rails with powder. Experiments with metals and oxides give us a series.
+Welding rails with powder. Experiments show which metal is stronger.
 
 ### Welding without a factory
 
-Railway rails can be welded right beside the track. For this, a powder of **aluminium** and **iron oxide** is ignited. Iron oxide is a compound of iron and oxygen.
+Railway rails can be welded right beside the track. For this, a powder of **aluminium** and **iron oxide** is ignited. It gets very hot. Iron oxide is a compound of iron and oxygen.
 
 By the end you can predict whether substances like these react with each other.
 
@@ -57,7 +57,7 @@ Interactive: Experiment (experts only): the powder burns glaringly and liquid ir
 
 ### How to explain it
 
-Interactive: If a pair reacts, the free metal binds oxygen more strongly than the metal in the oxide. This gives the redox series (activity series): Noble metals are at the top, base metals at the bottom. A metal takes oxygen from the oxides of all metals above it, not below it.
+If a pair reacts, the free metal binds oxygen more strongly than the metal in the oxide. This gives the redox series (activity series): Noble metals are at the top, base metals at the bottom. A metal takes oxygen from the oxides of all metals above it, not below it.
 
 - Exercise `reihe-bauen` (below)
 
@@ -119,7 +119,7 @@ Done! Looking back: oxygen changes partners. Whoever takes it up is oxidised, wh
 
 ### Exercise reihe-bauen
 
-- Task: Build a piece of the series yourself, using the table above (button “Watch the experiments”). Order them as in the redox series: the noblest metal on top (it binds oxygen most weakly), the basest at the bottom.
+- Task: Build a piece of the series yourself, using the table above. Order them as in the redox series: the noblest metal on top (it binds oxygen most weakly), the basest at the bottom.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Copper, 2. Iron, 3. Zinc
 - Explanation: Zinc takes the oxygen from iron oxide, iron from copper oxide.

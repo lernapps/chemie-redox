@@ -43,7 +43,7 @@ An iron nail stands in a blue solution. What happens when nobody adds any oxygen
 
 ### A nail in a blue glass
 
-A grey iron nail lies next to a glass with a blue liquid. It is called **copper sulfate solution**. Copper sulfate is a salt. A teacher is about to put the nail into it.
+In the chemistry room an iron nail lies next to a glass of blue **copper sulfate solution**. A salt is dissolved in it, but not table salt. A teacher is about to put the nail into it.
 
 By the end of this page you can predict whether a metal reacts in such a solution.
 
@@ -54,6 +54,8 @@ Interactive: Guess: what happens at the nail? It gets a blue coat, like the solu
 A teacher demonstrates this experiment. Tap “Next step” and watch the iron. Solution: 0.1 mol/L. Collect leftovers, not down the drain. Do not repeat this.
 
 Interactive: Experiment with safety goggles (copper sulfate solution 0.1 mol/L, warning: causes serious eye irritation, very toxic to aquatic life with long-lasting effects; collect leftovers, not down the drain): grey iron lies in blue copper sulfate solution. After a while it has a reddish coating.
+
+Interactive: The answer follows right below.
 
 Picture: Two glasses of blue solution, each with an iron nail. In glass 1 the nail is grey, in glass 2 its lower part has a reddish coating. Caption: **Substance.** 1: at the start. 2: later. The coating is copper.
 
@@ -79,11 +81,7 @@ $\ce{Cu^2+ + 2e- -> Cu}$
 
 - **Reduction (electrons)**: A particle **takes up** electrons. Here the copper ion is reduced.
 
-Substance: metal in a salt solution (shown only):
-- Metal | Ions in the solution | Coating?
-- Zinc | Cu²⁺ | yes
-- Copper | Ag⁺ | yes
-- Copper | Zn²⁺ | no
+Interactive: Substance: metal in a salt solution (shown only). Metal: Zinc; Ions in the solution: Cu²⁺; Coating?: yes. Metal: Copper; Ions in the solution: Ag⁺; Coating?: yes. Metal: Copper; Ions in the solution: Zn²⁺; Coating?: no.
 
 By itself, a metal gives electrons only to ions of nobler metals.
 
@@ -95,11 +93,7 @@ By itself, a metal gives electrons only to ions of nobler metals.
 
 Back to copper oxide and iron: CuO + Fe → Cu + FeO. Metal oxides like these consist of ions: CuO of Cu²⁺ and O²⁻, FeO of Fe²⁺ and O²⁻. So you can read the same reaction twice.
 
-Particles: one reaction, two views:
-- Oxygen is handed over | Electrons are handed over
-- CuO gives away O | Cu²⁺ + 2 e⁻ → Cu
-- Fe takes up O | Fe → Fe²⁺ + 2 e⁻
-- The O moves to the iron | O²⁻ stays unchanged
+Interactive: Particles: one reaction, two views. Oxygen is handed over: CuO gives away O; Electrons are handed over: Cu²⁺ + 2 e⁻ → Cu. Oxygen is handed over: Fe takes up O; Electrons are handed over: Fe → Fe²⁺ + 2 e⁻. Oxygen is handed over: The O moves to the iron; Electrons are handed over: O²⁻ stays unchanged.
 
 **Remember: Taker and giver: what is handed over?**
 

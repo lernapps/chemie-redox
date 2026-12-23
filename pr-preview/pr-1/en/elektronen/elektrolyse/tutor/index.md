@@ -43,11 +43,13 @@ Metal and iodine have turned into a salt. How do you get the metal back?
 
 ### The salt is there, the metal is missing
 
-The metal zinc and the substance iodine have turned into a salt. The two reacted by themselves. The salt is called **zinc iodide** and is dissolved in water. You want the metal back.
+Many roof gutters are made of the metal zinc. In the chemistry room, zinc and iodine have turned into a salt by themselves. This **zinc iodide** is dissolved in water, and no metal is in sight. You want to use the zinc again.
 
 By the end of this page you can say how the reaction is reversed.
 
 Interactive: Guess: how do you get zinc and iodine back? Wait long until it reverses / Put a copper sheet in / Send current through from outside / Let all of the water evaporate away. Keep your guess in mind.
+
+Interactive: The answer follows right below.
 
 ### What you see
 
@@ -73,11 +75,7 @@ $\ce{Zn^2+ + 2I- -> Zn + I2}$
 
 - **Graphite**: A form of carbon that conducts current. Electrodes are made of it.
 
-Two directions: galvanic cell and electrolysis:
-- Feature | Cell | Electrolysis
-- Reaction | by itself | forced
-- Energy | delivers current | needs current
-- Anode | negative | positive
+Interactive: Two directions: galvanic cell and electrolysis. Feature: Reaction; Cell: by itself; Electrolysis: forced. Feature: Energy; Cell: delivers current; Electrolysis: needs current. Feature: Anode; Cell: negative; Electrolysis: positive.
 
 **Remember: Remember**
 

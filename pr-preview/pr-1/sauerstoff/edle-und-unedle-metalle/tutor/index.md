@@ -39,11 +39,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Edle und unedle Metalle“
 
-Schienen schweißen mit Pulver. Aus Versuchen mit Metallen und Oxiden entsteht eine Reihe.
+Schienen schweißen mit Pulver. Versuche zeigen, welches Metall stärker ist.
 
 ### Schweißen ohne Fabrik
 
-Bahnschienen lassen sich direkt an der Strecke verschweißen. Dafür zündet man ein Pulver aus **Aluminium** und **Eisenoxid**. Eisenoxid ist eine Verbindung aus Eisen und Sauerstoff.
+Bahnschienen lassen sich direkt an der Strecke verschweißen. Dafür zündet man ein Pulver aus **Aluminium** und **Eisenoxid**. Es wird dabei sehr heiß. Eisenoxid ist eine Verbindung aus Eisen und Sauerstoff.
 
 Am Ende kannst du vorhersagen, ob solche Stoffe miteinander reagieren.
 
@@ -57,7 +57,7 @@ Interaktiv: Versuch (nur Fachleute): Das Pulver brennt grell, und flüssiges Eis
 
 ### So erklärst du es
 
-Interaktiv: Reagiert ein Paar, dann bindet das freie Metall Sauerstoff stärker als das Metall im Oxid. So entsteht die Redoxreihe: Oben stehen die edlen, unten die unedlen Metalle. Ein Metall nimmt den Oxiden aller Metalle über ihm den Sauerstoff weg, unter ihm nicht.
+Reagiert ein Paar, dann bindet das freie Metall Sauerstoff stärker als das Metall im Oxid. So entsteht die Redoxreihe: Oben stehen die edlen, unten die unedlen Metalle. Ein Metall nimmt den Oxiden aller Metalle über ihm den Sauerstoff weg, unter ihm nicht.
 
 - Aufgabe `reihe-bauen` (unten)
 
@@ -119,7 +119,7 @@ Geschafft! Rückblick: Sauerstoff wechselt den Partner. Wer ihn aufnimmt, wird o
 
 ### Aufgabe reihe-bauen
 
-- Aufgabe: Bau ein Stück der Reihe selbst, mit der Tabelle oben (Knopf „Versuche ansehen“). Ordne sie wie in der Redoxreihe: das edelste Metall oben (es bindet Sauerstoff am schwächsten), das unedelste unten.
+- Aufgabe: Bau ein Stück der Reihe selbst, mit der Tabelle oben. Ordne sie wie in der Redoxreihe: das edelste Metall oben (es bindet Sauerstoff am schwächsten), das unedelste unten.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Kupfer, 2. Eisen, 3. Zink
 - Erklärung: Zink nimmt Eisenoxid den Sauerstoff weg, Eisen dem Kupferoxid.

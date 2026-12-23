@@ -43,11 +43,13 @@ Aus Metall und Iod ist ein Salz geworden. Wie holt man das Metall zurück?
 
 ### Das Salz ist da, das Metall fehlt
 
-Aus dem Metall Zink und dem Stoff Iod ist ein Salz geworden. Die beiden haben von selbst reagiert. Das Salz heißt **Zinkiodid** und ist in Wasser gelöst. Du willst das Metall zurückhaben.
+Viele Dachrinnen sind aus dem Metall Zink. Im Chemieraum ist aus Zink und Iod von selbst ein Salz geworden. Das **Zinkiodid** ist in Wasser gelöst, vom Metall ist nichts zu sehen. Du willst das Zink wieder verwenden.
 
 Am Ende dieser Seite kannst du sagen, wie man die Reaktion umkehrt.
 
 Interaktiv: Vermute: Wie bekommst du Zink und Iod zurück? Lange warten, bis sie sich umkehrt / Ein Kupferblech hineinstellen / Strom von außen hindurchschicken / Das Wasser ganz verdampfen lassen. Merk dir deine Vermutung.
+
+Interaktiv: Die Auflösung folgt direkt darunter.
 
 ### Das siehst du
 
@@ -73,11 +75,7 @@ $\ce{Zn^2+ + 2I- -> Zn + I2}$
 
 - **Graphit**: Eine Form von Kohlenstoff, die Strom leitet. Daraus macht man Elektroden.
 
-Zwei Richtungen: galvanisches Element und Elektrolyse:
-- Merkmal | Element | Elektrolyse
-- Reaktion | von selbst | erzwungen
-- Energie | liefert Strom | braucht Strom
-- Anode | Minuspol | Pluspol
+Interaktiv: Zwei Richtungen: galvanisches Element und Elektrolyse. Merkmal: Reaktion; Element: von selbst; Elektrolyse: erzwungen. Merkmal: Energie; Element: liefert Strom; Elektrolyse: braucht Strom. Merkmal: Anode; Element: Minuspol; Elektrolyse: Pluspol.
 
 **Merke: Merke**
 

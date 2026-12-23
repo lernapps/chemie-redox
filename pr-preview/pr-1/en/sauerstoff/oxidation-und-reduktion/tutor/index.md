@@ -39,13 +39,13 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Oxidation and reduction”
 
-Oxygen changes partners: use an experiment to see who gives it away and who takes it.
+Use an experiment to see who gives oxygen away and who takes it.
 
 ### Black in, red out
 
-Many electric cables contain the metal copper. Imagine you need copper, but you only have black powder. In it, the copper is joined with oxygen: it is **copper oxide**. In the chemistry room a teacher mixes in grey iron powder and heats both. Afterwards there is red copper.
+Many electric cables contain the metal copper. Imagine you need copper, but you only have black powder. The powder is called **copper oxide**: copper joined with oxygen. You watch a teacher in the chemistry room. The teacher mixes in grey iron powder and heats both. Afterwards there is red copper.
 
-By the end of this page you can say which substance gives and takes what.
+By the end of this page you can say which substance gives oxygen away and which one takes it.
 
 Interactive: Guess: who takes the oxygen from the copper oxide? The air above the mixture / The flame under the glass / The iron in the mixture. Keep your guess in mind.
 
@@ -55,12 +55,11 @@ A teacher demonstrates this experiment; do not try it yourself. Here you walk th
 
 Interactive: Experiment in three steps, with safety goggles (iron powder is flammable, copper oxide very toxic to aquatic life): the test tube holds a mixture of black copper oxide and grey iron powder. The burner heats it and it glows brightly. After cooling you see reddish metal among dark grains.
 
+Interactive: The answer follows right below.
+
 Picture: Two close-ups of a test tube. Picture 1: the mixture glows bright orange. Picture 2: after cooling, round reddish grains lie among square dark grains. Caption: **Substance.** Picture 1: while heating. Picture 2: afterwards. Round and reddish is copper, square and dark is mainly iron oxide.
 
-Substance: before and after:
-- Before: reactants | After: products
-- Copper oxide: black powder | Copper: reddish metal
-- Iron: grey powder | Iron oxide: dark solid
+Interactive: Substance: before and after. Before: reactants: Copper oxide: black powder; After: products: Copper: reddish metal. Before: reactants: Iron: grey powder; After: products: Iron oxide: dark solid.
 
 As a word equation: copper oxide + iron → copper + iron oxide. Read the arrow as “react to form”. Formulas follow with the model. Where is the oxygen now? Compare with your guess.
 
