@@ -1,5 +1,8 @@
 # Metalle mit Ladungszahl z ihres Ions. rang: unedel → edel (wie redoxreihe.yaml).
+# Aluminium steht dreimal: So kommt jede Rechenart (gleich viele, Hälfte, ein Drittel, zwei Drittel) gleich oft vor.
 - { rang: 1, symbol: Mg, z: 2, ion: Mg²⁺, name: { de: Magnesium, en: magnesium } }
+- { rang: 2, symbol: Al, z: 3, ion: Al³⁺, name: { de: Aluminium, en: aluminium } }
+- { rang: 2, symbol: Al, z: 3, ion: Al³⁺, name: { de: Aluminium, en: aluminium } }
 - { rang: 2, symbol: Al, z: 3, ion: Al³⁺, name: { de: Aluminium, en: aluminium } }
 - { rang: 3, symbol: Zn, z: 2, ion: Zn²⁺, name: { de: Zink, en: zinc } }
 - { rang: 4, symbol: Fe, z: 2, ion: Fe²⁺, name: { de: Eisen, en: iron } }

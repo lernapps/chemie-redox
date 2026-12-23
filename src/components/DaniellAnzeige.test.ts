@@ -31,6 +31,7 @@ const [DaniellAnzeige] = Object.values(
 const worte = {
   teilchen: "wort-teilchen",
   formel: "wort-formel",
+  motor: "wort-motor",
   zink: "wort-zink",
   kupfer: "wort-kupfer",
   zinkloesung: "wort-zinkloesung",
@@ -63,11 +64,11 @@ describe("Daniell-Element", () => {
   it("hat Teilgleichungen, bei denen Atome und Ladung stimmen", () => {
     [ANODE, KATHODE].forEach(geht_auf);
   });
-  it("zeigt Beschreibung, alle Wörter, Spannung und beide Gleichungen", async () => {
-    const props = { beschreibung: "Bildbeschreibung", spannung: "etwa 1,1 V", worte };
+  it("zeigt Beschreibung, alle Wörter, beide Gleichungen", async () => {
+    const props = { beschreibung: "Bildbeschreibung", worte };
     const html = await renderToString(createSSRApp({ render: () => h(DaniellAnzeige, props) }));
     expect(html).toContain('role="img"');
     expect(html).toContain('aria-label="Bildbeschreibung"');
-    for (const text of [...Object.values(worte), "etwa 1,1 V", ANODE, KATHODE]) expect(html).toContain(text);
+    for (const text of [...Object.values(worte), ANODE, KATHODE]) expect(html).toContain(text);
   });
 });

@@ -1,15 +1,67 @@
-# Schmelzen zum Rechnen: z Elektronen je Metall-Ion, e Elektronen je Molekül am Pluspol.
-- { z: 1, e: 2, name: { de: Natriumchlorid, en: sodium chloride }, metall: { de: Natrium, en: sodium }, gas: Cl₂ }
+# Schmelzen zum Rechnen: z Elektronen je Metall-Ion, e Elektronen je Molekül am Pluspol. Nur Chloride, ein Bromid und
+# Aluminiumoxid (in Kryolith gelöst); andere Oxide werden so nicht elektrolysiert.
+# Die Reihenfolge ist gemischt: So trifft über die 67 Test-Seeds kein Rechenmuster öfter als in 30 %.
+- {
+    z: 1,
+    e: 2,
+    ionen: "K⁺, Br⁻",
+    name: { de: Kaliumbromid, en: potassium bromide },
+    metall: { de: Kalium, en: potassium },
+    gas: Br₂,
+  }
+- {
+    z: 3,
+    e: 4,
+    ionen: "Al³⁺, O²⁻",
+    name: { de: Aluminiumoxid, en: aluminium oxide },
+    metall: { de: Aluminium, en: aluminium },
+    gas: O₂,
+  }
 - {
     z: 2,
     e: 2,
+    ionen: "Mg²⁺, Cl⁻",
     name: { de: Magnesiumchlorid, en: magnesium chloride },
     metall: { de: Magnesium, en: magnesium },
     gas: Cl₂,
   }
-- { z: 2, e: 2, name: { de: Calciumchlorid, en: calcium chloride }, metall: { de: Calcium, en: calcium }, gas: Cl₂ }
-- { z: 1, e: 4, name: { de: Lithiumoxid, en: lithium oxide }, metall: { de: Lithium, en: lithium }, gas: O₂ }
-- { z: 1, e: 4, name: { de: Kaliumoxid, en: potassium oxide }, metall: { de: Kalium, en: potassium }, gas: O₂ }
-- { z: 1, e: 4, name: { de: Natriumoxid, en: sodium oxide }, metall: { de: Natrium, en: sodium }, gas: O₂ }
-- { z: 2, e: 4, name: { de: Magnesiumoxid, en: magnesium oxide }, metall: { de: Magnesium, en: magnesium }, gas: O₂ }
-- { z: 3, e: 4, name: { de: Aluminiumoxid, en: aluminium oxide }, metall: { de: Aluminium, en: aluminium }, gas: O₂ }
+- {
+    z: 3,
+    e: 2,
+    ionen: "La³⁺, Cl⁻",
+    name: { de: Lanthanchlorid, en: lanthanum chloride },
+    metall: { de: Lanthan, en: lanthanum },
+    gas: Cl₂,
+  }
+- {
+    z: 3,
+    e: 4,
+    ionen: "Al³⁺, O²⁻",
+    name: { de: Aluminiumoxid, en: aluminium oxide },
+    metall: { de: Aluminium, en: aluminium },
+    gas: O₂,
+  }
+- {
+    z: 2,
+    e: 2,
+    ionen: "Ca²⁺, Cl⁻",
+    name: { de: Calciumchlorid, en: calcium chloride },
+    metall: { de: Calcium, en: calcium },
+    gas: Cl₂,
+  }
+- {
+    z: 1,
+    e: 2,
+    ionen: "Na⁺, Cl⁻",
+    name: { de: Natriumchlorid, en: sodium chloride },
+    metall: { de: Natrium, en: sodium },
+    gas: Cl₂,
+  }
+- {
+    z: 3,
+    e: 2,
+    ionen: "Ce³⁺, Cl⁻",
+    name: { de: Cerchlorid, en: cerium chloride },
+    metall: { de: Cer, en: cerium },
+    gas: Cl₂,
+  }

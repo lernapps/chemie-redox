@@ -27,13 +27,6 @@ blocks:
                 de: "Die Farbe bleibt nicht einfach kleben. Schau gleich hin.",
                 en: "The colour does not simply stick. Watch in a moment.",
               }
-          - text: { de: "Auf ihm bildet sich Kupfer", en: "Copper forms on it" }
-            correct: true
-            info:
-              {
-                de: "Die Kupfer-Ionen aus der Lösung werden zu Kupfer.",
-                en: "The copper ions from the solution turn into copper.",
-              }
           - text:
               {
                 de: "Es passiert nichts, denn es ist kein Sauerstoff im Spiel",
@@ -45,6 +38,13 @@ blocks:
                 de: "Es passiert doch etwas. Redoxreaktionen brauchen nicht immer Sauerstoff.",
                 en: "Something does happen. Redox reactions do not always need oxygen.",
               }
+          - text: { de: "Auf ihm bildet sich Kupfer", en: "Copper forms on it" }
+            correct: true
+            info:
+              {
+                de: "Die Kupfer-Ionen aus der Lösung werden zu Kupfer.",
+                en: "The copper ions from the solution turn into copper.",
+              }
         explanation:
           de: "Mit Sauerstoff allein lässt sich das nicht erklären: Eisen und Kupfer tauschen keinen Sauerstoff aus."
           en: "Oxygen cannot explain this: iron and copper do not exchange any oxygen."
@@ -54,14 +54,14 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Diesen Versuch zeigt eine Lehrkraft. Tippe auf „Nächster Schritt“ und achte auf den Nagel. Er ist im Bild darunter groß gezeichnet."
-          en: "A teacher demonstrates this experiment. Tap “Next step” and watch the nail. It is drawn large in the picture below."
+          de: "Diesen Versuch zeigt eine Lehrkraft. Tippe auf „Nächster Schritt“ und achte auf das graue Eisen. Darunter ist es als Nagel groß gezeichnet. Die Gefahrenzeichen gelten für festes Kupfersulfat. Die Lösung wird gesammelt. Mach den Versuch nicht nach."
+          en: "A teacher demonstrates this experiment. Tap “Next step” and watch the grey iron. The picture below draws it large, as a nail. The hazard signs are for solid copper sulfate. The solution is collected. Do not repeat this."
       - type: vue-component
         component: VersuchAnzeige
         props:
           gefaess: becherglas
           geraete: []
-          sicherheit: [schutzbrille]
+          sicherheit: [schutzbrille, ghs05, ghs07, ghs09]
           texte:
             bild:
               {
@@ -74,6 +74,9 @@ blocks:
             weiter: { de: Nächster Schritt, en: Next step }
             sicherheit:
               schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+              ghs05: { de: "Gefahr: schädigt die Augen schwer", en: "Danger: causes serious eye damage" }
+              ghs07: { de: Gesundheitsschädlich beim Verschlucken, en: Harmful if swallowed }
+              ghs09: { de: Sehr giftig für Wassertiere, en: Very toxic to aquatic life }
           schritte:
             - satz:
                 {
@@ -90,8 +93,8 @@ blocks:
               inhalt: { fluessig: 0.8, farbe: blau, feststoff: braun }
               stand: {}
         nojs:
-          de: "Versuch mit Schutzbrille: In blauer Kupfersulfat-Lösung liegt graues Eisen. Nach einiger Zeit hat es einen rötlichen Belag."
-          en: "Experiment with safety goggles: grey iron lies in blue copper sulfate solution. After a while it has a reddish coating."
+          de: "Versuch mit Schutzbrille (festes Kupfersulfat: Gefahr, schädigt die Augen schwer, gesundheitsschädlich beim Verschlucken, sehr giftig für Wassertiere): In blauer Kupfersulfat-Lösung liegt graues Eisen. Nach einiger Zeit hat es einen rötlichen Belag."
+          en: "Experiment with safety goggles (solid copper sulfate: danger, causes serious eye damage, harmful if swallowed, very toxic to aquatic life): grey iron lies in blue copper sulfate solution. After a while it has a reddish coating."
       - type: figure
         image: images/nagel.svg
         alt:
@@ -139,8 +142,8 @@ blocks:
                 en: Two electrons move from the iron atom to the copper ion.,
               }
             - {
-                de: "Das Eisen geht als Ion in Lösung, das Kupfer bleibt als Belag.",
-                en: "The iron goes into solution as an ion, the copper stays as a coating.",
+                de: "Das Eisen-Ion geht in die Lösung. Das Kupfer-Atom bleibt am Nagel; viele davon bilden den Belag.",
+                en: "The iron ion goes into the solution. The copper atom stays on the nail; many of them form the coating.",
               }
           gleichung: Fe + Cu²⁺ → Fe²⁺ + Cu
           worte:
@@ -209,6 +212,38 @@ blocks:
     id: uebung
     title: { de: Jetzt du, en: Your turn }
     blocks:
+      - type: single-choice
+        id: kupfer-in-silberloesung
+        text:
+          de: "Ein Kupferblech steht in Silbernitrat-Lösung (Ag⁺). Welche Teilgleichung beschreibt die Oxidation?"
+          en: "A copper sheet stands in silver nitrate solution (Ag⁺). Which half-equation describes the oxidation?"
+        options:
+          - text: { de: "Ag⁺ + e⁻ → Ag", en: "Ag⁺ + e⁻ → Ag" }
+            correct: false
+            info: { de: "Hier werden Elektronen aufgenommen.", en: "Here electrons are taken up." }
+          - text: { de: "Cu²⁺ + 2 e⁻ → Cu", en: "Cu²⁺ + 2 e⁻ → Cu" }
+            correct: false
+            info:
+              {
+                de: "Kupfer liegt am Anfang als Metall vor, nicht als Ion.",
+                en: "Copper is a metal at the start, not an ion.",
+              }
+          - text: { de: "Ag → Ag⁺ + e⁻", en: "Ag → Ag⁺ + e⁻" }
+            correct: false
+            info:
+              {
+                de: "Silber liegt am Anfang als Ion in der Lösung.",
+                en: "Silver is an ion in the solution at the start.",
+              }
+          - text: { de: "Cu → Cu²⁺ + 2 e⁻", en: "Cu → Cu²⁺ + 2 e⁻" }
+            correct: true
+            info: { de: "Kupfer gibt Elektronen ab.", en: "Copper gives electrons away." }
+        explanation:
+          de: "Beim Eisennagel nimmt das Kupfer-Ion Elektronen auf. Hier gibt das Kupfer-Atom welche ab, an das Ion des edleren Silbers."
+          en: "With the iron nail the copper ion takes electrons. Here the copper atom gives them away, to the ion of the nobler silver."
+        hint:
+          de: "Welches Metall ist am Anfang als Metall da, und steht e⁻ bei Abgabe links oder rechts?"
+          en: "Which metal is there as a metal at the start, and when giving, is e⁻ left or right?"
       - type: matching
         id: rollen-zink-kupfer
         text:
@@ -232,6 +267,18 @@ blocks:
         hint:
           de: "Wer gibt Elektronen ab? Steht e⁻ rechts vom Pfeil, wird abgegeben."
           en: "Who gives electrons away? If e⁻ stands right of the arrow, they are given."
+      - type: true-false
+        id: redox-ohne-sauerstoff
+        text:
+          de: "Bei 2 Na + Cl₂ → 2 NaCl wird das Chlor oxidiert, weil es hier die Rolle des Sauerstoffs spielt."
+          en: "In 2 Na + Cl₂ → 2 NaCl the chlorine is oxidised, because it plays the part of oxygen here."
+        answer: false
+        explanation:
+          de: "Chlor nimmt Elektronen auf und wird deshalb reduziert. Oxidiert wird das Natrium, das sie abgibt. Redox geht auch ohne Sauerstoff."
+          en: "Chlorine takes electrons, so it is reduced. Sodium gives them away, so it is oxidised. Redox works without oxygen too."
+        hint:
+          de: "Frag zuerst: Gibt das Chlor Elektronen ab, oder nimmt es welche auf?"
+          en: "Ask first: does chlorine give electrons away or take them?"
       - type: generated
         id: atome-fuer-ionen
         given:
@@ -240,16 +287,16 @@ blocks:
           k: { oneOf: [6, 12, 18, 24, 30, 36] }
         where:
           - "g.rang <= 4 and n.rang >= 5"
-          - "g.z != n.z"
         task:
           text:
-            de: "{{g.name}} steht in einer Lösung mit {{n.ion}}. Es entstehen {{k}} {{n.name}}-Atome. Wie viele {{g.name}}-Atome haben dafür Elektronen abgegeben? ({{g.name}} wird zu {{g.ion}}.)"
-            en: "{{g.name}} stands in a solution with {{n.ion}}. {{k}} {{n.name}} atoms form. How many {{g.name}} atoms gave electrons for this? ({{g.name}} turns into {{g.ion}}.)"
+            de: "Ein Stück {{g.name}} steht in einer Lösung mit {{n.ion}}. Es entstehen {{k}} {{n.name}}-Atome. Wie viele {{g.name}}-Atome haben dafür Elektronen abgegeben? ({{g.name}} wird zu {{g.ion}}.)"
+            en: "A piece of {{g.name}} stands in a solution with {{n.ion}}. {{k}} {{n.name}} atoms form. How many {{g.name}} atoms gave electrons for this? (Each of these atoms turns into {{g.ion}}.)"
         answer:
           value: "k * n.z / g.z"
           compare: { number: { format: integer, unit: { de: Atome, en: atoms } } }
         mistakes:
-          - value: "k"
+          # Bei gleicher Ladung wäre das richtig: Der Zusatz schiebt den Fehlerwert dann weg.
+          - value: "k + max(0, 1 - max(g.z - n.z, n.z - g.z)) * 100 * k"
             message:
               de: "Die Zahlen der Atome sind nur gleich, wenn beide Ionen dieselbe Ladung haben. Zähle die Elektronen."
               en: "The numbers of atoms are equal only if both ions have the same charge. Count the electrons."
@@ -257,57 +304,14 @@ blocks:
             message:
               de: "Das ist die Zahl der Elektronen. Gefragt ist, wie viele Atome sie abgeben."
               en: "That is the number of electrons. The question is how many atoms give them."
-          - value: "k * g.z / n.z"
+          # Bei gleicher Ladung wäre das richtig: Der Zusatz schiebt den Fehlerwert dann weg.
+          - value: "k * g.z / n.z + max(0, 1 - max(g.z - n.z, n.z - g.z)) * 100 * k"
             message:
               de: "Das Verhältnis ist umgedreht: Wer mehr Elektronen je Atom gibt, braucht weniger Atome."
               en: "The ratio is upside down: whoever gives more electrons per atom needs fewer atoms."
         hint:
           de: "Erst: Wie viele Elektronen nehmen die {{n.name}}-Ionen auf? Dann: Wie viele gibt ein {{g.name}}-Atom ab?"
           en: "First: how many electrons do the {{n.name}} ions take? Then: how many does one {{g.name}} atom give?"
-      - type: single-choice
-        id: kupfer-in-silberloesung
-        text:
-          de: "Ein Kupferblech steht in Silbernitrat-Lösung (Ag⁺). Welche Teilgleichung beschreibt die Oxidation?"
-          en: "A copper sheet stands in silver nitrate solution (Ag⁺). Which half-equation describes the oxidation?"
-        options:
-          - text: { de: "Ag⁺ + e⁻ → Ag", en: "Ag⁺ + e⁻ → Ag" }
-            correct: false
-            info: { de: "Hier werden Elektronen aufgenommen.", en: "Here electrons are taken up." }
-          - text: { de: "Cu → Cu²⁺ + 2 e⁻", en: "Cu → Cu²⁺ + 2 e⁻" }
-            correct: true
-            info: { de: "Kupfer gibt Elektronen ab.", en: "Copper gives electrons away." }
-          - text: { de: "Cu²⁺ + 2 e⁻ → Cu", en: "Cu²⁺ + 2 e⁻ → Cu" }
-            correct: false
-            info:
-              {
-                de: "Kupfer liegt am Anfang als Metall vor, nicht als Ion.",
-                en: "Copper is a metal at the start, not an ion.",
-              }
-          - text: { de: "Ag → Ag⁺ + e⁻", en: "Ag → Ag⁺ + e⁻" }
-            correct: false
-            info:
-              {
-                de: "Silber liegt am Anfang als Ion in der Lösung.",
-                en: "Silver is an ion in the solution at the start.",
-              }
-        explanation:
-          de: "Dasselbe Kupfer, das bei Eisen nimmt, gibt hier: Silber ist edler."
-          en: "The same copper that took from iron now gives: silver is nobler."
-        hint:
-          de: "Welches Metall ist am Anfang als Metall da, und steht e⁻ bei Abgabe links oder rechts?"
-          en: "Which metal is there as a metal at the start, and when giving, is e⁻ left or right?"
-      - type: true-false
-        id: redox-ohne-sauerstoff
-        text:
-          de: "Bei Na + Cl → NaCl (vereinfacht: ein Atom Chlor) gibt es keinen Sauerstoff. Deshalb ist es keine Redoxreaktion."
-          en: "In Na + Cl → NaCl (simplified: one chlorine atom) there is no oxygen. So it is not a redox reaction."
-        answer: false
-        explanation:
-          de: "Natrium gibt ein Elektron an Chlor ab: Das ist Oxidation und Reduktion, auch ohne Sauerstoff."
-          en: "Sodium gives an electron to chlorine: that is oxidation and reduction, even without oxygen."
-        hint:
-          de: "Was zählt für Redox in diesem Kapitel: Sauerstoff oder Elektronen?"
-          en: "What counts for redox in this chapter: oxygen or electrons?"
       - type: text
         text:
           de: "Du kannst jetzt Elektronen verfolgen. Als Nächstes schickst du sie durch einen Draht: So entsteht Strom."

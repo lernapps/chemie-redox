@@ -25,12 +25,11 @@ describe("Generatoren Kapitel 2", () => {
     it(`${id}: naive Antworten treffen höchstens in 30 %`, () => {
       const spec = blocks.find((b) => b.id === id) as unknown as Generated;
       const tasks = Array.from({ length: 67 }, (_, seed) => generate(spec, seed, site.data));
-      const quote = (naiv: (n: number, a: number) => boolean) =>
-        tasks.filter((t) => naiv(Number(t.values[name]), Number(t.answer))).length / tasks.length;
-      expect(quote((n, a) => a === n)).toBeLessThanOrEqual(0.3);
-      expect(quote((n, a) => a === 2 * n)).toBeLessThanOrEqual(0.3);
-      // „Halbieren“: trifft bei zweiatomigen Gasen nahe, darf aber nicht die Regel sein.
-      expect(quote((n, a) => a === n / 2)).toBeLessThanOrEqual(0.7);
+      // naiv(task): die gegebene Zahl mit einem festen Faktor, ohne auf die Ladungen zu schauen.
+      for (const faktor of [1, 2, 1 / 2, 3 / 2, 1 / 3, 2 / 3, 3 / 4, 3]) {
+        const treffer = tasks.filter((t) => Math.abs(Number(t.answer) - faktor * Number(t.values[name])) < 1e-9);
+        expect(treffer.length / tasks.length, `Faktor ${faktor}`).toBeLessThanOrEqual(0.3);
+      }
       const feste = new Map<string, number>();
       for (const t of tasks) feste.set(`${Number(t.answer)}`, (feste.get(`${Number(t.answer)}`) ?? 0) + 1);
       expect(Math.max(...feste.values()) / tasks.length).toBeLessThanOrEqual(0.3);

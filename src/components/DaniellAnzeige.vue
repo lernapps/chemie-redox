@@ -7,6 +7,7 @@ type Worte = {
   formel: string;
   zink: string;
   kupfer: string;
+  motor: string;
   zinkloesung: string;
   kupferloesung: string;
   trennwand: string;
@@ -16,7 +17,7 @@ type Worte = {
   reduktion: string;
 };
 
-defineProps<{ beschreibung: string; spannung: string; worte: Worte }>();
+defineProps<{ beschreibung: string; worte: Worte }>();
 
 /** Spitze eines waagrechten Pfeils. */
 const spitze = (x0: number, x1: number, y: number): string => {
@@ -38,8 +39,8 @@ const spitze = (x0: number, x1: number, y: number): string => {
       <rect class="daniell-kupfer" x="268" y="94" width="18" height="138" />
       <path class="daniell-linie" d="M43 94 V30 H142 M178 30 H277 V94" />
       <circle class="daniell-ion" cx="160" cy="30" r="18" />
-      <text class="daniell-fett" x="160" y="35">V</text>
-      <text x="160" y="66">{{ spannung }}</text>
+      <text class="daniell-fett" x="160" y="35">M</text>
+      <text x="160" y="66">{{ worte.motor }}</text>
       <g v-for="(p, i) in ELEKTRONEN" :key="i">
         <path class="daniell-pfeil" :d="spitze(p.x0, p.x1, p.y)" />
         <text class="daniell-fett" :x="(p.x0 + p.x1) / 2" :y="p.y - 6">{{ p.teilchen }}</text>
