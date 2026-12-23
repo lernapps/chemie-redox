@@ -69,7 +69,11 @@ Generatoren: 67 Seeds, der naive Löser liegt in mindestens 70 % falsch, keine f
 - C-06 `UebergabeAnzeige` (`docs/UebergabeAnzeige.md`) für jede Übergabe; `nojs` ist Pflicht.
 - Selbst gezeichnete SVG: Redoxreihe, Hochofen, Daniell-Element, Elektrolyse; lesbar bei 360 px und im Dunkelmodus, nie
   nur Farbe. Beschriftung sagt, worauf man schaut; `alt` sagt, was zu sehen ist; Aufgabenbilder zeigen nie die Antwort.
-- C-02 (#418) und C-04 (#421) nicht nachbauen; Stelle offen lassen.
+- C-02 `VersuchAnzeige` und C-04 `AtomBilanzAnzeige`: übernommen, nicht umbauen. Nutzung:
+  `git show origin/vorgaben:konzepte/komponenten/C-02/README.md` (bzw. `C-04/`, dazu `atom-bilanz.yaml`). C-04:
+  `formel` und `symbol` als Sprachkarten. C-02 hat kein Voltmeter und keine Spannungsquelle: dafür Bild und Text.
+- Daniell-Bild: Sulfat-Ionen wandern durch die Trennwand zum Zink; kein Pfeil zeigt Kupfer-Ionen auf dem Weg zum Zink.
+- C-03 wird nicht eingesetzt (Begründung im Plan, „Key decisions“).
 - Piktogramme nur aus `konzepte/daten/piktogramme/` (mit Nachweis), mit Wort, für die Konzentration im Versuch und erst
   nach Prüfung an GESTIS.
 
@@ -77,7 +81,7 @@ Generatoren: 67 Seeds, der naive Löser liegt in mindestens 70 % falsch, keine f
 
 Adressen und was sie belegen: Abschnitt „Recherche“ im Plan (Lehrpläne, Wikibooks, Serlo, lernhelfer, chemie.de,
 Seilnacht, Uni Bayreuth). Nur Fakten, keine Sätze. Vor dem Schreiben noch offen, siehe „Ungeprüft“ dort: GESTIS,
-`stoffe.yaml`, Kathodenreaktion der Zitronenbatterie, Zusammensetzung des Eisenoxids.
+`stoffe.yaml`, Was am Kupfer der Zitronenbatterie Elektronen aufnimmt (nicht benennen), Zusammensetzung des Eisenoxids.
 
 ## Adding a chapter or round
 
@@ -90,4 +94,7 @@ nachführen. 6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps chec
 - Haltepunkte nur mit der Antwort des Genehmigers abhaken; ein Zitat aus dem Auftrag ist keine Antwort (Gerüst).
 - „Geprüft“ und „gelesen“ nur für Geöffnetes; alles andere heißt ungeprüft (Gerüst).
 - Thermit und Versuche mit Gefahrstoffen nur zeigen: keine Mengen, keine Anleitung (Regeln §5).
-- Die Zitronenbatterie ist kein „Strom aus der Zitrone“: Die Metalle liefern, die Zitrone leitet.
+- Zitronenbatterie: Zink gibt Elektronen ab. Kupfer wird nicht verbraucht; an ihm nimmt etwas aus dem Saft Elektronen
+  auf. Die Zitrone leitet. „Die Metalle liefern“ ist falsch.
+- Eine einzelne Zitrone bringt keine gewöhnliche Lampe oder LED zum Leuchten: Spannung mit dem Voltmeter messen.
+- Elektrolyse von Zinkiodid und Versuche mit Kupfersulfat nur zeigen, ohne Mengen.

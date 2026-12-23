@@ -36,6 +36,8 @@ Schritte mit dem, was Lernende danach sehen. Jede Seite hat die Abschnitte `eins
 
 ## elektronen/elektronenuebergang
 
+Versuche mit Kupfersulfat nur zeigen, ohne Mengen.
+
 1. `einstieg`: Eisennagel in blauer Lösung. Was wird aus dem Nagel? (`single-choice`)
 2. `beobachtung`: zwei Bilder vorher/nachher (Stoff): grauer Nagel, roter Belag, Blau wird blasser.
 3. `deutung`: C-06 mit „2 e⁻“ (Geber Fe, Nehmer Cu²⁺); Teilgleichungen als `formula`. Kasten: „Jetzt wird der Geber
@@ -45,16 +47,18 @@ Schritte mit dem, was Lernende danach sehen. Jede Seite hat die Abschnitte `eins
 
 ## elektronen/galvanisches-element
 
-1. `einstieg`: Leuchtet die Lampe an der Zitrone? Womit? (`single-choice`)
-2. `beobachtung`: Zink- und Kupferblech in der Zitrone; die Zitrone ist nur der Elektrolyt. Harmlos zum Nachmachen,
-   Zitrone danach nicht essen.
+1. `einstieg`: Zwei Bleche in einer Zitrone: Was zeigt das Voltmeter, und warum? (`single-choice`)
+2. `beobachtung`: Zink- und Kupferblech in der Zitrone, Voltmeter zeigt eine Spannung. Eine Zitrone bringt keine
+   gewöhnliche Lampe oder LED zum Leuchten. Zink gibt Elektronen ab; Kupfer wird nicht verbraucht, an ihm nimmt etwas aus
+   dem Saft Elektronen auf; die Zitrone leitet. Harmlos zum Nachmachen, Zitrone danach nicht essen.
 3. `deutung`: eigenes Bild Daniell-Element (`labelled-figure`):
 
           ┌──── Draht, e⁻ ▶ ── [V ≈ 1,1] ────┐
           Zn                                  Cu
        ┌──┴─────┐ Diaphragma (Ionen) ┌────────┴┐
-       │ Zn²⁺   │◀──────┊──────────▶ │ Cu²⁺    │
-       └────────┘       ┊            └─────────┘
+       │ Zn²⁺   │◀── SO₄²⁻ ┊──────── │ Cu²⁺    │
+       └────────┘          ┊         └─────────┘
+       Nur Sulfat-Ionen wandern als Pfeil durch die Trennwand, zum Zink.
        Anode (−), Oxidation          Kathode (+), Reduktion
 
 4. `uebung`: Bild beschriften, `ordering` (Weg eines Elektrons), `single-choice` anderes Metallpaar,
@@ -64,7 +68,7 @@ Schritte mit dem, was Lernende danach sehen. Jede Seite hat die Abschnitte `eins
 
 1. `einstieg`: Geht es auch rückwärts? Vorhersage (`single-choice`).
 2. `beobachtung`: Zinkiodid-Lösung, zwei Graphitstäbe, Spannungsquelle: grauer Belag an einem, braune Schlieren am
-   anderen (Versuch: C-02, bis dahin Bild).
+   anderen. Nur zeigen, ohne Mengen (Bild; C-02 hat keine Spannungsquelle).
 3. `deutung`: eigenes Bild:
 
        (−) ── Spannungsquelle ── (+)

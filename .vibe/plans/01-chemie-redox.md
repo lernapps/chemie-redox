@@ -31,8 +31,25 @@ Metallgewinnung, Elektrolyse und Batterie. Auftrag: lernapps/apps#425.
 - Zwei Kapitel: `sauerstoff`, `elektronen`. Je ein `recap` am Kapitelanfang.
 - Kein `scope`: keine `open-task` geplant (guess).
 - Musterseite: `sauerstoff/oxidation-und-reduktion`.
-- Haltepunkte Recherche und Plan samt Inhaltsmethode genehmigt der Orchestrator (Regeln, Nachtrag 1). Beide sind noch
-  **offen**. Ein früher eingetragener Haken mit Zitaten aus Issue und Regeln war keine Genehmigung und ist entfernt.
+- Haltepunkte Recherche und Plan samt Inhaltsmethode genehmigt der Orchestrator (Regeln, Nachtrag 1). **Genehmigt**
+  (Stand `eab8fdd`): „genehmigt vom Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen (Nachtrag 1
+  der Regeln), mit Auflagen“. Die Kästchen bleiben leer: `lernapps plan done` hakt nur Aufgaben der Phase im Kopf
+  (`code`) ab, die Haltepunkte liegen in früheren Phasen, und von Hand wird nichts abgehakt.
+- Auflagen (gelten vor den Aufgabentexten dieses Plans):
+  1. Abschnitt „Commit“: kein Veröffentlichen, kein Push auf `main`, kein Listing, kein Katalog-PR. Ende ist der PR
+     `work` → `main` (Regeln §6). Gestrichen sind damit: „Checkpoint: publish“, „Load skill `lernapps-commit`“, „Load
+     skill `lernapps-listing`“, „Commit this plan on `main`“, „Checkpoint: list“, „If the plan changed“ und „Entry
+     draft“. Der Aufgabentext bleibt (das Werkzeug erlaubt kein Ändern); beim Erreichen `plan skip` mit Verweis hierher.
+  2. Musterseite prüft ein frischer Agent als Lernender, ohne Halt beim Menschen. Zwei Schlussprüfungen als eigene
+     Aufgaben in „Code“, je ein neuer Agent.
+  3. Zitronenbatterie: Zink gibt Elektronen ab. Kupfer wird nicht verbraucht; an ihm nimmt etwas aus dem Saft
+     Elektronen auf. Was genau, vor dem Schreiben belegen, sonst ungeprüft.
+  4. Eine einzelne Zitrone bringt keine gewöhnliche Lampe oder LED zum Leuchten: Spannung mit dem Voltmeter messen.
+  5. Daniell: Sulfat-Ionen wandern durch die Trennwand zum Zink; kein Pfeil zeigt Kupfer-Ionen auf dem Weg zum Zink.
+  6. Elektrolyse von Zinkiodid und Versuche mit Kupfersulfat nur zeigen, ohne Mengen. C-03 nutzen oder den Verzicht im
+     PR begründen. Was unbelegt bleibt, steht im PR.
+- C-03 wird nicht eingesetzt (in den PR): Keine Seite braucht das Periodensystem. Die Redoxreihe folgt aus
+  Versuchsergebnissen, nicht aus der Stellung im System; Ionenbildung ist vorausgesetzt (Recap).
 - `phase: code` im Kopf stammt aus dem Gerüst und wird nur über `lernapps plan` geändert. Vor der Genehmigung entsteht
   außer C-06 (Regeln §1: Komponente vor den Seiten) kein Inhalt.
 - Die Musterseite prüft statt eines Menschen ein frischer Agent als Lernender (Regeln §6).
@@ -114,8 +131,15 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
   Kein Piktogramm aus `stoffe.yaml` gilt als bestätigt. Bedingung für jede Versuchsseite.
 - `daten/stoffe.yaml`: de.wikipedia.org „HTTP Error 429: Too Many Requests“ (zweimal); auch keine Wikipedia-Artikel
   gelesen.
-- Was an der Kupferelektrode der Zitronenbatterie reagiert: Rosenberg u. a. 2018, pedocs „Connection reset by peer“,
-  WebFetch „HTTP 503“. Die Seite stellt dafür keine Teilgleichung auf.
+- Was an der Kupferelektrode der Zitronenbatterie Elektronen aufnimmt, ist **ungeprüft** und in den Quellen
+  uneinheitlich. Die Seite nennt es nicht und stellt dafür keine Teilgleichung auf.
+  - Geöffnet: Siemens Stiftung, https://medienportal.siemens-stiftung.org/view/104981 (CC BY-SA 4.0): nach kurzer
+    Belastung Wasserstoff aus H⁺; die LED leuchtet nicht in jedem Aufbau. https://en.wikipedia.org/wiki/Lemon_battery
+    und https://chem.libretexts.org/Courses/University_of_California_Davis/UCDemos/Orange_Lemon_Battery: ebenfalls
+    Wasserstoff.
+  - Nicht geöffnet, nur Suchtreffer: Peper-Bienzeisler u. a., CHEMKON 2013 (doi 10.1002/ckon.201310199), und Rosenberg
+    u. a. 2018 (pedocs, „Connection reset by peer“, „HTTP 503“): vor allem Sauerstoff aus der Luft.
+  - Das Blatt der Uni Bayreuth (geöffnet) lässt mit einer Zitrone eine Lampe leuchten; wird nicht übernommen (Auflage 4).
 - Spektrum-Lexikon „Daniell-Element“: „HTTP Error 403: Forbidden“; nicht genutzt.
 - Ob bei CuO + Fe reines FeO entsteht (vermutlich Gemisch von Eisenoxiden): nicht belegt; Text sagt „Eisenoxid“.
 - Ausgeglichene Gleichungen für Hochofen und ZnI₂ sind selbst aufgestellt; der Fachprüfer prüft sie.
@@ -129,12 +153,12 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
 | Seite | Baustein(e) | Komponenten und Bilder | ohne eigene Übung vorausgesetzt |
 |---|---|---|---|
 | `sauerstoff/das-brauchst-du` | recap: reaktionsgleichung-aufstellen, verbrennung, metalle-und-nichtmetalle | keine | diese drei |
-| `sauerstoff/oxidation-und-reduktion` (Musterseite) | oxidation-und-reduktion | C-06 mit „O“; Tafel; C-02 offen (#418), C-04 offen (#421) | Recap |
-| `sauerstoff/edle-und-unedle-metalle` | edle-und-unedle-metalle | Redoxreihe, Hochofenbild; Thermit nur zeigen, C-02 offen | Recap |
+| `sauerstoff/oxidation-und-reduktion` (Musterseite) | oxidation-und-reduktion | C-06 mit „O“; Tafel; C-02, C-04 | Recap |
+| `sauerstoff/edle-und-unedle-metalle` | edle-und-unedle-metalle | Redoxreihe, Hochofenbild; Thermit nur zeigen, C-02 | Recap |
 | `elektronen/das-brauchst-du` | recap: ionen-bilden, elektrische-leitfaehigkeit, energieumwandlung-bei-reaktionen | keine | diese drei |
-| `elektronen/elektronenuebergang` | redoxreaktion-als-elektronenuebergang | C-06 mit „2 e⁻“; Teilgleichungen; Metalle in Salzlösungen; C-02 offen | Recap |
-| `elektronen/galvanisches-element` | galvanisches-element | eigenes Bild Daniell-Element; Zitronenbatterie; C-02 offen | Recap |
-| `elektronen/elektrolyse` | elektrolyse | eigenes Bild Elektrolyse; C-02 offen | Recap |
+| `elektronen/elektronenuebergang` | redoxreaktion-als-elektronenuebergang | C-06 mit „2 e⁻“; Teilgleichungen; Metalle in Salzlösungen (nur zeigen); C-02 | Recap |
+| `elektronen/galvanisches-element` | galvanisches-element | eigenes Bild Daniell-Element; Zitronenbatterie mit Voltmeter | Recap |
+| `elektronen/elektrolyse` | elektrolyse | eigenes Bild Elektrolyse (nur zeigen) | Recap |
 
 - Skizzen: `.vibe/sketches/seiten.md`.
 - Recap-Seiten nennen je Baustein den „Ich kann …“-Satz aus der Karte (vorhanden).
@@ -159,7 +183,7 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
   (#427), Protonenübergabe (#426), Oxidationszahlen, Berechnen von Zellspannungen, Faraday-Gesetze (keiner der
   Bausteine verlangt sie).
 - Datenbereich: Metalle Mg, Al, Zn, Fe, Cu, Ag, Au; keine Stoffmengenrechnung.
-- Was die App nicht kann: keine echten Versuche; C-02 und C-04 fehlen noch.
+- Was die App nicht kann: keine echten Versuche; C-02 zeigt weder Voltmeter noch Elektroden mit Belag (siehe Funde).
 
 ### Komponenten
 
@@ -167,7 +191,7 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
 - C-02 `VersuchAnzeige` (#418, Herkunft lernapps/chemie-stoffe `c1cda9f`) und C-04 `AtomBilanzAnzeige` (#421, Herkunft
   lernapps/chemie-gleichungen `d9d04b3`): aus `origin/vorgaben:konzepte/komponenten/` (`be78fe2`) nach `src/components/`
   übernommen, nur mit `vp check --fix` formatiert. Nutzung: README je Ordner dort (C-04 auch `atom-bilanz.yaml`).
-  Noch auf keiner Seite eingesetzt (AP6).
+  Noch auf keiner Seite eingesetzt (AP6). C-06 ist vorhanden; die Stellen für C-02 und C-04 sind nicht mehr blockiert.
 - Funde an den Komponenten (nicht selbst beheben, in den PR):
   - C-02: `feststoff` kennt nur weiß, grau, schwarz, braun; rotes Kupfer ist nicht darstellbar.
   - C-02: keine Spannungsquelle, keine Elektroden mit Belag, kein Voltmeter (Elektrolyse, Zitronenbatterie, Daniell).
@@ -186,7 +210,7 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
 | AP3 Musterseite `sauerstoff/oxidation-und-reduktion`, Lerner- und Fachprüfung | offen |
 | AP4 Kapitel 1 übrige Seiten (recap, edle-und-unedle-metalle) | offen |
 | AP5 Kapitel 2 (recap, elektronenuebergang, galvanisches-element, elektrolyse) | offen |
-| AP6 C-02 und C-04 einsetzen | wartet auf #418, #421 |
+| AP6 C-02 und C-04 einsetzen | Komponenten übernommen; einsetzen offen |
 | AP7 Selbsteinschätzung | offen |
 | AP8 Zwei Prüfungen (Lernende, beide Sprachen; Fach, Sicherheit, Bildrechte) | offen |
 | AP9 PR `work` → `main` | offen |
@@ -297,7 +321,7 @@ Bauenden: `.agents/skills/app-content/SKILL.md`; Schritte je Seite: `.vibe/sketc
 | oxidation-und-reduktion | Geber/Nehmer zuordnen (`matching`, `single-choice`, `true-false`, `number`) | Pulver wird rot, warum? · schauen, schalten, zuordnen · Rollen selbst benennen · Metall aus Erz |
 | edle-und-unedle-metalle | Reihe (`ordering`, `multiple-choice`, `generated`, `matching`) | Wer gewinnt den Sauerstoff? · vorhersagen, ordnen · eigene Reihe, Rückblick · Schienenschweißen, Hochofen |
 | elektronenuebergang | Teilgleichungen (`matching`, `generated`, `single-choice`, `true-false`) | Nagel wird rot · beobachten, zählen · Teilgleichung selbst · Werkbank |
-| galvanisches-element | Zelle (`labelled-figure`, `ordering`, `single-choice`, `multiple-choice`) | Zitrone als Stromquelle? · beschriften, Weg verfolgen · eigenes Element erklären · Batterie |
+| galvanisches-element | Zelle (`labelled-figure`, `ordering`, `single-choice`, `multiple-choice`) | Was misst das Voltmeter an der Zitrone? · beschriften, Weg verfolgen · eigenes Element erklären · Batterie |
 | elektrolyse | Umkehr (`matching`, `generated`, `true-false`, `single-choice`) | Geht es rückwärts? · vorhersagen, prüfen · Rückblick über beide Kapitel · Metall zurückholen |
 
 - C-06: drei Zeitpunkte durchschalten und sehen, was wandert und wer gibt. Sie zeigt nur; geübt wird mit Blöcken.
@@ -305,7 +329,7 @@ Bauenden: `.agents/skills/app-content/SKILL.md`; Schritte je Seite: `.vibe/sketc
 - Hochofenbild: den Weg des Sauerstoffs vom Erz zum Kohlenstoffmonoxid verfolgen.
 - Daniell-Bild: Elektronen durch den Draht, Ionen durch das Diaphragma verfolgen; danach beschriften.
 - Elektrolysebild: zu jeder Elektrode den Vorgang vorhersagen; mit dem Daniell-Element vergleichen.
-- Grenzen: keine echten Versuche; Versuche zeigt die App erst mit C-02 bewegt, bis dahin Bild und Text.
+- Grenzen: keine echten Versuche; was C-02 nicht darstellt (siehe Funde), zeigen Bild und Text.
 
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
@@ -339,7 +363,9 @@ page, which a link. -->
 - [ ] AP4: Kapitel sauerstoff: recap und edle-und-unedle-metalle; zeigt Redoxreihe und Hochofen
 - [ ] AP5: Kapitel elektronen: recap, elektronenuebergang, galvanisches-element, elektrolyse
 - [ ] AP6: C-02 (#418) und C-04 (#421) an den offenen Stellen einsetzen
-<!-- tasks: pages (3 added): the other pages or screens, after the pattern -->
+- [ ] Schlussprüfung 1: neuer Agent ohne Vorwissen nutzt die ganze App als Kind der Zielstufe, in de und en; Funde beheben, Rest in den PR
+- [ ] Schlussprüfung 2: neuer Agent ohne Vorwissen prüft Chemie, Sicherheit und Bildrechte; Funde beheben, Ungeprüftes in den PR
+<!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
