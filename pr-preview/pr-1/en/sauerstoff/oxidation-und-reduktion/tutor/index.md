@@ -41,9 +41,9 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Use an experiment to see who gives oxygen away and who takes it.
 
-### Black in, red out
+### A black powder
 
-Many electric cables contain the metal copper. Imagine you need copper, but you only have black powder. The powder is called **copper oxide**: copper joined with oxygen. You watch a teacher in the chemistry room. The teacher mixes in grey iron powder and heats both. Afterwards there is red copper.
+Electric cables contain copper. Imagine you only have a black powder: **copper oxide**. That is copper joined with oxygen. A teacher heats it with iron powder. Where does the oxygen go?
 
 By the end of this page you can say which substance gives oxygen away and which one takes it.
 
@@ -69,7 +69,7 @@ As a word equation: copper oxide + iron → copper + iron oxide. Read the arrow 
 
 Decide first: which reactant gives oxygen away, which one takes it? The table above helps you. Then step through the three moments in the picture and follow the O atom.
 
-The picture is a model: CuO stands for one copper atom with one oxygen atom. In reality very many of them make up the solid together. The two borders only tell the copper side and the iron side apart.
+The picture is a model, greatly simplified: CuO stands for one copper atom with one oxygen atom. In reality very many of them make up the solid together. The two borders only tell the copper side and the iron side apart.
 
 Interactive: On the left, copper oxide (CuO) gives an oxygen atom away; on the right, iron (Fe) takes it. Afterwards there are copper (Cu) and iron oxide (FeO): CuO + Fe → Cu + FeO.
 
@@ -135,9 +135,9 @@ Done: you can now say which substance gives oxygen away and which one takes it. 
 
 ### Exercise teilvorgaenge
 
-- Task: Two reactions. A: ZnO + Mg → MgO + Zn. B: Fe₂O₃ + 2 Al → Al₂O₃ + 2 Fe (Zn is zinc, Al is aluminium). What happens in which process?
+- Task: Two reactions. A: ZnO + Mg → MgO + Zn. B: PbO + H₂ → Pb + H₂O (Zn is zinc, Pb is lead, H₂ is hydrogen). What happens in which process?
 - Answer format: match each item on the left with one on the right
-- Solution: Oxidation in reaction A – Mg turns into MgO; Reduction in reaction A – ZnO turns into Zn; Oxidation in reaction B – Al turns into Al₂O₃; Reduction in reaction B – Fe₂O₃ turns into Fe
+- Solution: Oxidation in reaction A – Mg turns into MgO; Reduction in reaction A – ZnO turns into Zn; Oxidation in reaction B – H₂ turns into H₂O; Reduction in reaction B – PbO turns into Pb
 - Explanation: Oxidation: oxygen is added. Reduction: it is removed.
 - The app's hint: Watch what stands before the arrow.
 - Link: [../?via=tutor#teilvorgaenge](../?via=tutor#teilvorgaenge)

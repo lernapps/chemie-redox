@@ -43,7 +43,7 @@ Metal and iodine have turned into a salt. How do you get the metal back?
 
 ### The salt is there, the metal is missing
 
-Many roof gutters are made of the metal zinc. In the chemistry room, zinc and iodine have turned into a salt by themselves. This **zinc iodide** is dissolved in water, and no metal is in sight. You want to use the zinc again.
+Many roof gutters are made of the metal zinc. Zinc and **iodine**, a dark solid, have turned into a salt by themselves. This **zinc iodide** is dissolved in water, and no metal is in sight. You want to use the zinc again.
 
 By the end of this page you can say how the reaction is reversed.
 

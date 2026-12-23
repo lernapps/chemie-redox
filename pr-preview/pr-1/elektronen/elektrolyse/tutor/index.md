@@ -43,7 +43,7 @@ Aus Metall und Iod ist ein Salz geworden. Wie holt man das Metall zurück?
 
 ### Das Salz ist da, das Metall fehlt
 
-Viele Dachrinnen sind aus dem Metall Zink. Im Chemieraum ist aus Zink und Iod von selbst ein Salz geworden. Das **Zinkiodid** ist in Wasser gelöst, vom Metall ist nichts zu sehen. Du willst das Zink wieder verwenden.
+Viele Dachrinnen sind aus dem Metall Zink. Aus Zink und **Iod**, einem dunklen, festen Stoff, ist von selbst ein Salz geworden. Das **Zinkiodid** ist in Wasser gelöst, vom Metall ist nichts zu sehen. Du willst das Zink wieder verwenden.
 
 Am Ende dieser Seite kannst du sagen, wie man die Reaktion umkehrt.
 

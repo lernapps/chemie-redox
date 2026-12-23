@@ -41,9 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Sieh an einem Versuch, wer Sauerstoff abgibt und wer ihn aufnimmt.
 
-### Schwarz rein, Rot raus
+### Ein schwarzes Pulver
 
-In vielen Stromkabeln steckt das Metall Kupfer. Stell dir vor, du brauchst Kupfer, hast aber nur schwarzes Pulver. Das Pulver heißt **Kupferoxid**: Kupfer, verbunden mit Sauerstoff. Im Chemieraum siehst du einer Lehrkraft zu. Sie mischt graues Eisenpulver dazu und erhitzt beides. Danach ist rotes Kupfer da.
+In Stromkabeln steckt Kupfer. Stell dir vor, du hast nur ein schwarzes Pulver: **Kupferoxid**. Das ist Kupfer, verbunden mit Sauerstoff. Eine Lehrkraft erhitzt es mit Eisenpulver. Wo bleibt der Sauerstoff?
 
 Am Ende dieser Seite kannst du sagen, welcher Stoff Sauerstoff abgibt und welcher ihn aufnimmt.
 
@@ -69,7 +69,7 @@ Als Wortgleichung: Kupferoxid + Eisen → Kupfer + Eisenoxid. Den Pfeil liest du
 
 Entscheide dich zuerst: Welcher Ausgangsstoff gibt Sauerstoff ab, welcher nimmt ihn auf? Die Tabelle oben hilft dir. Dann schalte im Bild die drei Zeitpunkte durch und verfolge das O-Atom.
 
-Das Bild ist ein Modell: CuO steht für ein Kupfer-Atom mit einem Sauerstoff-Atom. In echt bilden sehr viele davon zusammen den festen Stoff. Die zwei Ränder halten nur die Kupfer-Seite und die Eisen-Seite auseinander.
+Das Bild ist ein Modell, stark vereinfacht: CuO steht für ein Kupfer-Atom mit einem Sauerstoff-Atom. In echt bilden sehr viele davon zusammen den festen Stoff. Die zwei Ränder halten nur die Kupfer-Seite und die Eisen-Seite auseinander.
 
 Interaktiv: Links gibt Kupferoxid (CuO) ein Sauerstoff-Atom ab, rechts nimmt Eisen (Fe) es auf. Danach sind Kupfer (Cu) und Eisenoxid (FeO) da: CuO + Fe → Cu + FeO.
 
@@ -135,9 +135,9 @@ Geschafft: Du kannst jetzt sagen, welcher Stoff Sauerstoff abgibt und welcher ih
 
 ### Aufgabe teilvorgaenge
 
-- Aufgabe: Zwei Reaktionen. A: ZnO + Mg → MgO + Zn. B: Fe₂O₃ + 2 Al → Al₂O₃ + 2 Fe (Zn ist Zink, Al ist Aluminium). Was passiert bei welchem Vorgang?
+- Aufgabe: Zwei Reaktionen. A: ZnO + Mg → MgO + Zn. B: PbO + H₂ → Pb + H₂O (Zn ist Zink, Pb ist Blei, H₂ ist Wasserstoff). Was passiert bei welchem Vorgang?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Oxidation in Reaktion A – Aus Mg wird MgO; Reduktion in Reaktion A – Aus ZnO wird Zn; Oxidation in Reaktion B – Aus Al wird Al₂O₃; Reduktion in Reaktion B – Aus Fe₂O₃ wird Fe
+- Lösung: Oxidation in Reaktion A – Aus Mg wird MgO; Reduktion in Reaktion A – Aus ZnO wird Zn; Oxidation in Reaktion B – Aus H₂ wird H₂O; Reduktion in Reaktion B – Aus PbO wird Pb
 - Erklärung: Oxidation: Sauerstoff kommt dazu. Reduktion: er geht weg.
 - Tipp der App: Achte darauf, was vor dem Pfeil steht.
 - Link: [../?via=tutor#teilvorgaenge](../?via=tutor#teilvorgaenge)

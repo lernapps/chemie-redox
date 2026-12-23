@@ -51,7 +51,7 @@ Interaktiv: Vermute: Was liefert hier die elektrische Energie? Gespeicherter Str
 
 ### Das siehst du
 
-Die Bleche sind die **Pole**. Zwischen ihnen zeigt das Voltmeter eine Spannung. Eine einzelne Zitrone bringt aber keine gewöhnliche Lampe oder LED zum Leuchten. Zum Nachmachen ist der Versuch harmlos; iss die Zitrone danach nicht mehr.
+Die Bleche sind die **Pole**. Zwischen ihnen zeigt das Voltmeter eine Spannung. Eine einzelne Zitrone bringt aber keine gewöhnliche Lampe oder LED zum Leuchten. Der Versuch ist harmlos; iss die Zitrone nicht mehr.
 
 Bild: Eine Zitrone mit einem grauen Zinkblech (Zn) und einem rötlichen Kupferblech (Cu), beide durch Drähte mit einem Voltmeter verbunden. Bildunterschrift: **Stoff.** Eine Zitrone mit Zinkblech (grau) und Kupferblech (rötlich).
 
@@ -63,15 +63,19 @@ Interaktiv: Die Auflösung folgt direkt darunter.
 
 ### So erklärst du es
 
-Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht: An ihm nimmt etwas aus dem Saft die Elektronen auf. Was, bleibt offen. Diese Reaktion liefert die Energie.
+Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht.
 
-Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Eine poröse Trennwand (mit feinen Löchern), das **Diaphragma**, trennt die Lösungen nicht ganz. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode).
+Am Kupfer nehmen Oxonium-Ionen (H₃O⁺) aus dem sauren Saft die Elektronen auf: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. Die Zitrone liefert die leitende Flüssigkeit, nicht die Energie.
+
+Das **Oxonium-Ion** macht den Saft sauer. H₂ ist Wasserstoff.
+
+Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Dazwischen ist eine Trennwand mit feinen Löchern, das **Diaphragma**. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode).
 
 Interaktiv: Vermute: Am Zink kommen Zn²⁺-Ionen in die Lösung, am Kupfer verschwinden Cu²⁺-Ionen. Was wandert durch die Trennwand zum Zink, damit die Ladung stimmt? Sulfat-Ionen / Elektronen / Kupfer-Ionen / Zink-Atome. Merk dir deine Vermutung.
 
 Interaktiv: Die Auflösung folgt direkt darunter.
 
-Man baut es im Labor mit Lösungen von 0,1 mol/L. Zuerst die Sicherheit:
+Im Labor nimmt man Lösungen mit 0,1 mol/L:
 
 Interaktiv: Schutzbrille tragen. Kupfersulfat- und Zinksulfat-Lösung 0,1 mol/L, Achtung: reizen die Augen stark; Kupfersulfat-Lösung sehr giftig, Zinksulfat-Lösung giftig für Wasserlebewesen mit langer Wirkung. Reste sammeln, nicht in den Ausguss.
 
@@ -79,11 +83,13 @@ Interaktiv: Links steht ein Zinkblech in Zinksulfat-Lösung, rechts ein Kupferbl
 
 Ohne Motor zeigt ein Voltmeter etwa 1,1 V.
 
-Elektronen wandern **durch den Draht**, nie durch die Lösung. In den Lösungen wandern Ionen: Sulfat-Ionen gehen durch die Trennwand zum Zink und gleichen die Ladung aus. Zn²⁺ wandert zur Kupfer-Seite.
+Elektronen wandern **durch den Draht**, nie durch die Lösung. Sulfat-Ionen gehen durch die Trennwand zum Zink und gleichen die Ladung aus. Zn²⁺ wandert zur Kupfer-Seite.
 
 Die Reaktion läuft von selbst: Chemische Energie wird elektrisch. Eine Batterie speichert Stoffe, nicht Strom.
 
-- **Galvanisches Element**: Zwei verschiedene Metalle in leitender Flüssigkeit; eine Redoxreaktion läuft von selbst und liefert Strom. Im Daniell-Element stehen die Metalle in zwei getrennten Halbzellen.
+- **Oxonium-Ion**: H₃O⁺: Teilchen, das Lösungen sauer macht.
+
+- **Galvanisches Element**: Zwei verschiedene Metalle in leitender Flüssigkeit; eine Redoxreaktion läuft von selbst und liefert Strom.
 
 - **Halbzelle**: Eine Seite des Elements: ein Metall in seiner Salzlösung.
 

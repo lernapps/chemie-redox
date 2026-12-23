@@ -51,7 +51,7 @@ Interactive: Guess: what supplies the electrical energy here? Stored electricity
 
 ### What you see
 
-The sheets are the **terminals**. The voltmeter shows a voltage between them. A single lemon, however, does not light an ordinary lamp or LED. The experiment is harmless to repeat; do not eat the lemon afterwards.
+The sheets are the **terminals**. The voltmeter shows a voltage between them. A single lemon, however, does not light an ordinary lamp or LED. The experiment is harmless; do not eat the lemon afterwards.
 
 Picture: A lemon with a grey zinc sheet (Zn) and a reddish copper sheet (Cu), both connected by wires to a voltmeter. Caption: **Substance.** A lemon with a zinc sheet (grey) and a copper sheet (reddish).
 
@@ -63,15 +63,19 @@ Interactive: The answer follows right below.
 
 ### How to explain it
 
-Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up: at it, something from the juice takes the electrons. Which particle that is stays open here. This reaction supplies the energy.
+Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up.
 
-In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate solution, copper in copper sulfate solution. A porous wall (with very fine holes), the **diaphragm**, does not separate the solutions completely. Each side is called a **half-cell**. Here zinc is the negative terminal (anode), copper the positive one (cathode).
+At the copper, oxonium ions (H₃O⁺) from the sour juice take the electrons: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. The lemon supplies the conducting liquid, not the energy.
+
+The **oxonium ion** makes the juice sour. H₂ is hydrogen.
+
+In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate solution, copper in copper sulfate solution. Between them is a wall with very fine holes, the **diaphragm**. Each side is called a **half-cell**. Here zinc is the negative terminal (anode), copper the positive one (cathode).
 
 Interactive: Guess: at the zinc Zn²⁺ ions enter the solution, at the copper Cu²⁺ ions disappear. What moves through the wall to the zinc so that the charge balances? Sulfate ions / Electrons / Copper ions / Zinc atoms. Keep your guess in mind.
 
 Interactive: The answer follows right below.
 
-It is built in the lab with solutions of 0.1 mol/L. Safety first:
+The lab uses solutions of 0.1 mol/L:
 
 Interactive: Wear safety goggles. Copper sulfate and zinc sulfate solution 0.1 mol/L, warning: cause serious eye irritation; copper sulfate solution very toxic, zinc sulfate solution toxic to aquatic life with long-lasting effects. Collect leftovers, not down the drain.
 
@@ -79,11 +83,13 @@ Interactive: On the left a zinc sheet stands in zinc sulfate solution, on the ri
 
 Without a motor, a voltmeter reads about 1.1 V.
 
-Electrons travel **through the wire**, never through the solution. In the solutions ions travel: sulfate ions pass through the wall towards the zinc and balance the charge. Zn²⁺ ions move too, towards the copper side.
+Electrons travel **through the wire**, never through the solution. Sulfate ions pass through the wall towards the zinc and balance the charge. Zn²⁺ ions move too, towards the copper side.
 
 The reaction runs by itself: chemical energy turns electrical. A battery stores substances, not current.
 
-- **Galvanic cell**: Two different metals in a conducting liquid; a redox reaction runs by itself and delivers current. In the Daniell cell the metals stand in two separate half-cells.
+- **Oxonium ion**: H₃O⁺: the particle that makes solutions acidic.
+
+- **Galvanic cell**: Two different metals in a conducting liquid; a redox reaction runs by itself and delivers current.
 
 - **Half-cell**: One side of the cell: a metal in a solution of its salt.
 
