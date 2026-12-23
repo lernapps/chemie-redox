@@ -60,6 +60,20 @@ Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauend
 - Ein neues Modell beginnt mit einem Befund, den das alte nicht erklärt: Der Nagel in Kupfersulfatlösung ist ein Redox
   ohne Sauerstoffübergabe zwischen Metallen.
 
+## Einstiege
+
+Regel: `git show origin/vorgaben:konzepte/epic/einstieg.md` (Regeln, Nachtrag 4). Vorher/nachher je Seite:
+`.vibe/reviews/einstiege.md`.
+
+- Erst abholen, dann das Thema: mit dem konkreten Ding oder Vorgang anfangen, dann wozu und die Frage. Jede Seite muss
+  verständlich sein, wenn sie zuerst geöffnet wird.
+- Ein Gedanke je Satz, höchstens etwa 15 Wörter. Ein neues Wort im eigenen Satz erklären, höchstens zwei neue Wörter.
+  Was der Einstieg nicht braucht, steht dort, wo es gebraucht wird.
+- „Stell dir vor“ steht nur auf der ersten Lernseite (`sauerstoff/oxidation-und-reduktion`).
+- Kein Kehrvers: Keine zwei Seiten beginnen gleich. Alltagsdinge (Kabel, Schienen, Zitrone) brauchen kein Labor.
+- Das Lernziel kommt nach der Welt und verrät keine Vermutung. Wiederholungsseiten bekommen keinen Einstieg.
+- `intro` in `src/app.yaml`: zwei, drei kurze Sätze, auch was man in der App tut. Keine Klassenstufe.
+
 ## Terminology
 
 - „du“ / „you“. Deutsch ist Ausgang, Englisch vollständig.

@@ -16,17 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Stell dir vor, du brauchst Kupfer für einen Draht, hast aber nur ein schwarzes Pulver: **Kupferoxid**,
-            eine Verbindung aus Kupfer und Sauerstoff. Jemand mischt graues Eisenpulver dazu und erhitzt beides. Danach
-            ist rotes Kupfer da.
-
-
-            Am Ende dieser Seite kannst du sagen, welcher Stoff dabei was abgibt und was aufnimmt."
-          en: "Imagine you need copper for a wire, but you only have a black powder: **copper oxide**, a compound of
-            copper and oxygen. Someone mixes grey iron powder into it and heats both. Afterwards there is red copper.
-
-
-            By the end of this page you can say which substance gives something away and which one takes it."
+          de: "In vielen Stromkabeln steckt das Metall Kupfer. Stell dir vor, du brauchst Kupfer, hast aber nur schwarzes Pulver. Darin ist das Kupfer mit Sauerstoff verbunden: Es ist **Kupferoxid**. Im Chemieraum mischt eine Lehrkraft graues Eisenpulver dazu und erhitzt beides. Danach ist rotes Kupfer da.\n\nAm Ende dieser Seite kannst du sagen, welcher Stoff dabei was abgibt und aufnimmt."
+          en: "Many electric cables contain the metal copper. Imagine you need copper, but you only have black powder. In it, the copper is joined with oxygen: it is **copper oxide**. In the chemistry room a teacher mixes in grey iron powder and heats both. Afterwards there is red copper.\n\nBy the end of this page you can say which substance gives and takes what."
       - type: vue-component
         component: VermutungAnzeige
         props:

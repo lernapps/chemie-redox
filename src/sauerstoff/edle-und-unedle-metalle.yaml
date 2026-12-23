@@ -3,8 +3,8 @@ title:
   de: Edle und unedle Metalle
   en: Noble and base metals
 description:
-  de: Welches Metall nimmt einem anderen den Sauerstoff weg? Aus Versuchen entsteht eine Reihe.
-  en: Which metal takes oxygen away from another? Experiments give us a series.
+  de: Schienen schweißen mit Pulver. Aus Versuchen mit Metallen und Oxiden entsteht eine Reihe.
+  en: Welding rails with powder. Experiments with metals and oxides give us a series.
 competencies:
   - edle-und-unedle-metalle
 blocks:
@@ -14,8 +14,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zwei Schienen sollen verschweißt werden, weit weg von jeder Fabrik. Dafür zündet man ein Pulver aus **Aluminium** und **Eisenoxid**.\n\nAm Ende kannst du vorhersagen, welches Metall einem anderen den Sauerstoff wegnimmt."
-          en: "Two rails are to be welded, far from any factory. For that a powder of **aluminium** and **iron oxide** is ignited.\n\nBy the end you can predict which metal takes oxygen away from another."
+          de: "Bahnschienen lassen sich direkt an der Strecke verschweißen. Dafür zündet man ein Pulver aus **Aluminium** und **Eisenoxid**. Eisenoxid ist eine Verbindung aus Eisen und Sauerstoff.\n\nAm Ende kannst du vorhersagen, ob solche Stoffe miteinander reagieren."
+          en: "Railway rails can be welded right beside the track. For this, a powder of **aluminium** and **iron oxide** is ignited. Iron oxide is a compound of iron and oxygen.\n\nBy the end you can predict whether substances like these react with each other."
       - type: vue-component
         component: VermutungAnzeige
         props:

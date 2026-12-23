@@ -3,8 +3,8 @@ title:
   de: Das galvanische Element
   en: The galvanic cell
 description:
-  de: Von der Zitrone zum Daniell-Element. Woher kommt die Spannung?
-  en: From a lemon to the Daniell cell. Where does the voltage come from?
+  de: Zwei Metalle stecken in einer Zitrone. Woher kommt die Spannung?
+  en: Two metals are stuck into a lemon. Where does the voltage come from?
 competencies:
   - galvanisches-element
 blocks:
@@ -14,8 +14,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Jemand steckt ein Zinkblech und ein Kupferblech in eine Zitrone und verbindet beide mit einem **Voltmeter**, einem Messgerät für Spannung (in Volt, V). Die beiden Bleche sind die **Pole**: Zwischen ihnen liegt die Spannung. Am Ende dieser Seite kannst du erklären, woher die Spannung kommt."
-          en: "Someone pushes a zinc sheet and a copper sheet into a lemon and connects both to a **voltmeter**, a device that measures voltage (in volts, V). The two sheets are the **terminals**: the voltage is between them. By the end of this page you can explain where the voltage comes from."
+          de: "Eine Zitrone kennst du aus der Küche. Jemand steckt zwei Bleche hinein, eines aus Zink, eines aus Kupfer. Beide Bleche werden mit einem **Voltmeter** verbunden. Dieses Gerät misst die **Spannung**. Spannung ist das, was Strom antreibt.\n\nAm Ende kannst du erklären, woher die Spannung kommt."
+          en: "You know lemons from the kitchen. Someone pushes two metal sheets into one, one zinc and one copper. Both sheets are then connected to a **voltmeter**. This device measures **voltage**. Voltage is what drives a current.\n\nBy the end you can explain where the voltage comes from."
       - type: vue-component
         component: VermutungAnzeige
         props:
@@ -44,8 +44,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Das Voltmeter zeigt eine Spannung. Eine einzelne Zitrone bringt aber keine gewöhnliche Lampe oder LED zum Leuchten. Zum Nachmachen ist der Versuch harmlos; iss die Zitrone danach nicht mehr."
-          en: "The voltmeter shows a voltage. A single lemon, however, does not light an ordinary lamp or LED. The experiment is harmless to repeat; do not eat the lemon afterwards."
+          de: "Die Bleche sind die **Pole**. Zwischen ihnen zeigt das Voltmeter eine Spannung. Eine einzelne Zitrone bringt aber keine gewöhnliche Lampe oder LED zum Leuchten. Zum Nachmachen ist der Versuch harmlos; iss die Zitrone danach nicht mehr."
+          en: "The sheets are the **terminals**. The voltmeter shows a voltage between them. A single lemon, however, does not light an ordinary lamp or LED. The experiment is harmless to repeat; do not eat the lemon afterwards."
       - type: figure
         image: images/zitronenbatterie.svg
         alt:

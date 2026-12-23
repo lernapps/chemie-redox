@@ -14,8 +14,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "In der Werkstatt steht ein Glas mit blauer **Kupfersulfat-Lösung**. Darin sind Kupfer-Ionen (Cu²⁺) und Sulfat-Ionen (SO₄²⁻). Jemand stellt einen Eisennagel hinein. Am Ende dieser Seite kannst du vorhersagen, ob zwischen solchen Teilchen etwas übergeht."
-          en: "In the workshop there is a glass of blue **copper sulfate solution**. It contains copper ions (Cu²⁺) and sulfate ions (SO₄²⁻). Someone puts an iron nail into it. By the end of this page you can predict whether something passes between such particles."
+          de: "Ein grauer Eisennagel liegt neben einem Glas mit blauer Flüssigkeit. Sie heißt **Kupfersulfat-Lösung**. Kupfersulfat ist ein Salz. Gleich stellt eine Lehrkraft den Nagel hinein.\n\nAm Ende dieser Seite kannst du vorhersagen, ob ein Metall in solcher Lösung reagiert."
+          en: "A grey iron nail lies next to a glass with a blue liquid. It is called **copper sulfate solution**. Copper sulfate is a salt. A teacher is about to put the nail into it.\n\nBy the end of this page you can predict whether a metal reacts in such a solution."
       - type: vue-component
         component: VermutungAnzeige
         props:
@@ -100,13 +100,17 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Am Anfang sind Eisen-Atome (Fe) und Kupfer-Ionen (Cu²⁺) da, am Ende Eisen-Ionen (Fe²⁺) und Kupfer-Atome (Cu). Überlege zuerst: Was muss dabei von wem zu wem wandern? Dann schalte im Bild die drei Zeitpunkte durch.
+          de: "In der blauen Lösung sind geladene Teilchen. Es sind Kupfer-Ionen (Cu²⁺) und Sulfat-Ionen (SO₄²⁻).
+
+
+            Am Anfang sind Eisen-Atome (Fe) und Kupfer-Ionen (Cu²⁺) da, am Ende Eisen-Ionen (Fe²⁺) und Kupfer-Atome (Cu). Überlege zuerst: Was muss dabei von wem zu wem wandern? Dann schalte im Bild die drei Zeitpunkte durch.
 
 
             Das Bild zeigt ein Paar von sehr vielen. Sulfat-Ionen machen nicht mit."
-          en:
-            "At the start there are iron atoms (Fe) and copper ions (Cu²⁺), at the end iron ions (Fe²⁺) and copper atoms (Cu). Think first: what has to move from whom to whom? Then step through the three moments in the picture.
+          en: "The blue solution contains charged particles. They are copper ions (Cu²⁺) and sulfate ions (SO₄²⁻).
+
+
+            At the start there are iron atoms (Fe) and copper ions (Cu²⁺), at the end iron ions (Fe²⁺) and copper atoms (Cu). Think first: what has to move from whom to whom? Then step through the three moments in the picture.
 
 
             The picture shows one pair of very many. Sulfate ions do not take part."
