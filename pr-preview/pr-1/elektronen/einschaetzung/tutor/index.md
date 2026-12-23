@@ -56,7 +56,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe rollen-zink-kupfer der Seite „Elektronen gehen über“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe atome-fuer-ionen der Seite „Elektronen gehen über“
+- A2: Aufgabe zinkoxid-als-elektronen der Seite „Elektronen gehen über“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe atome-fuer-ionen der Seite „Elektronen gehen über“
 - A4: Aufgabe weg-elektron der Seite „Das galvanische Element“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe batterie-saetze der Seite „Das galvanische Element“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

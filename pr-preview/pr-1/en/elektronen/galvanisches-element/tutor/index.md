@@ -65,13 +65,17 @@ In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate
 
 Interactive: Guess: at the zinc Zn²⁺ ions enter the solution, at the copper Cu²⁺ ions disappear. What moves through the wall to the zinc so that the charge balances? Sulfate ions / Electrons / Copper ions / Zinc atoms. Keep your guess in mind.
 
+It is built in the lab with solutions of 0.1 mol/L. Safety first:
+
+Interactive: Wear safety goggles. Copper sulfate and zinc sulfate solution 0.1 mol/L, warning: cause serious eye irritation; copper sulfate solution very toxic, zinc sulfate solution toxic to aquatic life with long-lasting effects. Collect leftovers, not down the drain.
+
 Interactive: On the left a zinc sheet stands in zinc sulfate solution, on the right a copper sheet in copper sulfate solution, with a porous wall between them. A wire connects the sheets through a small motor. Electrons flow through the wire from zinc to copper. Sulfate ions move through the wall towards the zinc. At the zinc (anode, negative): Zn → Zn²⁺ + 2 e⁻. At the copper (cathode, positive): Cu²⁺ + 2 e⁻ → Cu.
 
-A voltmeter only measures, practically no current flows through it. On the Daniell cell it reads about 1.1 V. Current drives a motor here.
+A voltmeter reads about 1.1 V here. In the picture the current drives a motor.
 
 Electrons travel **through the wire**, never through the solution. In the solutions ions travel: sulfate ions pass through the wall towards the zinc and balance the charge. Zn²⁺ ions move too, towards the copper side.
 
-The redox reaction runs by itself and turns chemical energy into electrical energy. So a battery stores substances, not current.
+The reaction runs by itself: chemical energy turns electrical. A battery stores substances, not current.
 
 - **Galvanic cell**: Two different metals in a conducting liquid; a redox reaction runs by itself and delivers current. In the Daniell cell the metals stand in two separate half-cells.
 

@@ -51,40 +51,29 @@ Interaktiv: Vermute: Was passiert mit dem Sauerstoff? Er geht zum Aluminium, das
 
 ### Das siehst du
 
-Das zeigen nur Fachleute, mach es nie nach: Das Pulver brennt grell, und flüssiges Eisen fließt heraus. Man nennt das **Thermit-Verfahren**.
+Das zeigen nur Fachleute, mach es nie nach. Überlege erst, dann sieh dir den Versuch an.
 
-- **Thermit-Verfahren**: Aluminium holt dem Eisenoxid den Sauerstoff weg, dabei wird das Eisen flüssig.
-
-Bild: Ein Tiegel mit glühendem Gemisch über zwei Schienen. Flüssiges Metall läuft in die Lücke zwischen ihnen. Bildunterschrift: **Stoff.** Oben das Gemisch, unten füllt Eisen die Lücke.
-
-Bei anderen Paaren passiert manchmal etwas, manchmal nichts.
-
-Stoff: Metall und Oxid erhitzt:
-- Metall + Oxid | Reaktion?
-- Magnesium + Zinkoxid | ja
-- Aluminium + Zinkoxid | ja
-- Zink + Eisenoxid | ja
-- Eisen + Kupferoxid | ja
-- Kupfer + Eisenoxid | nein
-- Eisen + Aluminiumoxid | nein
+Interaktiv: Versuch (nur Fachleute): Das Pulver brennt grell, und flüssiges Eisen fließt heraus. Man nennt das Thermit-Verfahren. Weitere Versuche, Metall und Oxid erhitzt. Reaktion: Magnesium + Zinkoxid ja, Aluminium + Zinkoxid ja, Zink + Eisenoxid ja, Eisen + Kupferoxid ja. Keine Reaktion: Kupfer + Eisenoxid, Eisen + Aluminiumoxid.
 
 Silberoxid gibt seinen Sauerstoff schon beim Erhitzen ab, ohne zweites Metall. Silber hält ihn also noch schwächer als Kupfer.
 
 ### So erklärst du es
 
-Reagiert ein Paar, dann bindet das freie Metall Sauerstoff **stärker** als das Metall im Oxid. So entsteht die **Redoxreihe**: Ein Metall nimmt den Oxiden aller Metalle rechts von ihm den Sauerstoff weg, links nicht.
+Reagiert ein Paar, dann bindet das freie Metall Sauerstoff **stärker** als das Metall im Oxid. So entsteht die **Redoxreihe**: Oben stehen die edlen, unten die unedlen Metalle. Ein Metall nimmt den Oxiden aller Metalle über ihm den Sauerstoff weg, unter ihm nicht.
 
 - Aufgabe `reihe-bauen` (unten)
 
-Die Plätze von Magnesium (ganz links) und Gold (ganz rechts) brauchen weitere Versuche.
+Die Plätze von Magnesium (ganz unten) und Gold (ganz oben) brauchen weitere Versuche.
 
-Bild: Sieben Kästchen in einer Reihe: Mg, Al, Zn, Fe, Cu, Ag, Au. Ein Pfeil mit O zeigt nach links. Bildunterschrift: **Stoff.** Der Sauerstoff wandert nach links. Links, durchgezogen: **unedel** (Magnesium, Aluminium, Zink, Eisen). Rechts, gestrichelt: **edel** (Kupfer, Silber, Gold).
+Bild: Sieben Kästchen übereinander, von oben nach unten: Au, Ag, Cu, Fe, Zn, Al, Mg. Ein Pfeil mit O zeigt nach unten. Bildunterschrift: **Stoff.** Der Sauerstoff wandert nach unten. Oben, gestrichelt: **edel** (Gold, Silber, Kupfer). Unten, durchgezogen: **unedel** (Eisen, Zink, Aluminium, Magnesium).
 
 - **Redoxreihe**: Metalle geordnet danach, wie stark sie Sauerstoff binden.
 
 - **Unedles Metall**: Ein Metall, das leicht mit Sauerstoff reagiert und den Oxiden vieler anderer Metalle den Sauerstoff wegnehmen kann.
 
 - **Edles Metall**: Ein Metall, das Sauerstoff nur schwach bindet. Edel ist ein Vergleich: Kupfer ist edler als Eisen, Silber noch edler.
+
+- **Thermit-Verfahren**: Aluminium holt dem Eisenoxid den Sauerstoff weg, dabei wird das Eisen flüssig.
 
 **Merke: Warum wird Alufolie an der Luft nicht zerfressen?**
 
@@ -132,11 +121,11 @@ Geschafft! Rückblick: Sauerstoff wechselt den Partner. Wer ihn aufnimmt, wird o
 
 ### Aufgabe reihe-bauen
 
-- Aufgabe: Bau ein Stück der Reihe selbst, mit der Tabelle oben. Ordne danach, wie stark sie Sauerstoff binden, das stärkste oben.
+- Aufgabe: Bau ein Stück der Reihe selbst, mit der Tabelle oben (Knopf „Versuche ansehen“). Ordne sie wie in der Redoxreihe: das edelste Metall oben (es bindet Sauerstoff am schwächsten), das unedelste unten.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Zink, 2. Eisen, 3. Kupfer
+- Lösung: 1. Kupfer, 2. Eisen, 3. Zink
 - Erklärung: Zink nimmt Eisenoxid den Sauerstoff weg, Eisen dem Kupferoxid.
-- Tipp der App: Bei „ja“ bindet das freie Metall stärker.
+- Tipp der App: Bei „ja“ bindet das freie Metall stärker, steht also weiter unten.
 - Link: [../?via=tutor#reihe-bauen](../?via=tutor#reihe-bauen)
 
 ### Aufgabe welche-paare
@@ -144,14 +133,14 @@ Geschafft! Rückblick: Sauerstoff wechselt den Partner. Wer ihn aufnimmt, wird o
 - Aufgabe: Bei welchen Paaren nimmt das Metall dem Oxid den Sauerstoff weg? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Silber und Aluminiumoxid – Vergleiche die Plätze: Welches Metall steht weiter links?
-  - ✓ Magnesium und Kupferoxid – Magnesium steht weit links von Kupfer.
-  - ✓ Aluminium und Silberoxid – Aluminium steht weit links von Silber.
-  - ✗ Kupfer und Zinkoxid – Vergleiche die Plätze: Welches Metall steht weiter links?
-  - ✗ Eisen und Magnesiumoxid – Vergleiche die Plätze: Welches Metall steht weiter links?
-  - ✓ Zink und Silberoxid – Zink steht links von Silber.
+  - ✗ Silber und Aluminiumoxid – Vergleiche die Plätze: Welches Metall steht weiter unten?
+  - ✓ Magnesium und Kupferoxid – Magnesium steht weit unter Kupfer.
+  - ✓ Aluminium und Silberoxid – Aluminium steht weit unter Silber.
+  - ✗ Kupfer und Zinkoxid – Vergleiche die Plätze: Welches Metall steht weiter unten?
+  - ✗ Eisen und Magnesiumoxid – Vergleiche die Plätze: Welches Metall steht weiter unten?
+  - ✓ Zink und Silberoxid – Zink steht unter Silber.
 - Lösung: Magnesium und Kupferoxid; Aluminium und Silberoxid; Zink und Silberoxid
-- Erklärung: Es reagiert nur, wenn das freie Metall in der Reihe links vom Metall im Oxid steht.
+- Erklärung: Es reagiert nur, wenn das freie Metall in der Reihe unter dem Metall im Oxid steht.
 - Tipp der App: Such in jedem Paar beide Metalle in der Reihe. Das Oxid nennt sein Metall im Namen.
 - Link: [../?via=tutor#welche-paare](../?via=tutor#welche-paare)
 
@@ -159,12 +148,12 @@ Geschafft! Rückblick: Sauerstoff wechselt den Partner. Wer ihn aufnimmt, wird o
 
 - Aufgabe: „Du erhitzt {m.name} nacheinander mit drei Oxiden: {a.oxidname}, {b.oxidname} und {c.oxidname}. Wie vielen davon nimmt {m.name} den Sauerstoff weg?“
 - Antwortformat: eine Zahl eintippen (Oxide)
-- Tipp der App: „Prüfe jedes Oxid einzeln: Steht {m.name} in der Redoxreihe links vom Metall im Oxid?“
+- Tipp der App: „Prüfe jedes Oxid einzeln: Steht {m.name} in der Redoxreihe unter dem Metall im Oxid?“
 - Lösungsweg:
   - Vergleiche {m.symbol} mit {a.symbol}, {b.symbol}, {c.symbol}.
-  - Metalle rechts von {m.symbol}: {answer}.
+  - Metalle über {m.symbol}: {answer}.
 - Typische Fehler und was die App sagt:
-  - F1: „Prüfe die Richtung: Ein Metall nimmt nur Oxiden rechts von ihm den Sauerstoff weg.“
+  - F1: „Prüfe die Richtung: Ein Metall nimmt nur Oxiden von Metallen über ihm den Sauerstoff weg.“
 - Link zu Nummer n: `../?oxide-zaehlen=n&via=tutor#oxide-zaehlen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
 
@@ -244,7 +233,7 @@ Nr. | m.name | a.oxidname | b.oxidname | c.oxidname | m.symbol | a.symbol | b.sy
 - Aufgabe: Edel oder unedel? Welche Aussagen stimmen? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Metall, das Zinkoxid den Sauerstoff wegnimmt, ist unedel. – Links von Zink stehen nur unedle Metalle.
+  - ✓ Ein Metall, das Zinkoxid den Sauerstoff wegnimmt, ist unedel. – Unter Zink stehen nur unedle Metalle.
   - ✗ Zink ist edel, weil ein Zinkdach viele Jahre im Regen hält. – Such Zink in der Reihe.
   - ✗ Silber ist unedel, weil Silberoxid schon beim Erhitzen Sauerstoff abgibt. – Wie stark bindet Silber also?
   - ✓ Ein Metall, das Eisenoxid den Sauerstoff nicht wegnimmt, kann edel sein. – Beispiel: Kupfer.
@@ -264,9 +253,9 @@ Nr. | m.name | a.oxidname | b.oxidname | c.oxidname | m.symbol | a.symbol | b.sy
 
 ### Aufgabe wo-steht-chrom
 
-- Aufgabe: Neu dabei ist Chrom. Zwei Versuche: Aluminium nimmt Chromoxid den Sauerstoff weg. Chrom nimmt Eisenoxid den Sauerstoff weg. Ordne von unedel (oben, im Bild der Reihe links) nach edel (unten).
+- Aufgabe: Neu dabei ist Chrom. Zwei Versuche: Aluminium nimmt Chromoxid den Sauerstoff weg. Chrom nimmt Eisenoxid den Sauerstoff weg. Ordne wie in der Redoxreihe: edel oben, unedel unten.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Aluminium, 2. Chrom, 3. Eisen, 4. Kupfer, 5. Silber
-- Erklärung: Wer dem anderen den Sauerstoff wegnimmt, steht davor.
-- Tipp der App: Lies jeden Versuch als „A steht vor B“. Eisen und Kupfer findest du in der Tabelle, Silber im Bild der Reihe.
+- Lösung: 1. Silber, 2. Kupfer, 3. Eisen, 4. Chrom, 5. Aluminium
+- Erklärung: Wer dem anderen den Sauerstoff wegnimmt, steht darunter.
+- Tipp der App: Lies jeden Versuch als „A steht unter B“. Eisen und Kupfer findest du in der Tabelle, Silber im Bild der Reihe.
 - Link: [../?via=tutor#wo-steht-chrom](../?via=tutor#wo-steht-chrom)

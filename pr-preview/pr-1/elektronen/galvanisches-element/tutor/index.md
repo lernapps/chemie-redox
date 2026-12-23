@@ -59,19 +59,23 @@ Bild: Eine Zitrone mit einem grauen Zinkblech (Zn) und einem rötlichen Kupferbl
 
 ### So erklärst du es
 
-Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht: An ihm nimmt etwas aus dem Saft die Elektronen auf. Was genau, bleibt hier offen. Diese Reaktion liefert die Energie.
+Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht: An ihm nimmt etwas aus dem Saft die Elektronen auf. Was, bleibt offen. Diese Reaktion liefert die Energie.
 
 Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Eine poröse Trennwand (mit feinen Löchern), das **Diaphragma**, trennt die Lösungen nicht ganz. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode).
 
 Interaktiv: Vermute: Am Zink kommen Zn²⁺-Ionen in die Lösung, am Kupfer verschwinden Cu²⁺-Ionen. Was wandert durch die Trennwand zum Zink, damit die Ladung stimmt? Sulfat-Ionen / Elektronen / Kupfer-Ionen / Zink-Atome. Merk dir deine Vermutung.
 
+Man baut es im Labor mit Lösungen von 0,1 mol/L. Zuerst die Sicherheit:
+
+Interaktiv: Schutzbrille tragen. Kupfersulfat- und Zinksulfat-Lösung 0,1 mol/L, Achtung: reizen die Augen stark; Kupfersulfat-Lösung sehr giftig, Zinksulfat-Lösung giftig für Wasserlebewesen mit langer Wirkung. Reste sammeln, nicht in den Ausguss.
+
 Interaktiv: Links steht ein Zinkblech in Zinksulfat-Lösung, rechts ein Kupferblech in Kupfersulfat-Lösung, dazwischen eine Trennwand. Ein Draht verbindet die Bleche über einen kleinen Motor. Elektronen fließen durch den Draht vom Zink zum Kupfer. Sulfat-Ionen wandern durch die Trennwand zum Zink. Am Zink (Anode, Minuspol): Zn → Zn²⁺ + 2 e⁻. Am Kupfer (Kathode, Pluspol): Cu²⁺ + 2 e⁻ → Cu.
 
-Ein Voltmeter misst nur, durch es fließt praktisch kein Strom. Am Daniell-Element zeigt es etwa 1,1 V. Strom treibt im Bild einen Motor.
+Ein Voltmeter zeigt hier etwa 1,1 V. Im Bild treibt der Strom einen Motor.
 
-Elektronen wandern **durch den Draht**, nie durch die Lösung. In den Lösungen wandern Ionen: Sulfat-Ionen gehen durch die Trennwand zum Zink und gleichen die Ladung aus. Auch Zn²⁺-Ionen wandern, zur Kupfer-Seite.
+Elektronen wandern **durch den Draht**, nie durch die Lösung. In den Lösungen wandern Ionen: Sulfat-Ionen gehen durch die Trennwand zum Zink und gleichen die Ladung aus. Zn²⁺ wandert zur Kupfer-Seite.
 
-Die Redoxreaktion läuft von selbst und macht aus chemischer Energie elektrische. Die Batterie speichert also Stoffe, nicht Strom.
+Die Reaktion läuft von selbst: Chemische Energie wird elektrisch. Eine Batterie speichert Stoffe, nicht Strom.
 
 - **Galvanisches Element**: Zwei verschiedene Metalle in leitender Flüssigkeit; eine Redoxreaktion läuft von selbst und liefert Strom. Im Daniell-Element stehen die Metalle in zwei getrennten Halbzellen.
 

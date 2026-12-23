@@ -56,7 +56,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 ## The tasks of this self-assessment
 
 - A1: exercise rollen-zink-kupfer of the page “Electrons move across” (always the same task, on its page too: right may be remembered)
-- A2: exercise atome-fuer-ionen of the page “Electrons move across”
+- A2: exercise zinkoxid-als-elektronen of the page “Electrons move across” (always the same task, on its page too: right may be remembered)
 - A3: exercise atome-fuer-ionen of the page “Electrons move across”
 - A4: exercise weg-elektron of the page “The galvanic cell” (always the same task, on its page too: right may be remembered)
 - A5: exercise batterie-saetze of the page “The galvanic cell” (always the same task, on its page too: right may be remembered)

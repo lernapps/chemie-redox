@@ -49,9 +49,9 @@ Interactive: Guess: what happens at the nail? It gets a blue coat, like the solu
 
 ### What you see
 
-A teacher demonstrates this experiment. Tap “Next step” and watch the grey iron. The picture below draws it large, as a nail. The hazard signs are for solid copper sulfate. The solution is collected. Do not repeat this.
+A teacher demonstrates this experiment. Tap “Next step” and watch the iron. Solution: 0.1 mol/L. Collect leftovers, not down the drain. Do not repeat this.
 
-Interactive: Experiment with safety goggles (solid copper sulfate: danger, causes serious eye damage, harmful if swallowed, very toxic to aquatic life): grey iron lies in blue copper sulfate solution. After a while it has a reddish coating.
+Interactive: Experiment with safety goggles (copper sulfate solution 0.1 mol/L, warning: causes serious eye irritation, very toxic to aquatic life with long-lasting effects; collect leftovers, not down the drain): grey iron lies in blue copper sulfate solution. After a while it has a reddish coating.
 
 Picture: Two glasses of blue solution, each with an iron nail. In glass 1 the nail is grey, in glass 2 its lower part has a reddish coating. Caption: **Substance.** 1: at the start. 2: later. The coating is copper.
 
@@ -59,7 +59,7 @@ Picture: Two glasses of blue solution, each with an iron nail. In glass 1 the na
 
 At the start there are iron atoms (Fe) and copper ions (Cu²⁺), at the end iron ions (Fe²⁺) and copper atoms (Cu). Think first: what has to move from whom to whom? Then step through the three moments in the picture.
 
-The picture shows one pair. In reality there are very many. The sulfate ions do not take part, so they are left out.
+The picture shows one pair of very many. Sulfate ions do not take part.
 
 Interactive: On the left an iron atom gives away two electrons and becomes Fe²⁺. On the right a Cu²⁺ ion takes them and becomes a copper atom: Fe + Cu²⁺ → Fe²⁺ + Cu.
 
@@ -81,7 +81,7 @@ Substance: metal in a salt solution (shown only):
 - Copper | Ag⁺ | yes
 - Copper | Zn²⁺ | no
 
-A metal gives electrons to the ions of a nobler metal, not to those of a less noble one. The redox series holds here too.
+Electrons pass only to ions of nobler metals.
 
 - **Donor and acceptor**: The donor gives electrons away, the acceptor takes them.
 
@@ -89,9 +89,17 @@ A metal gives electrons to the ions of a nobler metal, not to those of a less no
 
 - **Oxidising agent**: The acceptor. It is called this because it oxidises the other, and is itself reduced.
 
-**Remember: The roles switch**
+Back to copper oxide and iron: CuO + Fe → Cu + FeO. Oxides consist of ions: CuO of Cu²⁺ and O²⁻, FeO of Fe²⁺ and O²⁻. So you can read the same reaction twice.
 
-With oxygen the **taker** was oxidised. With electrons the **giver** is oxidised. A redox reaction needs no oxygen.
+Particles: one reaction, two views:
+- Oxygen is handed over | Electrons are handed over
+- CuO gives away O | Cu²⁺ + 2 e⁻ → Cu
+- Fe takes up O | Fe → Fe²⁺ + 2 e⁻
+- The O moves to the iron | O²⁻ stays as it is
+
+**Remember: Taker and giver: what is handed over?**
+
+Iron is **oxidised** both times: as the **taker** of O and as the **giver** of e⁻. So ask first what is handed over.
 
 **Remember: Example: counting electrons**
 
@@ -100,6 +108,8 @@ Zinc stands in silver nitrate solution (Ag⁺). One zinc atom gives 2 e⁻, one 
 $\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}$
 
 ### Your turn
+
+- Exercise `zinkoxid-als-elektronen` (below)
 
 - Exercise `kupfer-in-silberloesung` (below)
 
@@ -110,6 +120,22 @@ $\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}$
 - Exercise `atome-fuer-ionen` (below)
 
 You can now follow electrons. Next you send them through a wire: that is how current arises.
+
+### Exercise zinkoxid-als-elektronen
+
+- Task: Magnesium takes the oxygen from zinc oxide: ZnO + Mg → Zn + MgO. Read the reaction as a handover of electrons (ions: Zn²⁺, Mg²⁺, O²⁻). What is true? Choose all.
+- Answer format: choose all right answers
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Each O²⁻ ion gives 2 e⁻ to the zinc – Compare the charge of O before and after the arrow.
+  - ✓ Zn²⁺ takes 2 e⁻ and is reduced – The ion turns into an atom.
+  - ✗ Mg is reduced because it takes something up – What does it take up? For electrons only e⁻ counts.
+  - ✓ Mg gives away 2 e⁻ and is oxidised – The atom turns into an ion.
+  - ✗ Without the O²⁻ there would be no redox reaction here – Think of the iron nail.
+  - ✓ The O²⁻ ion stays unchanged – It only changes partners.
+- Solution: Zn²⁺ takes 2 e⁻ and is reduced; Mg gives away 2 e⁻ and is oxidised; The O²⁻ ion stays unchanged
+- Explanation: Magnesium takes up O and gives away electrons. Both mean: it is oxidised.
+- The app's hint: For each metal, note whether it is an atom or an ion before and after.
+- Link: [../?via=tutor#zinkoxid-als-elektronen](../?via=tutor#zinkoxid-als-elektronen)
 
 ### Exercise kupfer-in-silberloesung
 

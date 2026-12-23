@@ -49,9 +49,9 @@ Interaktiv: Vermute: Was passiert am Nagel? Er überzieht sich blau, wie die Lö
 
 ### Das siehst du
 
-Diesen Versuch zeigt eine Lehrkraft. Tippe auf „Nächster Schritt“ und achte auf das graue Eisen. Darunter ist es als Nagel groß gezeichnet. Die Gefahrenzeichen gelten für festes Kupfersulfat. Die Lösung wird gesammelt. Mach den Versuch nicht nach.
+Diesen Versuch zeigt eine Lehrkraft. Tippe auf „Nächster Schritt“ und achte auf das Eisen. Lösung: 0,1 mol/L. Reste sammeln, nicht in den Ausguss. Mach den Versuch nicht nach.
 
-Interaktiv: Versuch mit Schutzbrille (festes Kupfersulfat: Gefahr, schädigt die Augen schwer, gesundheitsschädlich beim Verschlucken, sehr giftig für Wasserlebewesen): In blauer Kupfersulfat-Lösung liegt graues Eisen. Nach einiger Zeit hat es einen rötlichen Belag.
+Interaktiv: Versuch mit Schutzbrille (Kupfersulfat-Lösung 0,1 mol/L, Achtung: reizt die Augen stark, sehr giftig für Wasserlebewesen mit langer Wirkung; Reste sammeln, nicht in den Ausguss): In blauer Kupfersulfat-Lösung liegt graues Eisen. Nach einiger Zeit hat es einen rötlichen Belag.
 
 Bild: Zwei Gläser mit blauer Lösung und je einem Eisennagel. Im Glas 1 ist der Nagel grau, im Glas 2 hat er unten einen rötlichen Belag. Bildunterschrift: **Stoff.** 1: am Anfang. 2: später. Der Belag ist Kupfer.
 
@@ -59,7 +59,7 @@ Bild: Zwei Gläser mit blauer Lösung und je einem Eisennagel. Im Glas 1 ist der
 
 Am Anfang sind Eisen-Atome (Fe) und Kupfer-Ionen (Cu²⁺) da, am Ende Eisen-Ionen (Fe²⁺) und Kupfer-Atome (Cu). Überlege zuerst: Was muss dabei von wem zu wem wandern? Dann schalte im Bild die drei Zeitpunkte durch.
 
-Das Bild zeigt ein Paar. In echt sind es sehr viele. Die Sulfat-Ionen machen nicht mit, deshalb fehlen sie.
+Das Bild zeigt ein Paar von sehr vielen. Sulfat-Ionen machen nicht mit.
 
 Interaktiv: Links gibt ein Eisen-Atom zwei Elektronen ab und wird zu Fe²⁺. Rechts nimmt ein Cu²⁺-Ion sie auf und wird zum Kupfer-Atom: Fe + Cu²⁺ → Fe²⁺ + Cu.
 
@@ -81,7 +81,7 @@ Stoff: Metall in Salzlösung (nur gezeigt):
 - Kupfer | Ag⁺ | ja
 - Kupfer | Zn²⁺ | nein
 
-Ein Metall gibt Elektronen an die Ionen eines edleren Metalls ab, nicht an die eines unedleren. Die Redoxreihe gilt auch hier.
+Elektronen gehen nur an Ionen edlerer Metalle.
 
 - **Donator und Akzeptor**: Der Donator gibt Elektronen ab, der Akzeptor nimmt sie auf.
 
@@ -89,9 +89,17 @@ Ein Metall gibt Elektronen an die Ionen eines edleren Metalls ab, nicht an die e
 
 - **Oxidationsmittel**: Der Akzeptor. Er heißt so, weil er den anderen oxidiert, und wird dabei selbst reduziert.
 
-**Merke: Die Rollen drehen sich**
+Zurück zum Kupferoxid und Eisen: CuO + Fe → Cu + FeO. Oxide bestehen aus Ionen: CuO aus Cu²⁺ und O²⁻, FeO aus Fe²⁺ und O²⁻. Dieselbe Reaktion kannst du deshalb zweimal lesen.
 
-Bei Sauerstoff wurde der **Nehmer** oxidiert. Bei Elektronen wird der **Geber** oxidiert. Die Redoxreaktion braucht keinen Sauerstoff.
+Teilchen: eine Reaktion, zwei Blickweisen:
+- Sauerstoff wird übergeben | Elektronen werden übergeben
+- CuO gibt O ab | Cu²⁺ + 2 e⁻ → Cu
+- Fe nimmt O auf | Fe → Fe²⁺ + 2 e⁻
+- Das O wandert zum Eisen | O²⁻ bleibt, wie es ist
+
+**Merke: Nehmer und Geber: Was wird übergeben?**
+
+Eisen wird beide Male **oxidiert**: als **Nehmer** von O und als **Geber** von e⁻. Frag also zuerst, was übergeben wird.
 
 **Merke: Beispiel: Elektronen abzählen**
 
@@ -100,6 +108,8 @@ Zink steht in Silbernitrat-Lösung (Ag⁺). Ein Zink-Atom gibt 2 e⁻ ab, ein Ag
 $\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}$
 
 ### Jetzt du
+
+- Aufgabe `zinkoxid-als-elektronen` (unten)
 
 - Aufgabe `kupfer-in-silberloesung` (unten)
 
@@ -110,6 +120,22 @@ $\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}$
 - Aufgabe `atome-fuer-ionen` (unten)
 
 Du kannst jetzt Elektronen verfolgen. Als Nächstes schickst du sie durch einen Draht: So entsteht Strom.
+
+### Aufgabe zinkoxid-als-elektronen
+
+- Aufgabe: Magnesium nimmt Zinkoxid den Sauerstoff weg: ZnO + Mg → Zn + MgO. Lies die Reaktion als Elektronenübergabe (Ionen: Zn²⁺, Mg²⁺, O²⁻). Was stimmt? Wähle alle.
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Jedes O²⁻-Ion gibt 2 e⁻ an das Zink ab – Vergleiche die Ladung des O vor und nach dem Pfeil.
+  - ✓ Zn²⁺ nimmt 2 e⁻ auf und wird reduziert – Aus dem Ion wird ein Atom.
+  - ✗ Mg wird reduziert, weil es etwas aufnimmt – Was nimmt es auf? Bei Elektronen zählt nur e⁻.
+  - ✓ Mg gibt 2 e⁻ ab und wird oxidiert – Aus dem Atom wird ein Ion.
+  - ✗ Ohne das O²⁻ gäbe es hier keine Redoxreaktion – Denk an den Eisennagel.
+  - ✓ Das O²⁻-Ion bleibt unverändert – Es wechselt nur den Partner.
+- Lösung: Zn²⁺ nimmt 2 e⁻ auf und wird reduziert; Mg gibt 2 e⁻ ab und wird oxidiert; Das O²⁻-Ion bleibt unverändert
+- Erklärung: Magnesium nimmt O auf und gibt Elektronen ab. Beides heißt: Es wird oxidiert.
+- Tipp der App: Schreib zu jedem Metall auf, ob es vorher und nachher Atom oder Ion ist.
+- Link: [../?via=tutor#zinkoxid-als-elektronen](../?via=tutor#zinkoxid-als-elektronen)
 
 ### Aufgabe kupfer-in-silberloesung
 

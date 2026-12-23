@@ -62,7 +62,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A5: Aufgabe hochofen-aufgaben der Seite „Edle und unedle Metalle“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe wo-steht-chrom der Seite „Edle und unedle Metalle“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe rollen-zink-kupfer der Seite „Elektronen gehen über“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A8: Aufgabe atome-fuer-ionen der Seite „Elektronen gehen über“
+- A8: Aufgabe zinkoxid-als-elektronen der Seite „Elektronen gehen über“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe atome-fuer-ionen der Seite „Elektronen gehen über“
 - A10: Aufgabe weg-elektron der Seite „Das galvanische Element“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A11: Aufgabe batterie-saetze der Seite „Das galvanische Element“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

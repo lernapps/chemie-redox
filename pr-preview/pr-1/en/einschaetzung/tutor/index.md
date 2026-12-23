@@ -62,7 +62,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - A5: exercise hochofen-aufgaben of the page “Noble and base metals” (always the same task, on its page too: right may be remembered)
 - A6: exercise wo-steht-chrom of the page “Noble and base metals” (always the same task, on its page too: right may be remembered)
 - A7: exercise rollen-zink-kupfer of the page “Electrons move across” (always the same task, on its page too: right may be remembered)
-- A8: exercise atome-fuer-ionen of the page “Electrons move across”
+- A8: exercise zinkoxid-als-elektronen of the page “Electrons move across” (always the same task, on its page too: right may be remembered)
 - A9: exercise atome-fuer-ionen of the page “Electrons move across”
 - A10: exercise weg-elektron of the page “The galvanic cell” (always the same task, on its page too: right may be remembered)
 - A11: exercise batterie-saetze of the page “The galvanic cell” (always the same task, on its page too: right may be remembered)

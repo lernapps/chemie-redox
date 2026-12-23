@@ -49,9 +49,11 @@ Interaktiv: Vermute: Wie bekommst du Zink und Iod zurück? Lange warten, bis sie
 
 ### Das siehst du
 
-Diesen Versuch zeigt eine Lehrkraft. Zwei Stäbe aus **Graphit**, einer Form von Kohlenstoff, die Strom leitet, stehen in Zinkiodid-Lösung an einer Spannungsquelle, einem Netzgerät. Nach einiger Zeit ist der Stab 1 grau überzogen. Am Stab 2 wird die Lösung braun, und die braune Lösung sinkt nach unten.
+Diesen Versuch zeigt eine Lehrkraft. Zuerst die Sicherheit.
 
 Interaktiv: Schutzbrille tragen. Zinkiodid (fest), Achtung: reizt Haut, Augen und Atemwege; sehr giftig für Wasserlebewesen. Iod, Gefahr: gesundheitsschädlich beim Verschlucken, Einatmen und auf der Haut; reizend; schädigt bei längerer Aufnahme die Schilddrüse; sehr giftig für Wasserlebewesen. Mach den Versuch nicht selbst nach.
+
+Zwei Stäbe aus **Graphit**, einer Form von Kohlenstoff, die Strom leitet, stehen in Zinkiodid-Lösung an einer Spannungsquelle, einem Netzgerät. Nach einiger Zeit ist der Stab 1 grau überzogen. Am Stab 2 wird die Lösung braun, und die braune Lösung sinkt nach unten.
 
 Bild: Zwei dunkle Stäbe in einer Lösung, oben ein Kasten mit Minus- und Pluszeichen. Am Stab 1 (Minus) ein grauer Belag, am Stab 2 (Plus) braune Schlieren nach unten. Bildunterschrift: **Stoff.** Grau ist Zink, braun ist Iod.
 
@@ -117,12 +119,12 @@ Geschafft! Rückblick: Erst wechselte Sauerstoff den Partner, dann Elektronen. V
 - Aufgabe: Warum holt man Aluminium nicht wie Eisen mit Kohlenstoffmonoxid aus dem Erz, sondern mit Strom?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Aluminium ist edler als Eisen und reagiert kaum – Such Aluminium in der Redoxreihe: Auf welcher Seite steht es?
+  - ✗ Aluminium ist edler als Eisen und reagiert kaum – Such Aluminium in der Redoxreihe: Steht es oben oder unten?
   - ✗ Strom kann an einer Redoxreaktion nicht teilnehmen – Überleg, was bei einer Elektrolyse mit den Elektronen geschieht.
   - ✓ Aluminium hält seinen Sauerstoff fester als Eisen – Strom liefert genug Energie dafür.
   - ✗ Im Erz von Aluminium steckt gar kein Sauerstoff – Lies den Absatz zur Schmelze: Woraus gewinnt man Aluminium?
 - Lösung: Aluminium hält seinen Sauerstoff fester als Eisen
-- Erklärung: Was in der Redoxreihe weit links steht, braucht viel Energie zum Zurückholen.
+- Erklärung: Was in der Redoxreihe weit unten steht, braucht viel Energie zum Zurückholen.
 - Tipp der App: Such Aluminium in der Redoxreihe.
 - Link: [../?via=tutor#aluminium-gewinnen](../?via=tutor#aluminium-gewinnen)
 
@@ -197,16 +199,16 @@ Nr. | s.name | s.ionen | m | s.metall | s.frage | s.z | s.abgabe | s.e | Lösung
 
 ### Aufgabe elektrolyse-abgeklemmt
 
-- Aufgabe: Nach der Elektrolyse von Zinkiodid klemmst du die Spannungsquelle ab. Die belegten Stäbe (Stab 1 mit Zink, Stab 2 mit Iod) verbindest du über einen kleinen Motor. Was stimmt jetzt? Wähle alle.
+- Aufgabe: Nach der Elektrolyse von Zinkiodid klemmst du die Spannungsquelle ab. Stab 1 ist mit Zink belegt, um Stab 2 ist noch braunes Iod in der Lösung. Du verbindest die Stäbe über einen kleinen Motor. Was stimmt jetzt? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Elektronen fließen vom Iod-Stab zum Zink-Stab – Welcher Stoff gibt von selbst Elektronen ab? Dort starten sie.
-  - ✓ Der Zink-Stab ist jetzt der Minuspol – Zink gibt Elektronen ab.
-  - ✗ Der Motor kann ohne Spannungsquelle nicht laufen – Schau, welche Stoffe jetzt an den Stäben sitzen.
-  - ✗ Am Zink-Stab läuft jetzt die Reduktion – Was tut Zink, wenn Zink und Iod von selbst reagieren?
-  - ✓ Am Zink-Stab entstehen wieder Zink-Ionen – Zink wird oxidiert.
-  - ✓ Am Iod-Stab läuft jetzt die Reduktion – Iod nimmt Elektronen auf.
-- Lösung: Der Zink-Stab ist jetzt der Minuspol; Am Zink-Stab entstehen wieder Zink-Ionen; Am Iod-Stab läuft jetzt die Reduktion
+  - ✗ Elektronen fließen von Stab 2 zu Stab 1 – Welcher Stoff gibt von selbst Elektronen ab? Dort starten sie.
+  - ✓ Stab 1 ist jetzt der Minuspol – Zink gibt Elektronen ab.
+  - ✗ Der Motor kann ohne Spannungsquelle nicht laufen – Schau, welche Stoffe jetzt an den Stäben sind.
+  - ✗ An Stab 1 läuft jetzt die Reduktion – Was tut Zink, wenn Zink und Iod von selbst reagieren?
+  - ✓ An Stab 1 entstehen wieder Zink-Ionen – Zink wird oxidiert.
+  - ✓ An Stab 2 läuft jetzt die Reduktion – Iod nimmt Elektronen auf.
+- Lösung: Stab 1 ist jetzt der Minuspol; An Stab 1 entstehen wieder Zink-Ionen; An Stab 2 läuft jetzt die Reduktion
 - Erklärung: Jetzt ist es ein galvanisches Element: Zink gibt Elektronen ab (Anode, Minuspol), Iod nimmt sie auf. Die Richtung ist umgekehrt wie bei der Elektrolyse.
 - Tipp der App: Zink und Iod reagieren von selbst. Wer gibt dabei Elektronen, wer nimmt sie? Leite daraus alles andere ab.
 - Link: [../?via=tutor#elektrolyse-abgeklemmt](../?via=tutor#elektrolyse-abgeklemmt)

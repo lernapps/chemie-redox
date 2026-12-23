@@ -49,9 +49,11 @@ Interactive: Guess: how do you get zinc and iodine back? Wait long until it reve
 
 ### What you see
 
-A teacher demonstrates this experiment. Two rods of **graphite**, a form of carbon that conducts current, stand in zinc iodide solution, connected to a voltage source, a power supply. After a while rod 1 has a grey coating. At rod 2 the solution turns brown, and the brown solution sinks.
+A teacher demonstrates this experiment. Safety comes first.
 
 Interactive: Wear safety goggles. Zinc iodide (solid), warning: irritates skin, eyes and airways; very toxic to aquatic life. Iodine, danger: harmful if swallowed, inhaled or on the skin; irritant; damages the thyroid with repeated intake; very toxic to aquatic life. Do not repeat this experiment yourself.
+
+Two rods of **graphite**, a form of carbon that conducts current, stand in zinc iodide solution, connected to a voltage source, a power supply. After a while rod 1 has a grey coating. At rod 2 the solution turns brown, and the brown solution sinks.
 
 Picture: Two dark rods in a solution, above them a box with minus and plus signs. A grey coating on rod 1 (minus), brown streaks falling from rod 2 (plus). Caption: **Substance.** Grey is zinc, brown is iodine.
 
@@ -117,12 +119,12 @@ Done! Looking back: first oxygen changed partners, then electrons. In a galvanic
 - Task: Why is aluminium not obtained from its ore with carbon monoxide like iron, but with current?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Aluminium is nobler than iron and hardly reacts – Find aluminium in the redox series: on which side is it?
+  - ✗ Aluminium is nobler than iron and hardly reacts – Find aluminium in the redox series: is it at the top or at the bottom?
   - ✗ Current cannot take part in a redox reaction – Think about what happens to the electrons in electrolysis.
   - ✓ Aluminium holds its oxygen more tightly than iron – Current supplies enough energy for this.
   - ✗ There is no oxygen at all in aluminium ore – Read the paragraph on melts: what is aluminium made from?
 - Solution: Aluminium holds its oxygen more tightly than iron
-- Explanation: What stands far left in the redox series needs much energy to get back.
+- Explanation: What stands low in the redox series needs much energy to get back.
 - The app's hint: Find aluminium in the redox series.
 - Link: [../?via=tutor#aluminium-gewinnen](../?via=tutor#aluminium-gewinnen)
 
@@ -197,16 +199,16 @@ No. | s.name | s.ionen | m | s.metall | s.frage | s.z | s.abgabe | s.e | Solutio
 
 ### Exercise elektrolyse-abgeklemmt
 
-- Task: After the electrolysis of zinc iodide you disconnect the voltage source. You connect the coated rods (rod 1 with zinc, rod 2 with iodine) through a small motor. What is true now? Choose all.
+- Task: After the electrolysis of zinc iodide you disconnect the voltage source. Rod 1 is coated with zinc, around rod 2 there is still brown iodine in the solution. You connect the rods through a small motor. What is true now? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Electrons flow from the iodine rod to the zinc rod – Which substance gives electrons by itself? They start there.
-  - ✓ The zinc rod is now the negative terminal – Zinc gives away electrons.
-  - ✗ Without the voltage source the motor cannot run – Look at which substances are on the rods now.
-  - ✗ Reduction now happens at the zinc rod – What does zinc do when zinc and iodine react by themselves?
-  - ✓ Zinc ions form again at the zinc rod – Zinc is oxidised.
-  - ✓ Reduction now happens at the iodine rod – Iodine takes electrons.
-- Solution: The zinc rod is now the negative terminal; Zinc ions form again at the zinc rod; Reduction now happens at the iodine rod
+  - ✗ Electrons flow from rod 2 to rod 1 – Which substance gives electrons by itself? They start there.
+  - ✓ Rod 1 is now the negative terminal – Zinc gives away electrons.
+  - ✗ Without the voltage source the motor cannot run – Look at which substances are at the rods now.
+  - ✗ Reduction now happens at rod 1 – What does zinc do when zinc and iodine react by themselves?
+  - ✓ Zinc ions form again at rod 1 – Zinc is oxidised.
+  - ✓ Reduction now happens at rod 2 – Iodine takes electrons.
+- Solution: Rod 1 is now the negative terminal; Zinc ions form again at rod 1; Reduction now happens at rod 2
 - Explanation: Now it is a galvanic cell: zinc gives electrons (anode, negative), iodine takes them. The direction is the reverse of electrolysis.
 - The app's hint: Zinc and iodine react by themselves. Who gives electrons, who takes them? Work out the rest from that.
 - Link: [../?via=tutor#elektrolyse-abgeklemmt](../?via=tutor#elektrolyse-abgeklemmt)

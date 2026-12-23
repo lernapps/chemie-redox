@@ -51,40 +51,29 @@ Interactive: Guess: what happens to the oxygen? It moves to the aluminium, the i
 
 ### What you see
 
-Only experts do this, never try it: the powder burns glaringly and liquid iron runs out. This is called the **thermite process**.
+Only experts do this, never try it. Think first, then watch the experiment.
 
-- **Thermite process**: Aluminium takes oxygen from iron oxide, and the iron melts.
-
-Picture: A crucible with a glowing mixture above two rails. Liquid metal runs into the gap between them. Caption: **Substance.** The mixture at the top, iron filling the gap below.
-
-With other pairs, sometimes something happens, sometimes nothing.
-
-Substance: metal and oxide heated:
-- Metal + oxide | Reaction?
-- Magnesium + zinc oxide | yes
-- Aluminium + zinc oxide | yes
-- Zinc + iron oxide | yes
-- Iron + copper oxide | yes
-- Copper + iron oxide | no
-- Iron + aluminium oxide | no
+Interactive: Experiment (experts only): the powder burns glaringly and liquid iron runs out. This is called the thermite process. More experiments, metal and oxide heated. Reaction: magnesium + zinc oxide yes, aluminium + zinc oxide yes, zinc + iron oxide yes, iron + copper oxide yes. No reaction: copper + iron oxide, iron + aluminium oxide.
 
 Silver oxide gives off its oxygen just by heating, with no second metal. So silver holds it even more weakly than copper.
 
 ### How to explain it
 
-If a pair reacts, the free metal binds oxygen **more strongly** than the metal in the oxide. This gives the **redox series** (activity series): a metal takes oxygen from the oxides of all metals to its right, not to its left.
+If a pair reacts, the free metal binds oxygen **more strongly** than the metal in the oxide. This gives the **redox series** (activity series): Noble metals are at the top, base metals at the bottom. A metal takes oxygen from the oxides of all metals above it, not below it.
 
 - Exercise `reihe-bauen` (below)
 
-The places of magnesium (far left) and gold (far right) need further experiments.
+The places of magnesium (bottom) and gold (top) need further experiments.
 
-Picture: Seven boxes in a row: Mg, Al, Zn, Fe, Cu, Ag, Au. An arrow marked O points to the left. Caption: **Substance.** Oxygen moves to the left. Left, solid: **base** metals (magnesium, aluminium, zinc, iron). Right, dashed: **noble** metals (copper, silver, gold).
+Picture: Seven stacked boxes, from top to bottom: Au, Ag, Cu, Fe, Zn, Al, Mg. An arrow marked O points down. Caption: **Substance.** Oxygen moves down. Top, dashed: **noble** metals (gold, silver, copper). Bottom, solid: **base** metals (iron, zinc, aluminium, magnesium).
 
 - **Redox series**: Metals ordered by how strongly they bind oxygen.
 
 - **Base metal**: A metal that reacts readily with oxygen and can take oxygen from the oxides of many other metals.
 
 - **Noble metal**: A metal that binds oxygen only weakly. Noble is a comparison: copper is nobler than iron, silver nobler still.
+
+- **Thermite process**: Aluminium takes oxygen from iron oxide, and the iron melts.
 
 **Remember: Why is aluminium foil not eaten away in air?**
 
@@ -132,11 +121,11 @@ Done! Looking back: oxygen changes partners. Whoever takes it up is oxidised, wh
 
 ### Exercise reihe-bauen
 
-- Task: Build a piece of the series yourself, using the table above. Order by how strongly they bind oxygen, strongest on top.
+- Task: Build a piece of the series yourself, using the table above (button “Watch the experiments”). Order them as in the redox series: the noblest metal on top (it binds oxygen most weakly), the basest at the bottom.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Zinc, 2. Iron, 3. Copper
+- Solution: 1. Copper, 2. Iron, 3. Zinc
 - Explanation: Zinc takes the oxygen from iron oxide, iron from copper oxide.
-- The app's hint: “Yes” means the free metal binds more strongly.
+- The app's hint: “Yes” means the free metal binds more strongly, so it stands lower.
 - Link: [../?via=tutor#reihe-bauen](../?via=tutor#reihe-bauen)
 
 ### Exercise welche-paare
@@ -144,14 +133,14 @@ Done! Looking back: oxygen changes partners. Whoever takes it up is oxidised, wh
 - Task: In which pairs does the metal take oxygen from the oxide? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Silver and aluminium oxide – Compare the positions: which metal is further left?
-  - ✓ Magnesium and copper oxide – Magnesium is far to the left of copper.
-  - ✓ Aluminium and silver oxide – Aluminium is far to the left of silver.
-  - ✗ Copper and zinc oxide – Compare the positions: which metal is further left?
-  - ✗ Iron and magnesium oxide – Compare the positions: which metal is further left?
-  - ✓ Zinc and silver oxide – Zinc is to the left of silver.
+  - ✗ Silver and aluminium oxide – Compare the positions: which metal is lower?
+  - ✓ Magnesium and copper oxide – Magnesium is far below copper.
+  - ✓ Aluminium and silver oxide – Aluminium is far below silver.
+  - ✗ Copper and zinc oxide – Compare the positions: which metal is lower?
+  - ✗ Iron and magnesium oxide – Compare the positions: which metal is lower?
+  - ✓ Zinc and silver oxide – Zinc is below silver.
 - Solution: Magnesium and copper oxide; Aluminium and silver oxide; Zinc and silver oxide
-- Explanation: A reaction happens only if the free metal is left of the metal in the oxide.
+- Explanation: A reaction happens only if the free metal is below the metal in the oxide.
 - The app's hint: Find both metals of each pair in the series. The oxide names its metal.
 - Link: [../?via=tutor#welche-paare](../?via=tutor#welche-paare)
 
@@ -159,12 +148,12 @@ Done! Looking back: oxygen changes partners. Whoever takes it up is oxidised, wh
 
 - Task: „You heat {m.name} with three oxides one after another: {a.oxidname}, {b.oxidname} and {c.oxidname}. From how many of them does {m.name} take the oxygen?“
 - Answer format: type a number (oxides)
-- The app's hint: „Check each oxide on its own: is {m.name} left of the metal in the oxide in the redox series?“
+- The app's hint: „Check each oxide on its own: is {m.name} below the metal in the oxide in the redox series?“
 - Steps of the solution:
   - Compare {m.symbol} with {a.symbol}, {b.symbol}, {c.symbol}.
-  - Metals right of {m.symbol}: {answer}.
+  - Metals above {m.symbol}: {answer}.
 - Typical mistakes and what the app says:
-  - F1: „Check the direction: a metal takes oxygen only from oxides to its right.“
+  - F1: „Check the direction: a metal takes oxygen only from oxides of metals above it.“
 - Link to number n: `../?oxide-zaehlen=n&via=tutor#oxide-zaehlen`
 - Tasks by number: the values for `{…}`, the solution and what the mistakes give. A mistake without a column has no fixed value; the app's message says whether it is there. `{answer}` is the solution.
 
@@ -244,7 +233,7 @@ No. | m.name | a.oxidname | b.oxidname | c.oxidname | m.symbol | a.symbol | b.sy
 - Task: Noble or base? Which statements are true? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A metal that takes oxygen from zinc oxide is a base metal. – Only base metals are left of zinc.
+  - ✓ A metal that takes oxygen from zinc oxide is a base metal. – Only base metals are below zinc.
   - ✗ Zinc is noble, because a zinc roof lasts many years in the rain. – Find zinc in the series.
   - ✗ Silver is a base metal, because silver oxide gives off oxygen just by heating. – So how strongly does silver bind it?
   - ✓ A metal that does not take oxygen from iron oxide may be noble. – Example: copper.
@@ -264,9 +253,9 @@ No. | m.name | a.oxidname | b.oxidname | c.oxidname | m.symbol | a.symbol | b.sy
 
 ### Exercise wo-steht-chrom
 
-- Task: Chromium is new. Two experiments: aluminium takes oxygen from chromium oxide. Chromium takes oxygen from iron oxide. Order from base (top, on the left in the picture) to noble (bottom).
+- Task: Chromium is new. Two experiments: aluminium takes oxygen from chromium oxide. Chromium takes oxygen from iron oxide. Order as in the redox series: noble at the top, base at the bottom.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Aluminium, 2. Chromium, 3. Iron, 4. Copper, 5. Silver
-- Explanation: Whoever takes the oxygen from the other comes first.
-- The app's hint: Read each experiment as “A comes before B”. The table tells you about iron and copper, the picture of the series about silver.
+- Solution: 1. Silver, 2. Copper, 3. Iron, 4. Chromium, 5. Aluminium
+- Explanation: Whoever takes the oxygen from the other stands below it.
+- The app's hint: Read each experiment as “A stands below B”. The table tells you about iron and copper, the picture of the series about silver.
 - Link: [../?via=tutor#wo-steht-chrom](../?via=tutor#wo-steht-chrom)
