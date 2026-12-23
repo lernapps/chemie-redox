@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: chemie-redox, first version
@@ -164,7 +164,15 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
 ### Komponenten
 
 - C-06 `UebergabeAnzeige`: fertig (Commit `e985f72`, `src/components/`, Nutzung `docs/UebergabeAnzeige.md`), gemeldet.
-- C-02 `VersuchAnzeige` (#418) und C-04 `AtomBilanzAnzeige` (#421): noch nicht da. Stelle offen lassen, nicht nachbauen.
+- C-02 `VersuchAnzeige` (#418, Herkunft lernapps/chemie-stoffe `c1cda9f`) und C-04 `AtomBilanzAnzeige` (#421, Herkunft
+  lernapps/chemie-gleichungen `d9d04b3`): aus `origin/vorgaben:konzepte/komponenten/` (`be78fe2`) nach `src/components/`
+  übernommen, nur mit `vp check --fix` formatiert. Nutzung: README je Ordner dort (C-04 auch `atom-bilanz.yaml`).
+  Noch auf keiner Seite eingesetzt (AP6).
+- Funde an den Komponenten (nicht selbst beheben, in den PR):
+  - C-02: `feststoff` kennt nur weiß, grau, schwarz, braun; rotes Kupfer ist nicht darstellbar.
+  - C-02: keine Spannungsquelle, keine Elektroden mit Belag, kein Voltmeter (Elektrolyse, Zitronenbatterie, Daniell).
+  - C-02: GESTIS-Abgleich offen; `stand.gas` liest der Screenreader nicht als Gerätestand.
+  - C-04: `formel` und `symbol` brauchen Sprachkarten, sonst Buildfehler; Tests prüfen nicht die Bedienung.
 - Daniell-Element, Elektrolyse, Hochofen, Redoxreihe: eigene Bilder dieser App (selbst gezeichnetes SVG; Komponente nur,
   wenn kein Block reicht).
 
