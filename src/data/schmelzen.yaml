@@ -1,0 +1,15 @@
+# Schmelzen zum Rechnen: z Elektronen je Metall-Ion, e Elektronen je Molekül am Pluspol.
+- { z: 1, e: 2, name: { de: Natriumchlorid, en: sodium chloride }, metall: { de: Natrium, en: sodium }, gas: Cl₂ }
+- {
+    z: 2,
+    e: 2,
+    name: { de: Magnesiumchlorid, en: magnesium chloride },
+    metall: { de: Magnesium, en: magnesium },
+    gas: Cl₂,
+  }
+- { z: 2, e: 2, name: { de: Calciumchlorid, en: calcium chloride }, metall: { de: Calcium, en: calcium }, gas: Cl₂ }
+- { z: 1, e: 4, name: { de: Lithiumoxid, en: lithium oxide }, metall: { de: Lithium, en: lithium }, gas: O₂ }
+- { z: 1, e: 4, name: { de: Kaliumoxid, en: potassium oxide }, metall: { de: Kalium, en: potassium }, gas: O₂ }
+- { z: 1, e: 4, name: { de: Natriumoxid, en: sodium oxide }, metall: { de: Natrium, en: sodium }, gas: O₂ }
+- { z: 2, e: 4, name: { de: Magnesiumoxid, en: magnesium oxide }, metall: { de: Magnesium, en: magnesium }, gas: O₂ }
+- { z: 3, e: 4, name: { de: Aluminiumoxid, en: aluminium oxide }, metall: { de: Aluminium, en: aluminium }, gas: O₂ }

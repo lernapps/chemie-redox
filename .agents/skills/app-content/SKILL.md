@@ -37,6 +37,16 @@ Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauend
   `kohle-kupferoxid-saetze`, `teilvorgaenge`, `kohlenstoff-nimmt-auf`. Aufbau: C-02, Nahaufnahme (eigenes SVG),
   Vorher-Nachher-Tabelle (zwei Spalten, passt bei 360 px), `definition` Oxid, C-06, C-04 mit `fest: true`,
   `definition`-Blöcke, Merkkasten.
+- `elektronen/elektronenuebergang`: `was-wird-aus-dem-nagel`, `rollen-zink-kupfer`, `atome-fuer-ionen` (`generated`,
+  `src/data/ionen.yaml`), `kupfer-in-silberloesung`, `redox-ohne-sauerstoff`.
+- `elektronen/galvanisches-element`: `zitrone-vermuten`, `wer-wandert-im-daniell`, `zelle-beschriften` (Cu/Ag),
+  `weg-elektron`, `magnesium-kupfer`, `batterie-saetze`.
+- `elektronen/elektrolyse`: `rueckwaerts-vermuten`, `schmelze-elektroden`, `schmelze-produkte` (`generated`,
+  `src/data/schmelzen.yaml`), `elektrolyse-von-selbst`, `aluminium-gewinnen`.
+- Glossar Kapitel 2 führt „Oxidation (Elektronen)“ und „Reduktion (Elektronen)“ als eigene Begriffe.
+- Beobachtungen ZnI₂ (grau am Minuspol, braune Lösung am Pluspol sinkt): Uni Wuppertal, chemiedidaktik,
+  „auswertung_electrolysis-zinciodid.pdf“. Blasser werdendes Blau beim Eisennagel nicht belegt und nicht behauptet.
+- Generator-Tests je Kapitel: `test/generatoren-<kapitel>.test.ts`.
 
 ## Content structure
 

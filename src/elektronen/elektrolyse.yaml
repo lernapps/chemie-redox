@@ -1,0 +1,232 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Elektrolyse
+  en: Electrolysis
+description:
+  de: Strom zwingt eine Redoxreaktion in die Gegenrichtung. So holt man Metalle zurück.
+  en: Current forces a redox reaction backwards. That is how metals are got back.
+competencies:
+  - elektrolyse
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Rückwärts mit Gewalt, en: Backwards by force }
+    blocks:
+      - type: text
+        text:
+          de: "Zink und Iod reagieren von selbst zu Zinkiodid, einem Salz. Jetzt liegt nur das Salz vor, gelöst in Wasser. Du willst das Metall zurück. Am Ende dieser Seite kannst du sagen, was Strom dabei tut."
+          en: "Zinc and iodine react by themselves to zinc iodide, a salt. Now you only have the salt, dissolved in water. You want the metal back. By the end of this page you can say what current does here."
+      - type: single-choice
+        id: rueckwaerts-vermuten
+        text: { de: "Vermute: Wie bekommst du Zink und Iod zurück?", en: "Guess: how do you get zinc and iodine back?" }
+        options:
+          - text: { de: "Warten, die Reaktion dreht sich von selbst um", en: "Wait, the reaction reverses by itself" }
+            correct: false
+            info:
+              {
+                de: "Was von selbst abläuft, läuft nicht von selbst zurück.",
+                en: "What happens by itself does not go back by itself.",
+              }
+          - text:
+              {
+                de: "Mit einer Spannungsquelle Strom durch die Lösung schicken",
+                en: "Send current through the solution with a voltage source",
+              }
+            correct: true
+            info: { de: "Die Spannungsquelle liefert die Energie.", en: "The voltage source supplies the energy." }
+          - text: { de: "Ein Kupferblech hineinstellen", en: "Put a copper sheet in" }
+            correct: false
+            info:
+              {
+                de: "Kupfer ist edler als Zink und gibt ihm keine Elektronen.",
+                en: "Copper is nobler than zinc and gives it no electrons.",
+              }
+        explanation:
+          de: "Gegen die Richtung von selbst geht es nur mit zugeführter Energie."
+          en: "Going against the natural direction only works with energy supplied."
+  - type: section
+    id: beobachtung
+    title: { de: Das siehst du, en: What you see }
+    blocks:
+      - type: text
+        text:
+          de: "Diesen Versuch zeigt eine Lehrkraft. Zwei Graphitstäbe stehen in Zinkiodid-Lösung an einer Spannungsquelle. Nach einiger Zeit ist der Stab 1 grau überzogen. Am Stab 2 wird die Lösung braun, und die braune Lösung sinkt nach unten."
+          en: "A teacher demonstrates this experiment. Two graphite rods stand in zinc iodide solution, connected to a voltage source. After a while rod 1 has a grey coating. At rod 2 the solution turns brown, and the brown solution sinks."
+      - type: figure
+        image: images/zinkiodid-versuch.svg
+        alt:
+          de: "Zwei dunkle Stäbe in einer Lösung, oben ein Kasten mit Minus- und Pluszeichen. Am Stab 1 (Minus) ein grauer Belag, am Stab 2 (Plus) braune Schlieren nach unten."
+          en: "Two dark rods in a solution, above them a box with minus and plus signs. A grey coating on rod 1 (minus), brown streaks falling from rod 2 (plus)."
+        caption:
+          de: "**Stoff.** Grau ist Zink, braun ist Iod."
+          en: "**Substance.** Grey is zinc, brown is iodine."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+  - type: section
+    id: deutung
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: text
+        text:
+          de:
+            "In der Lösung sind Zink-Ionen (Zn²⁺) und Iodid-Ionen (I⁻). Überlege zuerst: Welche Ionen wandern zum Minuspol? Dann vergleiche mit dem Bild.
+
+
+            Die Ionen nehmen an den Stäben Elektronen auf oder geben welche ab. Die Spannungsquelle pumpt die Elektronen."
+          en:
+            "The solution holds zinc ions (Zn²⁺) and iodide ions (I⁻). Think first: which ions move to the negative terminal? Then compare with the picture.
+
+
+            At the rods the ions take electrons or give them away. The voltage source pumps the electrons."
+      - type: vue-component
+        component: ElektrolyseAnzeige
+        props:
+          beschreibung:
+            de: "Zwei Graphitstäbe stehen in Zinkiodid-Lösung und sind mit einer Spannungsquelle verbunden. Am Stab am Minuspol liegt grauer Zink-Belag, am Stab am Pluspol ziehen braune Iod-Schlieren. Zink-Ionen wandern zum Minuspol, Iodid-Ionen zum Pluspol. Elektronen fließen von der Quelle zum linken Stab und vom rechten Stab zur Quelle."
+            en: "Two graphite rods stand in zinc iodide solution and are connected to a voltage source. The rod at the negative terminal has a grey zinc coating, brown streaks of iodine drift from the rod at the positive terminal. Zinc ions move to the negative terminal, iodide ions to the positive one. Electrons flow from the source to the left rod and from the right rod to the source."
+          worte:
+            teilchen: { de: Teilchen, en: Particles }
+            formel: { de: Formel, en: Formula }
+            quelle: { de: Spannungsquelle, en: voltage source }
+            graphit: { de: Graphit, en: graphite }
+            loesung: { de: Zinkiodid-Lösung, en: zinc iodide solution }
+            zink: { de: Zink (grau), en: zinc (grey) }
+            iod: { de: Iod (braun), en: iodine (brown) }
+            anode: { de: Anode (+), en: anode (+) }
+            kathode: { de: Kathode (−), en: cathode (−) }
+            oxidation: { de: Oxidation, en: oxidation }
+            reduktion: { de: Reduktion, en: reduction }
+        nojs:
+          de: "Zwei Graphitstäbe stehen in Zinkiodid-Lösung und sind mit einer Spannungsquelle verbunden. Am Stab am Minuspol liegt grauer Zink-Belag, am Stab am Pluspol ziehen braune Iod-Schlieren. Zink-Ionen wandern zum Minuspol, Iodid-Ionen zum Pluspol. Elektronen fließen von der Quelle zum linken Stab und vom rechten Stab zur Quelle. Kathode (Minuspol): Zn²⁺ + 2 e⁻ → Zn. Anode (Pluspol): 2 I⁻ → I₂ + 2 e⁻."
+          en: "Two graphite rods stand in zinc iodide solution and are connected to a voltage source. The rod at the negative terminal has a grey zinc coating, brown streaks of iodine drift from the rod at the positive terminal. Zinc ions move to the negative terminal, iodide ions to the positive one. Electrons flow from the source to the left rod and from the right rod to the source. Cathode (negative): Zn²⁺ + 2 e⁻ → Zn. Anode (positive): 2 I⁻ → I₂ + 2 e⁻."
+      - type: formula
+        formula: '\ce{Zn^2+ + 2I- -> Zn + I2}'
+      - type: definition
+        term: { de: Elektrolyse, en: Electrolysis }
+        explanation:
+          de: "Eine Redoxreaktion, die Strom erzwingt. Sie zerlegt eine Lösung oder eine geschmolzene Verbindung."
+          en: "A redox reaction forced by electric current. It breaks up a solution or a molten compound."
+      - type: table
+        caption: { de: "Zwei Richtungen", en: "Two directions" }
+        header:
+          - { de: Merkmal, en: Feature }
+          - { de: Zelle, en: Cell }
+          - { de: Elektrolyse, en: Electrolysis }
+        rows:
+          - [{ de: Reaktion, en: Reaction }, { de: von selbst, en: by itself }, { de: erzwungen, en: forced }]
+          - [
+              { de: Energie, en: Energy },
+              { de: liefert Strom, en: delivers current },
+              { de: braucht Strom, en: needs current },
+            ]
+          - [{ de: Anode, en: Anode }, { de: Minuspol, en: negative }, { de: Pluspol, en: positive }]
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: "An der Anode läuft immer die Oxidation. Bei der Elektrolyse ist die Anode der **Pluspol**, im galvanischen Element der Minuspol."
+              en: "Oxidation always happens at the anode. In electrolysis the anode is the **positive** terminal, in a galvanic cell the negative one."
+      - type: text
+        text:
+          de: "Auch Salze, die man **schmilzt**, lassen sich zerlegen. So gewinnt man Aluminium: aus einer Schmelze mit Aluminiumoxid. Am Minuspol entsteht das Metall, am Pluspol das andere Element."
+          en: "Salts that have been **melted** can be broken up too. That is how aluminium is made: from a melt with aluminium oxide. The metal forms at the negative terminal, the other element at the positive one."
+  - type: section
+    id: uebung
+    title: { de: Jetzt du, en: Your turn }
+    blocks:
+      - type: matching
+        id: schmelze-elektroden
+        text:
+          de: "Eine Schmelze aus Kaliumbromid (K⁺ und Br⁻) wird elektrolysiert. Was passiert wo?"
+          en: "A melt of potassium bromide (K⁺ and Br⁻) is electrolysed. What happens where?"
+        pairs:
+          - left: { de: Minuspol, en: Negative terminal }
+            right: { de: "K⁺ + e⁻ → K", en: "K⁺ + e⁻ → K" }
+          - left: { de: Pluspol, en: Positive terminal }
+            right: { de: "2 Br⁻ → Br₂ + 2 e⁻", en: "2 Br⁻ → Br₂ + 2 e⁻" }
+          - left: { de: Anode, en: Anode }
+            right: { de: Oxidation, en: Oxidation }
+          - left: { de: Kathode, en: Cathode }
+            right: { de: Reduktion, en: Reduction }
+        distractors:
+          - { de: "K → K⁺ + e⁻", en: "K → K⁺ + e⁻" }
+          - { de: "Br₂ + 2 e⁻ → 2 Br⁻", en: "Br₂ + 2 e⁻ → 2 Br⁻" }
+        explanation:
+          de: "Positive Ionen wandern zum Minuspol und werden reduziert, negative zum Pluspol und werden oxidiert."
+          en: "Positive ions move to the negative terminal and are reduced, negative ones to the positive terminal and are oxidised."
+        hint:
+          de: "Gegensätze ziehen sich an. Wer am Pol Elektronen abgibt, wird oxidiert."
+          en: "Opposites attract. Whatever gives electrons at a terminal is oxidised."
+      - type: generated
+        id: schmelze-produkte
+        given:
+          s: { pick: 1, from: { data: schmelzen } }
+          m: { oneOf: [4, 8, 12, 16, 20, 24, 28] }
+        task:
+          text:
+            de: "Eine Schmelze aus {{s.name}} wird elektrolysiert. Am Minuspol entstehen {{m}} {{s.metall}}-Atome. Wie viele {{s.gas}}-Moleküle entstehen am Pluspol?"
+            en: "A melt of {{s.name}} is electrolysed. {{m}} {{s.metall}} atoms form at the negative terminal. How many {{s.gas}} molecules form at the positive one?"
+        answer:
+          value: "m * s.z / s.e"
+          compare: { number: { format: integer, unit: { de: Moleküle, en: molecules } } }
+        mistakes:
+          - value: "m * s.z"
+            message:
+              de: "Das ist die Zahl der Elektronen. Am Pluspol gibt jedes Molekül beim Entstehen mehrere Elektronen ab."
+              en: "That is the number of electrons. Each molecule formed at the positive terminal gives off several."
+          - value: "2 * m"
+            message:
+              de: "Ein Molekül hat zwei Atome, aber es entstehen nicht mehr Moleküle als Ionen abgeben. Zähle die Elektronen."
+              en: "A molecule has two atoms, but the particles do not double. Count the electrons."
+        hint:
+          de: "Wie viele Elektronen braucht ein Metall-Ion, und wie viele gibt ein {{s.gas}}-Molekül beim Entstehen ab (Cl⁻ je 1, O²⁻ je 2)?"
+          en: "How many electrons does one metal ion need, and how many does one {{s.gas}} molecule give off (1 per Cl⁻, 2 per O²⁻)?"
+      - type: true-false
+        id: elektrolyse-von-selbst
+        text:
+          de: "Bei der Elektrolyse läuft die Reaktion auch dann weiter, wenn du die Spannungsquelle abklemmst."
+          en: "In electrolysis the reaction carries on even if you disconnect the voltage source."
+        answer: false
+        explanation:
+          de: "Die Reaktion ist erzwungen und braucht die ganze Zeit Energie."
+          en: "The reaction is forced and needs energy all the time."
+        hint:
+          de: "Läuft diese Richtung von selbst?"
+          en: "Does this direction happen by itself?"
+      - type: single-choice
+        id: aluminium-gewinnen
+        text:
+          de: "Warum holt man Aluminium nicht wie Eisen mit Kohlenstoffmonoxid aus dem Erz, sondern mit Strom?"
+          en: "Why is aluminium not got from its ore with carbon monoxide like iron, but with current?"
+        options:
+          - text:
+              {
+                de: "Aluminium ist unedler und hält seinen Sauerstoff sehr fest",
+                en: "Aluminium is less noble and holds its oxygen very tightly",
+              }
+            correct: true
+            info: { de: "Strom liefert genug Energie dafür.", en: "Current supplies enough energy for this." }
+          - text: { de: "Aluminium ist edel und reagiert nie", en: "Aluminium is noble and never reacts" }
+            correct: false
+            info:
+              {
+                de: "Aluminium ist unedel; die Oxidschicht täuscht.",
+                en: "Aluminium is a base metal; the oxide layer is misleading.",
+              }
+          - text: { de: "Strom ist kein Teil einer Redoxreaktion", en: "Current is not part of a redox reaction" }
+            correct: false
+            info: { de: "Elektrolyse ist eine Redoxreaktion.", en: "Electrolysis is a redox reaction." }
+          - text: { de: "Im Erz steckt kein Sauerstoff", en: "There is no oxygen in the ore" }
+            correct: false
+            info: { de: "Aluminiumerz enthält Aluminiumoxid.", en: "Aluminium ore contains aluminium oxide." }
+        explanation:
+          de: "Was in der Redoxreihe weit links steht, braucht viel Energie zum Zurückholen."
+          en: "What stands far left in the redox series needs much energy to get back."
+        hint:
+          de: "Such Aluminium in der Redoxreihe."
+          en: "Find aluminium in the redox series."
+      - type: text
+        text:
+          de: "Geschafft! Rückblick: Erst wechselte Sauerstoff den Partner, dann Elektronen. Von selbst läuft die Reaktion im galvanischen Element und liefert Strom. Die Elektrolyse zwingt sie zurück und braucht Strom."
+          en: "Done! Looking back: first oxygen changed partners, then electrons. In a galvanic cell the reaction runs by itself and delivers current. Electrolysis forces it back and needs current."

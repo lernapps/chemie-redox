@@ -5,4 +5,17 @@ title:
 summary:
   de: "Elektronenübergang, galvanisches Element und Elektrolyse."
   en: "Electron transfer, galvanic cell and electrolysis."
-pages: [das-brauchst-du]
+pages: [das-brauchst-du, elektronenuebergang, galvanisches-element, elektrolyse]
+selfAssessment:
+  pages:
+    - exercises:
+        - /elektronen/elektronenuebergang/#rollen-zink-kupfer
+        - /elektronen/elektronenuebergang/#atome-fuer-ionen
+        - /elektronen/elektronenuebergang/#atome-fuer-ionen
+    - exercises:
+        - /elektronen/galvanisches-element/#zelle-beschriften
+        - /elektronen/galvanisches-element/#weg-elektron
+        - /elektronen/galvanisches-element/#batterie-saetze
+    - exercises:
+        - /elektronen/elektrolyse/#schmelze-elektroden
+        - /elektronen/elektrolyse/#schmelze-produkte
