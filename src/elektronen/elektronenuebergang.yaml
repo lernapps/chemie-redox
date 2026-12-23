@@ -14,8 +14,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Ein grauer Eisennagel liegt neben einem Glas mit blauer Flüssigkeit. Sie heißt **Kupfersulfat-Lösung**. Kupfersulfat ist ein Salz. Gleich stellt eine Lehrkraft den Nagel hinein.\n\nAm Ende dieser Seite kannst du vorhersagen, ob ein Metall in solcher Lösung reagiert."
-          en: "A grey iron nail lies next to a glass with a blue liquid. It is called **copper sulfate solution**. Copper sulfate is a salt. A teacher is about to put the nail into it.\n\nBy the end of this page you can predict whether a metal reacts in such a solution."
+          de: "Im Chemieraum liegt ein Eisennagel neben einem Glas mit blauer **Kupfersulfat-Lösung**. Darin ist ein Salz gelöst, aber kein Kochsalz. Gleich stellt eine Lehrkraft den Nagel hinein.\n\nAm Ende dieser Seite kannst du vorhersagen, ob ein Metall in solcher Lösung reagiert."
+          en: "In the chemistry room an iron nail lies next to a glass of blue **copper sulfate solution**. A salt is dissolved in it, but not table salt. A teacher is about to put the nail into it.\n\nBy the end of this page you can predict whether a metal reacts in such a solution."
       - type: vue-component
         component: VermutungAnzeige
         props:
@@ -76,14 +76,21 @@ blocks:
               stand: {}
             - satz:
                 {
-                  de: "Nach einiger Zeit trägt das Eisen einen rötlichen Belag. Sieh dir den Nagel unten an.",
-                  en: "After a while the iron has a reddish coating. Look at the nail below.",
+                  de: "Nach einiger Zeit trägt das Eisen einen rötlichen Belag.",
+                  en: "After a while the iron has a reddish coating.",
                 }
               inhalt: { fluessig: 0.8, farbe: blau, feststoff: braun }
               stand: {}
         nojs:
           de: "Versuch mit Schutzbrille (Kupfersulfat-Lösung 0,1 mol/L, Achtung: reizt die Augen stark, sehr giftig für Wasserlebewesen mit langer Wirkung; Reste sammeln, nicht in den Ausguss): In blauer Kupfersulfat-Lösung liegt graues Eisen. Nach einiger Zeit hat es einen rötlichen Belag."
           en: "Experiment with safety goggles (copper sulfate solution 0.1 mol/L, warning: causes serious eye irritation, very toxic to aquatic life with long-lasting effects; collect leftovers, not down the drain): grey iron lies in blue copper sulfate solution. After a while it has a reddish coating."
+      - type: vue-component
+        component: SchrankeAnzeige
+        props:
+          knopf: { de: Bild und Auswertung ansehen, en: Show picture and results }
+        nojs:
+          de: "Die Auflösung folgt direkt darunter."
+          en: "The answer follows right below."
       - type: figure
         image: images/nagel.svg
         alt:
@@ -174,17 +181,22 @@ blocks:
         explanation:
           de: "Ein Teilchen **nimmt** Elektronen auf. Hier wird das Kupfer-Ion reduziert."
           en: "A particle **takes up** electrons. Here the copper ion is reduced."
-      - type: table
-        caption:
-          { de: "Stoff: Metall in Salzlösung (nur gezeigt)", en: "Substance: metal in a salt solution (shown only)" }
-        header:
-          - { de: Metall, en: Metal }
-          - { de: Ionen in der Lösung, en: Ions in the solution }
-          - { de: Belag?, en: Coating? }
-        rows:
-          - [{ de: Zink, en: Zinc }, { de: "Cu²⁺", en: "Cu²⁺" }, { de: ja, en: "yes" }]
-          - [{ de: Kupfer, en: Copper }, { de: "Ag⁺", en: "Ag⁺" }, { de: ja, en: "yes" }]
-          - [{ de: Kupfer, en: Copper }, { de: "Zn²⁺", en: "Zn²⁺" }, { de: nein, en: "no" }]
+      - type: vue-component
+        component: TabelleAnzeige
+        props:
+          titel:
+            { de: "Stoff: Metall in Salzlösung (nur gezeigt)", en: "Substance: metal in a salt solution (shown only)" }
+          kopf:
+            - { de: "Metall", en: "Metal" }
+            - { de: "Ionen in der Lösung", en: "Ions in the solution" }
+            - { de: "Belag?", en: "Coating?" }
+          zeilen:
+            - [{ de: "Zink", en: "Zinc" }, { de: "Cu²⁺", en: "Cu²⁺" }, { de: "ja", en: "yes" }]
+            - [{ de: "Kupfer", en: "Copper" }, { de: "Ag⁺", en: "Ag⁺" }, { de: "ja", en: "yes" }]
+            - [{ de: "Kupfer", en: "Copper" }, { de: "Zn²⁺", en: "Zn²⁺" }, { de: "nein", en: "no" }]
+        nojs:
+          de: "Stoff: Metall in Salzlösung (nur gezeigt). Metall: Zink; Ionen in der Lösung: Cu²⁺; Belag?: ja. Metall: Kupfer; Ionen in der Lösung: Ag⁺; Belag?: ja. Metall: Kupfer; Ionen in der Lösung: Zn²⁺; Belag?: nein."
+          en: "Substance: metal in a salt solution (shown only). Metal: Zinc; Ions in the solution: Cu²⁺; Coating?: yes. Metal: Copper; Ions in the solution: Ag⁺; Coating?: yes. Metal: Copper; Ions in the solution: Zn²⁺; Coating?: no."
       - type: text
         text:
           de: "Von selbst gibt ein Metall Elektronen nur an Ionen edlerer Metalle ab."
@@ -208,18 +220,23 @@ blocks:
         text:
           de: "Zurück zum Kupferoxid und Eisen: CuO + Fe → Cu + FeO. Metalloxide wie diese bestehen aus Ionen: CuO aus Cu²⁺ und O²⁻, FeO aus Fe²⁺ und O²⁻. Dieselbe Reaktion kannst du deshalb zweimal lesen."
           en: "Back to copper oxide and iron: CuO + Fe → Cu + FeO. Metal oxides like these consist of ions: CuO of Cu²⁺ and O²⁻, FeO of Fe²⁺ and O²⁻. So you can read the same reaction twice."
-      - type: table
-        caption: { de: "Teilchen: eine Reaktion, zwei Blickweisen", en: "Particles: one reaction, two views" }
-        header:
-          - { de: Sauerstoff wird übergeben, en: Oxygen is handed over }
-          - { de: Elektronen werden übergeben, en: Electrons are handed over }
-        rows:
-          - [{ de: CuO gibt O ab, en: CuO gives away O }, { de: "Cu²⁺ + 2 e⁻ → Cu", en: "Cu²⁺ + 2 e⁻ → Cu" }]
-          - [{ de: Fe nimmt O auf, en: Fe takes up O }, { de: "Fe → Fe²⁺ + 2 e⁻", en: "Fe → Fe²⁺ + 2 e⁻" }]
-          - [
-              { de: Das O wandert zum Eisen, en: The O moves to the iron },
-              { de: "O²⁻ bleibt unverändert", en: "O²⁻ stays unchanged" },
-            ]
+      - type: vue-component
+        component: TabelleAnzeige
+        props:
+          titel: { de: "Teilchen: eine Reaktion, zwei Blickweisen", en: "Particles: one reaction, two views" }
+          kopf:
+            - { de: "Sauerstoff wird übergeben", en: "Oxygen is handed over" }
+            - { de: "Elektronen werden übergeben", en: "Electrons are handed over" }
+          zeilen:
+            - [{ de: "CuO gibt O ab", en: "CuO gives away O" }, { de: "Cu²⁺ + 2 e⁻ → Cu", en: "Cu²⁺ + 2 e⁻ → Cu" }]
+            - [{ de: "Fe nimmt O auf", en: "Fe takes up O" }, { de: "Fe → Fe²⁺ + 2 e⁻", en: "Fe → Fe²⁺ + 2 e⁻" }]
+            - [
+                { de: "Das O wandert zum Eisen", en: "The O moves to the iron" },
+                { de: "O²⁻ bleibt unverändert", en: "O²⁻ stays unchanged" },
+              ]
+        nojs:
+          de: "Teilchen: eine Reaktion, zwei Blickweisen. Sauerstoff wird übergeben: CuO gibt O ab; Elektronen werden übergeben: Cu²⁺ + 2 e⁻ → Cu. Sauerstoff wird übergeben: Fe nimmt O auf; Elektronen werden übergeben: Fe → Fe²⁺ + 2 e⁻. Sauerstoff wird übergeben: Das O wandert zum Eisen; Elektronen werden übergeben: O²⁻ bleibt unverändert."
+          en: "Particles: one reaction, two views. Oxygen is handed over: CuO gives away O; Electrons are handed over: Cu²⁺ + 2 e⁻ → Cu. Oxygen is handed over: Fe takes up O; Electrons are handed over: Fe → Fe²⁺ + 2 e⁻. Oxygen is handed over: The O moves to the iron; Electrons are handed over: O²⁻ stays unchanged."
       - type: note
         title: { de: "Nehmer und Geber: Was wird übergeben?", en: "Taker and giver: what is handed over?" }
         blocks:

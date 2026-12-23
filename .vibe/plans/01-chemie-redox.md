@@ -3,8 +3,8 @@
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
 phase: code
-prePushFailures: 1
-failedChecks: { accessible: 2, checks-pass: 25, explainer-readable-without-js: 1, links-resolve: 2, pages-reachable: 1 }
+prePushFailures: 4
+failedChecks: { accessible: 2, checks-pass: 29, explainer-readable-without-js: 1, links-resolve: 2, pages-reachable: 1 }
 ---
 
 # Plan: chemie-redox, first version

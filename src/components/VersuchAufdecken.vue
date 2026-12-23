@@ -1,8 +1,8 @@
 <script setup lang="ts">
 // Versuche (Bild und Ergebnistabelle) erst auf Knopfdruck: Was die Vermutung darüber auflöst, steht nicht schon beim Lesen der Frage da.
-import { versucheOffen as offen } from "./NachVersuch.ts";
+import { useSchranke } from "./Schranke.ts";
 
-defineProps<{
+const props = defineProps<{
   knopf: string;
   satz: string;
   alt: string;
@@ -12,10 +12,11 @@ defineProps<{
   zeilen: { versuch: string; ergebnis: string }[];
   nachsatz: string;
 }>();
+const { offen } = useSchranke(props.knopf);
 </script>
 
 <template>
-  <div class="aufdecken">
+  <div ref="wurzel" class="aufdecken schranke">
     <button type="button" :aria-expanded="offen" @click="offen = !offen">{{ knopf }}</button>
     <div role="status">
       <template v-if="offen">
@@ -71,16 +72,6 @@ defineProps<{
 .aufdecken {
   color: var(--page-text);
 }
-.aufdecken button {
-  min-height: 44px;
-  padding: 0 1rem;
-  border: 1px solid currentcolor;
-  border-radius: 0.4rem;
-  background: var(--page-surface);
-  color: var(--page-text);
-  font: inherit;
-  font-weight: 700;
-}
 .aufdecken figure {
   margin: 0.5rem 0;
 }
@@ -106,5 +97,24 @@ defineProps<{
 }
 .aufdecken figcaption {
   font-size: 0.9rem;
+}
+</style>
+
+<style>
+.schranke-zu,
+.schranke-insel > :not(.explainer-island),
+.schranke-insel .explainer-island > :not(.schranke-hinweis) {
+  display: none !important;
+}
+.schranke button,
+.schranke-hinweis button {
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 1px solid currentcolor;
+  border-radius: 0.4rem;
+  background: var(--page-surface);
+  color: var(--page-text);
+  font: inherit;
+  font-weight: 700;
 }
 </style>

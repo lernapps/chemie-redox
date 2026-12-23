@@ -27,3 +27,31 @@ Erste Sätze, deutsch. Englisch ist entsprechend geändert. Wiederholungsseiten 
   auflösende Text frühestens 1261 px nach der Frage (Thermit: 1856 px). Kein seitliches Scrollen.
 - `vp check`, Tests (57), e2e (109 bestanden, 9 übersprungen), `lernapps check` (Hinweise zur Textmenge wie vorher).
 - Nicht geprüft: Lesen durch einen Neuling (Nachtrag 4).
+
+## Nach der Prüfung als Neuling (`einstiege-neuling.md`)
+
+### Muss
+
+1. Startseite: Vor der Frage stehen Kabel und Handy-Batterie.
+2. Elektrolyse: Dachrinne aus Zink, Chemieraum, Salz in Wasser, Zink wieder verwenden.
+3. Elektrolyse, en: keine drei Sätze mehr, die mit „The“ beginnen.
+4. und 5. Hinter jeder der sechs Vermutungen (auch der zweiten beim galvanischen Element) steht eine Schranke: Bild,
+   Bildunterschrift, Begriffskasten, Tabelle und Aufgaben erscheinen erst mit dem Knopf. Die Überschriften bleiben. Ein
+   Link auf eine Übung öffnet die Schranke. Ohne JavaScript ist alles sichtbar. Die Sätze der Versuche verweisen nicht
+   mehr auf die verdeckten Bilder. Vier Tabellen sind dafür jetzt Komponenten (`TabelleAnzeige`).
+
+### Kann später
+
+- Behoben: Nagel mit Ort und „kein Kochsalz“; Zitrone kürzer; Oxidation: „Es“ eindeutig, Zuschauerrolle früher, Lernziel
+  klarer, en ohne doppeltes „In“; Schienen „sehr heiß“; Kapiteltexte ohne „zurückholen“, Elektron erklärt; Karten
+  Oxidation und Metalle neu.
+- Offen: Nagel ohne Anschluss an das Sauerstoff-Kapitel. Elektrolyse und Nagel haben noch drei bis vier Sätze vor dem
+  Lernziel.
+
+### Geprüft
+
+- 360×800 und 1280×800, de und en, alle fünf Seiten: Vor dem Knopf steht hinter der Vermutung keine Auflösung; die
+  Knöpfe öffnen alles; kein seitliches Scrollen bei 360 px; keine Fehler der Skripte in der Konsole.
+- Im galvanischen Element stehen Zitronenbild, „Spannung“ und „Elektrolyt“ schon vor dem ersten Knopf. Sie nennen keine
+  Reaktion.
+- Nicht geprüft: erneutes Lesen durch einen Neuling.

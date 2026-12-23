@@ -14,8 +14,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Aus dem Metall Zink und dem Stoff Iod ist ein Salz geworden. Die beiden haben von selbst reagiert. Das Salz heißt **Zinkiodid** und ist in Wasser gelöst. Du willst das Metall zurückhaben.\n\nAm Ende dieser Seite kannst du sagen, wie man die Reaktion umkehrt."
-          en: "The metal zinc and the substance iodine have turned into a salt. The two reacted by themselves. The salt is called **zinc iodide** and is dissolved in water. You want the metal back.\n\nBy the end of this page you can say how the reaction is reversed."
+          de: "Viele Dachrinnen sind aus dem Metall Zink. Im Chemieraum ist aus Zink und Iod von selbst ein Salz geworden. Das **Zinkiodid** ist in Wasser gelöst, vom Metall ist nichts zu sehen. Du willst das Zink wieder verwenden.\n\nAm Ende dieser Seite kannst du sagen, wie man die Reaktion umkehrt."
+          en: "Many roof gutters are made of the metal zinc. In the chemistry room, zinc and iodine have turned into a salt by themselves. This **zinc iodide** is dissolved in water, and no metal is in sight. You want to use the zinc again.\n\nBy the end of this page you can say how the reaction is reversed."
       - type: vue-component
         component: VermutungAnzeige
         props:
@@ -36,6 +36,13 @@ blocks:
         nojs:
           de: "Vermute: Wie bekommst du Zink und Iod zurück? Lange warten, bis sie sich umkehrt / Ein Kupferblech hineinstellen / Strom von außen hindurchschicken / Das Wasser ganz verdampfen lassen. Merk dir deine Vermutung."
           en: "Guess: how do you get zinc and iodine back? Wait long until it reverses / Put a copper sheet in / Send current through from outside / Let all of the water evaporate away. Keep your guess in mind."
+      - type: vue-component
+        component: SchrankeAnzeige
+        props:
+          knopf: { de: Versuch ansehen, en: Watch the experiment }
+        nojs:
+          de: "Die Auflösung folgt direkt darunter."
+          en: "The answer follows right below."
   - type: section
     id: beobachtung
     title: { de: Das siehst du, en: What you see }
@@ -130,24 +137,33 @@ blocks:
         explanation:
           de: "Eine Form von Kohlenstoff, die Strom leitet. Daraus macht man Elektroden."
           en: "A form of carbon that conducts current. Electrodes are made of it."
-      - type: table
-        caption:
-          {
-            de: "Zwei Richtungen: galvanisches Element und Elektrolyse",
-            en: "Two directions: galvanic cell and electrolysis",
-          }
-        header:
-          - { de: Merkmal, en: Feature }
-          - { de: Element, en: Cell }
-          - { de: Elektrolyse, en: Electrolysis }
-        rows:
-          - [{ de: Reaktion, en: Reaction }, { de: von selbst, en: by itself }, { de: erzwungen, en: forced }]
-          - [
-              { de: Energie, en: Energy },
-              { de: liefert Strom, en: delivers current },
-              { de: braucht Strom, en: needs current },
-            ]
-          - [{ de: Anode, en: Anode }, { de: Minuspol, en: negative }, { de: Pluspol, en: positive }]
+      - type: vue-component
+        component: TabelleAnzeige
+        props:
+          titel:
+            {
+              de: "Zwei Richtungen: galvanisches Element und Elektrolyse",
+              en: "Two directions: galvanic cell and electrolysis",
+            }
+          kopf:
+            - { de: "Merkmal", en: "Feature" }
+            - { de: "Element", en: "Cell" }
+            - { de: "Elektrolyse", en: "Electrolysis" }
+          zeilen:
+            - [
+                { de: "Reaktion", en: "Reaction" },
+                { de: "von selbst", en: "by itself" },
+                { de: "erzwungen", en: "forced" },
+              ]
+            - [
+                { de: "Energie", en: "Energy" },
+                { de: "liefert Strom", en: "delivers current" },
+                { de: "braucht Strom", en: "needs current" },
+              ]
+            - [{ de: "Anode", en: "Anode" }, { de: "Minuspol", en: "negative" }, { de: "Pluspol", en: "positive" }]
+        nojs:
+          de: "Zwei Richtungen: galvanisches Element und Elektrolyse. Merkmal: Reaktion; Element: von selbst; Elektrolyse: erzwungen. Merkmal: Energie; Element: liefert Strom; Elektrolyse: braucht Strom. Merkmal: Anode; Element: Minuspol; Elektrolyse: Pluspol."
+          en: "Two directions: galvanic cell and electrolysis. Feature: Reaction; Cell: by itself; Electrolysis: forced. Feature: Energy; Cell: delivers current; Electrolysis: needs current. Feature: Anode; Cell: negative; Electrolysis: positive."
       - type: note
         title: { de: Merke, en: Remember }
         blocks:

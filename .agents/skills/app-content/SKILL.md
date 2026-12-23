@@ -36,7 +36,7 @@ Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauend
 
 - `sauerstoff/oxidation-und-reduktion` (Musterseite): `magnesium-wasserdampf`,
   `kohle-kupferoxid-saetze`, `teilvorgaenge`, `kohlenstoff-nimmt-auf`, `magnesium-brennt-weiter`. Aufbau: C-02, Nahaufnahme (eigenes SVG),
-  Vorher-Nachher-Tabelle (zwei Spalten, passt bei 360 px), `definition` Oxid, C-06, C-04 mit `fest: true`,
+  Schranke, Vorher-Nachher-Tabelle (`TabelleAnzeige`, zwei Spalten, passt bei 360 px), `definition` Oxid, C-06, C-04 mit `fest: true`,
   `definition`-Blöcke, Merkkasten.
 - Kapitel 2: nach der Erklärung von leicht nach schwer (Nachtrag 3), Reihenfolge wie hier.
 - `elektronen/elektronenuebergang`: `zinkoxid-als-elektronen`, `kupfer-in-silberloesung`, `rollen-zink-kupfer`,
@@ -107,9 +107,12 @@ nicht vor.
 - Jedes Bild trägt die Marke Stoff (grün), Teilchen (blau) oder Formel (violett), immer mit dem Wort.
 - Die Brücke (`elektronenuebergang`): CuO + Fe als Sauerstoff- und als Elektronenübergabe, O²⁻ bleibt. Sie ist die
   Leitidee; nicht kürzen.
-- Vermutung und Auflösung stehen bei 360×800 nie auf demselben Bildschirm: Sicherheit oder `VersuchAufdecken`
-  dazwischen; nach jeder Änderung an einer Seite mit Vermutung im Browser messen (bis 900 px Höhe). Beim Thermit erscheint
-  die Erklärung der Reihe erst mit dem Knopf (`NachVersuch`, Stand in `components/NachVersuch.ts`).
+- Nach jeder Vermutung steht eine Schranke (`SchrankeAnzeige` mit `knopf`, beim Thermit `VersuchAufdecken`): Alles
+  dahinter (Bild, Bildunterschrift, Begriffskasten, Tabelle, Aufgaben) erscheint erst mit dem Knopf
+  (`components/Schranke.ts`). Ein Versuch in Schritten steht davor, seine Sätze verweisen nicht auf Verdecktes. Auch
+  Text und `description` davor verraten nichts. Eine Tabelle hinter einer Schranke ist `TabelleAnzeige`, kein
+  `table`-Block: Die Tests der Plattform verlangen, dass Tabellen-Blöcke und Komponenten beim Laden sichtbar sind.
+  Nach jeder Änderung bei 360×800 de und en im Browser ansehen.
 - Gefahren der Lösungen (0,1 mol/L, Datenblätter): Kupfersulfat ITW 181271 und Zinksulfat Neofroxx LC-10664, beide
   GHS07, GHS09, „Achtung“; Reste sammeln, nicht in den Ausguss.
 - C-06 `UebergabeAnzeige` (`docs/UebergabeAnzeige.md`) für jede Übergabe; `nojs` ist Pflicht.

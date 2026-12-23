@@ -3,8 +3,8 @@ title:
   de: Oxidation und Reduktion
   en: Oxidation and reduction
 description:
-  de: "Sauerstoff wechselt den Partner: an einem Versuch sehen, wer ihn abgibt und wer ihn aufnimmt."
-  en: "Oxygen changes partners: use an experiment to see who gives it away and who takes it."
+  de: "Sieh an einem Versuch, wer Sauerstoff abgibt und wer ihn aufnimmt."
+  en: "Use an experiment to see who gives oxygen away and who takes it."
 competencies:
   - oxidation-und-reduktion
 blocks:
@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "In vielen Stromkabeln steckt das Metall Kupfer. Stell dir vor, du brauchst Kupfer, hast aber nur schwarzes Pulver. Darin ist das Kupfer mit Sauerstoff verbunden: Es ist **Kupferoxid**. Im Chemieraum mischt eine Lehrkraft graues Eisenpulver dazu und erhitzt beides. Danach ist rotes Kupfer da.\n\nAm Ende dieser Seite kannst du sagen, welcher Stoff dabei was abgibt und aufnimmt."
-          en: "Many electric cables contain the metal copper. Imagine you need copper, but you only have black powder. In it, the copper is joined with oxygen: it is **copper oxide**. In the chemistry room a teacher mixes in grey iron powder and heats both. Afterwards there is red copper.\n\nBy the end of this page you can say which substance gives and takes what."
+          de: "In vielen Stromkabeln steckt das Metall Kupfer. Stell dir vor, du brauchst Kupfer, hast aber nur schwarzes Pulver. Das Pulver heißt **Kupferoxid**: Kupfer, verbunden mit Sauerstoff. Im Chemieraum siehst du einer Lehrkraft zu. Sie mischt graues Eisenpulver dazu und erhitzt beides. Danach ist rotes Kupfer da.\n\nAm Ende dieser Seite kannst du sagen, welcher Stoff Sauerstoff abgibt und welcher ihn aufnimmt."
+          en: "Many electric cables contain the metal copper. Imagine you need copper, but you only have black powder. The powder is called **copper oxide**: copper joined with oxygen. You watch a teacher in the chemistry room. The teacher mixes in grey iron powder and heats both. Afterwards there is red copper.\n\nBy the end of this page you can say which substance gives oxygen away and which one takes it."
       - type: vue-component
         component: VermutungAnzeige
         props:
@@ -103,16 +103,16 @@ blocks:
               stand:
                 brenner: false
             - satz:
-                de: Der Brenner erhitzt das Gemisch. Es glüht hell auf und glüht weiter durch. Sieh dir dazu Bild 1 unten an.
-                en: The burner heats the mixture. It starts to glow brightly and the glow spreads. See picture 1 below.
+                de: Der Brenner erhitzt das Gemisch. Es glüht hell auf und glüht weiter durch.
+                en: The burner heats the mixture. It starts to glow brightly and the glow spreads.
               inhalt:
                 feststoff: schwarz
                 glut: true
               stand:
                 brenner: true
             - satz:
-                de: Nach dem Abkühlen siehst du rötliches Metall zwischen dunklen Körnern. Sieh dir dazu Bild 2 unten an.
-                en: After cooling you see reddish metal among dark grains. See picture 2 below.
+                de: Nach dem Abkühlen siehst du rötliches Metall zwischen dunklen Körnern.
+                en: After cooling you see reddish metal among dark grains.
               inhalt:
                 feststoff: braun
               stand:
@@ -127,6 +127,13 @@ blocks:
             life): the test tube holds a mixture of black copper oxide and
             grey iron powder. The burner heats it and it glows brightly. After cooling you see reddish metal among
             dark grains."
+      - type: vue-component
+        component: SchrankeAnzeige
+        props:
+          knopf: { de: Bild und Auswertung ansehen, en: Show pictures and results }
+        nojs:
+          de: "Die Auflösung folgt direkt darunter."
+          en: "The answer follows right below."
       - type: figure
         image: images/glimmen-und-produkt.svg
         alt:
@@ -143,24 +150,25 @@ blocks:
           de: eigene Zeichnung
           en: own drawing
         licence: CC0-1.0
-      - type: table
-        caption:
-          de: "Stoff: vorher und nachher"
-          en: "Substance: before and after"
-        header:
-          - de: "Vorher: Ausgangsstoffe"
-            en: "Before: reactants"
-          - de: "Nachher: Produkte"
-            en: "After: products"
-        rows:
-          - - de: "Kupferoxid: schwarzes Pulver"
-              en: "Copper oxide: black powder"
-            - de: "Kupfer: rötliches Metall"
-              en: "Copper: reddish metal"
-          - - de: "Eisen: graues Pulver"
-              en: "Iron: grey powder"
-            - de: "Eisenoxid: dunkler Stoff"
-              en: "Iron oxide: dark solid"
+      - type: vue-component
+        component: TabelleAnzeige
+        props:
+          titel: { de: "Stoff: vorher und nachher", en: "Substance: before and after" }
+          kopf:
+            - { de: "Vorher: Ausgangsstoffe", en: "Before: reactants" }
+            - { de: "Nachher: Produkte", en: "After: products" }
+          zeilen:
+            - [
+                { de: "Kupferoxid: schwarzes Pulver", en: "Copper oxide: black powder" },
+                { de: "Kupfer: rötliches Metall", en: "Copper: reddish metal" },
+              ]
+            - [
+                { de: "Eisen: graues Pulver", en: "Iron: grey powder" },
+                { de: "Eisenoxid: dunkler Stoff", en: "Iron oxide: dark solid" },
+              ]
+        nojs:
+          de: "Stoff: vorher und nachher. Vorher: Ausgangsstoffe: Kupferoxid: schwarzes Pulver; Nachher: Produkte: Kupfer: rötliches Metall. Vorher: Ausgangsstoffe: Eisen: graues Pulver; Nachher: Produkte: Eisenoxid: dunkler Stoff."
+          en: "Substance: before and after. Before: reactants: Copper oxide: black powder; After: products: Copper: reddish metal. Before: reactants: Iron: grey powder; After: products: Iron oxide: dark solid."
       - type: text
         text:
           de: "Als Wortgleichung: Kupferoxid + Eisen → Kupfer + Eisenoxid. Den Pfeil liest du „reagieren zu“. Formeln kommen gleich im Modell. Wo ist der Sauerstoff jetzt? Vergleiche mit deiner Vermutung."
