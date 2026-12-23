@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: [chemie/reaktionsgleichung-aufstellen, chemie/verbrennung, chemie/metalle-und-nichtmetalle]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        - Reaktionsgleichungen aufstellen: Ich kann eine einfache Reaktionsgleichung aufstellen, bei der auf beiden Seiten gleich viele Atome stehen.
+        - Verbrennung: Ich kann eine Verbrennung als Reaktion mit Sauerstoff beschreiben und sagen, was zum Brennen nötig ist.
+        - Metalle und Nichtmetalle: Ich kann Metalle, Nichtmetalle und Grenzfälle an ihren Eigenschaften und ihrem Platz im Periodensystem erkennen.
+      en: |
+        Can you do this already?
+
+        - Balancing chemical equations: I can write a simple equation with the same number of atoms on both sides.
+        - Combustion: I can describe burning as a reaction with oxygen and say what a fire needs.
+        - Metals and non-metals: I can recognise metals, non-metals and borderline cases by their properties and their place in the periodic table.

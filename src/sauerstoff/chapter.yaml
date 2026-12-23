@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Sauerstoff wechselt den Partner
+  en: Oxygen changes partners
+summary:
+  de: Oxidation und Reduktion als Abgabe und Aufnahme von Sauerstoff.
+  en: Oxidation and reduction as gaining and losing oxygen.
+pages: [das-brauchst-du]

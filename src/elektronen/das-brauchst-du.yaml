@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+recap: [chemie/ionen-bilden, chemie/elektrische-leitfaehigkeit, chemie/energieumwandlung-bei-reaktionen]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        - Ionenbildung: Ich kann beschreiben, wie aus Atomen durch Abgeben oder Aufnehmen von Elektronen Ionen entstehen.
+        - Elektrische Leitfähigkeit: Ich kann mit einem Versuch prüfen, ob ein Stoff oder eine Lösung Strom leitet.
+        - Energieumwandlung bei Reaktionen: Ich kann beschreiben, welche Energieformen bei einer Reaktion ineinander umgewandelt werden.
+      en: |
+        Can you do this already?
+
+        - Formation of ions: I can describe how atoms become ions by giving away or taking electrons.
+        - Electrical conductivity: I can test with an experiment whether a substance or a solution conducts current.
+        - Energy conversion in reactions: I can describe which forms of energy change into each other in a reaction.

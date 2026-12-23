@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Elektronen wechseln den Partner
+  en: Electrons change partners
+summary:
+  de: "Elektronenübergang, galvanisches Element und Elektrolyse."
+  en: "Electron transfer, galvanic cell and electrolysis."
+pages: [das-brauchst-du]
