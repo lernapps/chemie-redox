@@ -72,7 +72,7 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht: An ihm nimmt etwas aus dem Saft die Elektronen auf. Was genau, bleibt hier offen. Diese Reaktion liefert die Energie."
+          de: "Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht: An ihm nimmt etwas aus dem Saft die Elektronen auf. Was, bleibt offen. Diese Reaktion liefert die Energie."
           en: "Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up: at it, something from the juice takes the electrons. Which particle that is stays open here. This reaction supplies the energy."
       - type: text
         text:
@@ -101,6 +101,32 @@ blocks:
         nojs:
           de: "Vermute: Am Zink kommen Zn²⁺-Ionen in die Lösung, am Kupfer verschwinden Cu²⁺-Ionen. Was wandert durch die Trennwand zum Zink, damit die Ladung stimmt? Sulfat-Ionen / Elektronen / Kupfer-Ionen / Zink-Atome. Merk dir deine Vermutung."
           en: "Guess: at the zinc Zn²⁺ ions enter the solution, at the copper Cu²⁺ ions disappear. What moves through the wall to the zinc so that the charge balances? Sulfate ions / Electrons / Copper ions / Zinc atoms. Keep your guess in mind."
+      - type: text
+        text:
+          de: "Man baut es im Labor mit Lösungen von 0,1 mol/L. Zuerst die Sicherheit:"
+          en: "It is built in the lab with solutions of 0.1 mol/L. Safety first:"
+      - type: vue-component
+        component: GefahrAnzeige
+        props:
+          stoffe:
+            - zeichen: [ghs07, ghs09]
+              text:
+                de: "Kupfersulfat-Lösung 0,1 mol/L, Achtung: reizt die Augen stark; sehr giftig für Wasserlebewesen mit langer Wirkung."
+                en: "Copper sulfate solution 0.1 mol/L, warning: causes serious eye irritation; very toxic to aquatic life with long-lasting effects."
+            - zeichen: [ghs07, ghs09]
+              text:
+                de: "Zinksulfat-Lösung 0,1 mol/L, Achtung: reizt die Augen stark; giftig für Wasserlebewesen mit langer Wirkung."
+                en: "Zinc sulfate solution 0.1 mol/L, warning: causes serious eye irritation; toxic to aquatic life with long-lasting effects."
+          worte:
+            schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+            ghs07: { de: Ausrufezeichen, en: Exclamation mark }
+            ghs09: { de: Umweltgefahr, en: Environmental hazard }
+            hinweis:
+              de: "Reste sammeln, nicht in den Ausguss."
+              en: "Collect leftovers; do not pour them down the drain."
+        nojs:
+          de: "Schutzbrille tragen. Kupfersulfat- und Zinksulfat-Lösung 0,1 mol/L, Achtung: reizen die Augen stark; Kupfersulfat-Lösung sehr giftig, Zinksulfat-Lösung giftig für Wasserlebewesen mit langer Wirkung. Reste sammeln, nicht in den Ausguss."
+          en: "Wear safety goggles. Copper sulfate and zinc sulfate solution 0.1 mol/L, warning: cause serious eye irritation; copper sulfate solution very toxic, zinc sulfate solution toxic to aquatic life with long-lasting effects. Collect leftovers, not down the drain."
       - type: vue-component
         component: DaniellAnzeige
         props:
@@ -125,20 +151,20 @@ blocks:
           en: "On the left a zinc sheet stands in zinc sulfate solution, on the right a copper sheet in copper sulfate solution, with a porous wall between them. A wire connects the sheets through a small motor. Electrons flow through the wire from zinc to copper. Sulfate ions move through the wall towards the zinc. At the zinc (anode, negative): Zn → Zn²⁺ + 2 e⁻. At the copper (cathode, positive): Cu²⁺ + 2 e⁻ → Cu."
       - type: text
         text:
-          de: "Ein Voltmeter misst nur, durch es fließt praktisch kein Strom. Am Daniell-Element zeigt es etwa 1,1 V. Strom treibt im Bild einen Motor."
-          en: "A voltmeter only measures, practically no current flows through it. On the Daniell cell it reads about 1.1 V. Current drives a motor here."
+          de: "Ein Voltmeter zeigt hier etwa 1,1 V. Im Bild treibt der Strom einen Motor."
+          en: "A voltmeter reads about 1.1 V here. In the picture the current drives a motor."
       - type: text
         text:
           de:
-            "Elektronen wandern **durch den Draht**, nie durch die Lösung. In den Lösungen wandern Ionen: Sulfat-Ionen gehen durch die Trennwand zum Zink und gleichen die Ladung aus. Auch Zn²⁺-Ionen wandern, zur Kupfer-Seite.
+            "Elektronen wandern **durch den Draht**, nie durch die Lösung. In den Lösungen wandern Ionen: Sulfat-Ionen gehen durch die Trennwand zum Zink und gleichen die Ladung aus. Zn²⁺ wandert zur Kupfer-Seite.
 
 
-            Die Redoxreaktion läuft von selbst und macht aus chemischer Energie elektrische. Die Batterie speichert also Stoffe, nicht Strom."
+            Die Reaktion läuft von selbst: Chemische Energie wird elektrisch. Eine Batterie speichert Stoffe, nicht Strom."
           en:
             "Electrons travel **through the wire**, never through the solution. In the solutions ions travel: sulfate ions pass through the wall towards the zinc and balance the charge. Zn²⁺ ions move too, towards the copper side.
 
 
-            The redox reaction runs by itself and turns chemical energy into electrical energy. So a battery stores substances, not current."
+            The reaction runs by itself: chemical energy turns electrical. A battery stores substances, not current."
       - type: definition
         term: { de: Galvanisches Element, en: Galvanic cell }
         explanation:

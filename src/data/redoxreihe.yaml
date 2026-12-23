@@ -1,4 +1,4 @@
-# Redoxreihe, unedel → edel. rang 1 nimmt allen anderen den Sauerstoff weg.
+# Redoxreihe von unten (unedel, rang 1) nach oben (edel); gezeigt wird edel oben. rang 1 nimmt allen anderen den Sauerstoff weg.
 - rang: 1
   symbol: Mg
   name: { de: Magnesium, en: magnesium }

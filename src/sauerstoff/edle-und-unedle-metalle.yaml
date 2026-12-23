@@ -52,41 +52,47 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Das zeigen nur Fachleute, mach es nie nach: Das Pulver brennt grell, und flüssiges Eisen fließt heraus. Man nennt das **Thermit-Verfahren**."
-          en: "Only experts do this, never try it: the powder burns glaringly and liquid iron runs out. This is called the **thermite process**."
-      - type: definition
-        term: { de: Thermit-Verfahren, en: Thermite process }
-        explanation:
-          {
-            de: "Aluminium holt dem Eisenoxid den Sauerstoff weg, dabei wird das Eisen flüssig.",
-            en: "Aluminium takes oxygen from iron oxide, and the iron melts.",
-          }
-      - type: figure
-        image: images/schienenschweissen.svg
-        alt:
-          de: "Ein Tiegel mit glühendem Gemisch über zwei Schienen. Flüssiges Metall läuft in die Lücke zwischen ihnen."
-          en: "A crucible with a glowing mixture above two rails. Liquid metal runs into the gap between them."
-        caption:
-          de: "**Stoff.** Oben das Gemisch, unten füllt Eisen die Lücke."
-          en: "**Substance.** The mixture at the top, iron filling the gap below."
-        source: { de: eigene Zeichnung, en: own drawing }
-        licence: CC0-1.0
-      - type: text
-        text:
-          de: "Bei anderen Paaren passiert manchmal etwas, manchmal nichts."
-          en: "With other pairs, sometimes something happens, sometimes nothing."
-      - type: table
-        caption: { de: "Stoff: Metall und Oxid erhitzt", en: "Substance: metal and oxide heated" }
-        header:
-          - { de: Metall + Oxid, en: Metal + oxide }
-          - { de: "Reaktion?", en: "Reaction?" }
-        rows:
-          - [{ de: Magnesium + Zinkoxid, en: Magnesium + zinc oxide }, { de: ja, en: "yes" }]
-          - [{ de: Aluminium + Zinkoxid, en: Aluminium + zinc oxide }, { de: ja, en: "yes" }]
-          - [{ de: Zink + Eisenoxid, en: Zinc + iron oxide }, { de: ja, en: "yes" }]
-          - [{ de: Eisen + Kupferoxid, en: Iron + copper oxide }, { de: ja, en: "yes" }]
-          - [{ de: Kupfer + Eisenoxid, en: Copper + iron oxide }, { de: nein, en: "no" }]
-          - [{ de: Eisen + Aluminiumoxid, en: Iron + aluminium oxide }, { de: nein, en: "no" }]
+          de: "Das zeigen nur Fachleute, mach es nie nach. Überlege erst, dann sieh dir den Versuch an."
+          en: "Only experts do this, never try it. Think first, then watch the experiment."
+      - type: vue-component
+        component: VersuchAufdecken
+        props:
+          knopf: { de: Versuche ansehen, en: Watch the experiments }
+          satz:
+            {
+              de: "Das Pulver brennt grell, und flüssiges Eisen fließt heraus. Man nennt das Thermit-Verfahren. Bei anderen Paaren passiert manchmal etwas, manchmal nichts.",
+              en: "The powder burns glaringly and liquid iron runs out. This is called the thermite process. With other pairs, sometimes something happens, sometimes nothing.",
+            }
+          alt:
+            {
+              de: "Ein Tiegel mit glühendem Gemisch über zwei Schienen. Flüssiges Metall läuft in die Lücke zwischen ihnen.",
+              en: "A crucible with a glowing mixture above two rails. Liquid metal runs into the gap between them.",
+            }
+          bildzeile:
+            {
+              de: "Stoff. Oben das Gemisch, unten füllt Eisen die Lücke. Eigene Zeichnung, CC0-1.0.",
+              en: "Substance. The mixture at the top, iron filling the gap below. Own drawing, CC0-1.0.",
+            }
+          titel: { de: "Stoff: Metall und Oxid erhitzt", en: "Substance: metal and oxide heated" }
+          kopf:
+            - { de: Metall + Oxid, en: Metal + oxide }
+            - { de: "Reaktion?", en: "Reaction?" }
+          zeilen:
+            - versuch: { de: Magnesium + Zinkoxid, en: Magnesium + zinc oxide }
+              ergebnis: { de: ja, en: "yes" }
+            - versuch: { de: Aluminium + Zinkoxid, en: Aluminium + zinc oxide }
+              ergebnis: { de: ja, en: "yes" }
+            - versuch: { de: Zink + Eisenoxid, en: Zinc + iron oxide }
+              ergebnis: { de: ja, en: "yes" }
+            - versuch: { de: Eisen + Kupferoxid, en: Iron + copper oxide }
+              ergebnis: { de: ja, en: "yes" }
+            - versuch: { de: Kupfer + Eisenoxid, en: Copper + iron oxide }
+              ergebnis: { de: nein, en: "no" }
+            - versuch: { de: Eisen + Aluminiumoxid, en: Iron + aluminium oxide }
+              ergebnis: { de: nein, en: "no" }
+        nojs:
+          de: "Versuch (nur Fachleute): Das Pulver brennt grell, und flüssiges Eisen fließt heraus. Man nennt das Thermit-Verfahren. Weitere Versuche, Metall und Oxid erhitzt. Reaktion: Magnesium + Zinkoxid ja, Aluminium + Zinkoxid ja, Zink + Eisenoxid ja, Eisen + Kupferoxid ja. Keine Reaktion: Kupfer + Eisenoxid, Eisen + Aluminiumoxid."
+          en: "Experiment (experts only): the powder burns glaringly and liquid iron runs out. This is called the thermite process. More experiments, metal and oxide heated. Reaction: magnesium + zinc oxide yes, aluminium + zinc oxide yes, zinc + iron oxide yes, iron + copper oxide yes. No reaction: copper + iron oxide, iron + aluminium oxide."
       - type: text
         text:
           de: "Silberoxid gibt seinen Sauerstoff schon beim Erhitzen ab, ohne zweites Metall. Silber hält ihn also noch schwächer als Kupfer."
@@ -97,35 +103,35 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Reagiert ein Paar, dann bindet das freie Metall Sauerstoff **stärker** als das Metall im Oxid. So entsteht die **Redoxreihe**: Ein Metall nimmt den Oxiden aller Metalle rechts von ihm den Sauerstoff weg, links nicht."
-          en: "If a pair reacts, the free metal binds oxygen **more strongly** than the metal in the oxide. This gives the **redox series** (activity series): a metal takes oxygen from the oxides of all metals to its right, not to its left."
+          de: "Reagiert ein Paar, dann bindet das freie Metall Sauerstoff **stärker** als das Metall im Oxid. So entsteht die **Redoxreihe**: Oben stehen die edlen, unten die unedlen Metalle. Ein Metall nimmt den Oxiden aller Metalle über ihm den Sauerstoff weg, unter ihm nicht."
+          en: "If a pair reacts, the free metal binds oxygen **more strongly** than the metal in the oxide. This gives the **redox series** (activity series): Noble metals are at the top, base metals at the bottom. A metal takes oxygen from the oxides of all metals above it, not below it."
       - type: ordering
         id: reihe-bauen
         text:
-          de: "Bau ein Stück der Reihe selbst, mit der Tabelle oben. Ordne danach, wie stark sie Sauerstoff binden, das stärkste oben."
-          en: "Build a piece of the series yourself, using the table above. Order by how strongly they bind oxygen, strongest on top."
+          de: "Bau ein Stück der Reihe selbst, mit der Tabelle oben (Knopf „Versuche ansehen“). Ordne sie wie in der Redoxreihe: das edelste Metall oben (es bindet Sauerstoff am schwächsten), das unedelste unten."
+          en: "Build a piece of the series yourself, using the table above (button “Watch the experiments”). Order them as in the redox series: the noblest metal on top (it binds oxygen most weakly), the basest at the bottom."
         items:
-          - { de: Zink, en: Zinc }
-          - { de: Eisen, en: Iron }
           - { de: Kupfer, en: Copper }
+          - { de: Eisen, en: Iron }
+          - { de: Zink, en: Zinc }
         explanation:
           de: "Zink nimmt Eisenoxid den Sauerstoff weg, Eisen dem Kupferoxid."
           en: "Zinc takes the oxygen from iron oxide, iron from copper oxide."
         hint:
-          de: "Bei „ja“ bindet das freie Metall stärker."
-          en: "“Yes” means the free metal binds more strongly."
+          de: "Bei „ja“ bindet das freie Metall stärker, steht also weiter unten."
+          en: "“Yes” means the free metal binds more strongly, so it stands lower."
       - type: text
         text:
-          de: "Die Plätze von Magnesium (ganz links) und Gold (ganz rechts) brauchen weitere Versuche."
-          en: "The places of magnesium (far left) and gold (far right) need further experiments."
+          de: "Die Plätze von Magnesium (ganz unten) und Gold (ganz oben) brauchen weitere Versuche."
+          en: "The places of magnesium (bottom) and gold (top) need further experiments."
       - type: figure
         image: images/redoxreihe.svg
         alt:
-          de: "Sieben Kästchen in einer Reihe: Mg, Al, Zn, Fe, Cu, Ag, Au. Ein Pfeil mit O zeigt nach links."
-          en: "Seven boxes in a row: Mg, Al, Zn, Fe, Cu, Ag, Au. An arrow marked O points to the left."
+          de: "Sieben Kästchen übereinander, von oben nach unten: Au, Ag, Cu, Fe, Zn, Al, Mg. Ein Pfeil mit O zeigt nach unten."
+          en: "Seven stacked boxes, from top to bottom: Au, Ag, Cu, Fe, Zn, Al, Mg. An arrow marked O points down."
         caption:
-          de: "**Stoff.** Der Sauerstoff wandert nach links. Links, durchgezogen: **unedel** (Magnesium, Aluminium, Zink, Eisen). Rechts, gestrichelt: **edel** (Kupfer, Silber, Gold)."
-          en: "**Substance.** Oxygen moves to the left. Left, solid: **base** metals (magnesium, aluminium, zinc, iron). Right, dashed: **noble** metals (copper, silver, gold)."
+          de: "**Stoff.** Der Sauerstoff wandert nach unten. Oben, gestrichelt: **edel** (Gold, Silber, Kupfer). Unten, durchgezogen: **unedel** (Eisen, Zink, Aluminium, Magnesium)."
+          en: "**Substance.** Oxygen moves down. Top, dashed: **noble** metals (gold, silver, copper). Bottom, solid: **base** metals (iron, zinc, aluminium, magnesium)."
         source: { de: eigene Zeichnung, en: own drawing }
         licence: CC0-1.0
       - type: definition
@@ -143,6 +149,13 @@ blocks:
         explanation:
           de: "Ein Metall, das Sauerstoff nur schwach bindet. Edel ist ein Vergleich: Kupfer ist edler als Eisen, Silber noch edler."
           en: "A metal that binds oxygen only weakly. Noble is a comparison: copper is nobler than iron, silver nobler still."
+      - type: definition
+        term: { de: Thermit-Verfahren, en: Thermite process }
+        explanation:
+          {
+            de: "Aluminium holt dem Eisenoxid den Sauerstoff weg, dabei wird das Eisen flüssig.",
+            en: "Aluminium takes oxygen from iron oxide, and the iron melts.",
+          }
       - type: note
         title:
           {
@@ -163,11 +176,11 @@ blocks:
           - type: figure
             image: images/redoxreihe.svg
             alt:
-              de: "Die Redoxreihe: Mg, Al, Zn, Fe, Cu, Ag, Au. Links unedel, rechts edel."
-              en: "The redox series: Mg, Al, Zn, Fe, Cu, Ag, Au. Base on the left, noble on the right."
+              de: "Die Redoxreihe, von oben nach unten: Au, Ag, Cu, Fe, Zn, Al, Mg. Oben edel, unten unedel."
+              en: "The redox series, from top to bottom: Au, Ag, Cu, Fe, Zn, Al, Mg. Noble at the top, base at the bottom."
             caption:
-              de: "**Stoff.** Links unedel, rechts edel."
-              en: "**Substance.** Base on the left, noble on the right."
+              de: "**Stoff.** Oben edel, unten unedel."
+              en: "**Substance.** Noble at the top, base at the bottom."
             source: { de: eigene Zeichnung, en: own drawing }
             licence: CC0-1.0
         options:
@@ -175,35 +188,35 @@ blocks:
             correct: false
             info:
               {
-                de: "Vergleiche die Plätze: Welches Metall steht weiter links?",
-                en: "Compare the positions: which metal is further left?",
+                de: "Vergleiche die Plätze: Welches Metall steht weiter unten?",
+                en: "Compare the positions: which metal is lower?",
               }
           - text: { de: "Magnesium und Kupferoxid", en: "Magnesium and copper oxide" }
             correct: true
-            info: { de: "Magnesium steht weit links von Kupfer.", en: "Magnesium is far to the left of copper." }
+            info: { de: "Magnesium steht weit unter Kupfer.", en: "Magnesium is far below copper." }
           - text: { de: "Aluminium und Silberoxid", en: "Aluminium and silver oxide" }
             correct: true
-            info: { de: "Aluminium steht weit links von Silber.", en: "Aluminium is far to the left of silver." }
+            info: { de: "Aluminium steht weit unter Silber.", en: "Aluminium is far below silver." }
           - text: { de: "Kupfer und Zinkoxid", en: "Copper and zinc oxide" }
             correct: false
             info:
               {
-                de: "Vergleiche die Plätze: Welches Metall steht weiter links?",
-                en: "Compare the positions: which metal is further left?",
+                de: "Vergleiche die Plätze: Welches Metall steht weiter unten?",
+                en: "Compare the positions: which metal is lower?",
               }
           - text: { de: "Eisen und Magnesiumoxid", en: "Iron and magnesium oxide" }
             correct: false
             info:
               {
-                de: "Vergleiche die Plätze: Welches Metall steht weiter links?",
-                en: "Compare the positions: which metal is further left?",
+                de: "Vergleiche die Plätze: Welches Metall steht weiter unten?",
+                en: "Compare the positions: which metal is lower?",
               }
           - text: { de: "Zink und Silberoxid", en: "Zinc and silver oxide" }
             correct: true
-            info: { de: "Zink steht links von Silber.", en: "Zinc is to the left of silver." }
+            info: { de: "Zink steht unter Silber.", en: "Zinc is below silver." }
         explanation:
-          de: "Es reagiert nur, wenn das freie Metall in der Reihe links vom Metall im Oxid steht."
-          en: "A reaction happens only if the free metal is left of the metal in the oxide."
+          de: "Es reagiert nur, wenn das freie Metall in der Reihe unter dem Metall im Oxid steht."
+          en: "A reaction happens only if the free metal is below the metal in the oxide."
         hint:
           de: "Such in jedem Paar beide Metalle in der Reihe. Das Oxid nennt sein Metall im Namen."
           en: "Find both metals of each pair in the series. The oxide names its metal."
@@ -287,16 +300,16 @@ blocks:
         mistakes:
           - value: "3 - min(1, max(0, a.rang - m.rang)) - min(1, max(0, b.rang - m.rang)) - min(1, max(0, c.rang - m.rang))"
             message:
-              de: "Prüfe die Richtung: Ein Metall nimmt nur Oxiden rechts von ihm den Sauerstoff weg."
-              en: "Check the direction: a metal takes oxygen only from oxides to its right."
+              de: "Prüfe die Richtung: Ein Metall nimmt nur Oxiden von Metallen über ihm den Sauerstoff weg."
+              en: "Check the direction: a metal takes oxygen only from oxides of metals above it."
         hint:
-          de: "Prüfe jedes Oxid einzeln: Steht {{m.name}} in der Redoxreihe links vom Metall im Oxid?"
-          en: "Check each oxide on its own: is {{m.name}} left of the metal in the oxide in the redox series?"
+          de: "Prüfe jedes Oxid einzeln: Steht {{m.name}} in der Redoxreihe unter dem Metall im Oxid?"
+          en: "Check each oxide on its own: is {{m.name}} below the metal in the oxide in the redox series?"
         steps:
           - de: "Vergleiche {{m.symbol}} mit {{a.symbol}}, {{b.symbol}}, {{c.symbol}}."
             en: "Compare {{m.symbol}} with {{a.symbol}}, {{b.symbol}}, {{c.symbol}}."
-          - de: "Metalle rechts von {{m.symbol}}: {{answer}}."
-            en: "Metals right of {{m.symbol}}: {{answer}}."
+          - de: "Metalle über {{m.symbol}}: {{answer}}."
+            en: "Metals above {{m.symbol}}: {{answer}}."
       - type: multiple-choice
         id: edel-oder-unedel
         text:
@@ -309,7 +322,7 @@ blocks:
                 en: "A metal that takes oxygen from zinc oxide is a base metal.",
               }
             correct: true
-            info: { de: "Links von Zink stehen nur unedle Metalle.", en: "Only base metals are left of zinc." }
+            info: { de: "Unter Zink stehen nur unedle Metalle.", en: "Only base metals are below zinc." }
           - text:
               {
                 de: "Zink ist edel, weil ein Zinkdach viele Jahre im Regen hält.",
@@ -374,31 +387,31 @@ blocks:
       - type: ordering
         id: wo-steht-chrom
         text:
-          de: "Neu dabei ist Chrom. Zwei Versuche: Aluminium nimmt Chromoxid den Sauerstoff weg. Chrom nimmt Eisenoxid den Sauerstoff weg. Ordne von unedel (oben, im Bild der Reihe links) nach edel (unten)."
-          en: "Chromium is new. Two experiments: aluminium takes oxygen from chromium oxide. Chromium takes oxygen from iron oxide. Order from base (top, on the left in the picture) to noble (bottom)."
+          de: "Neu dabei ist Chrom. Zwei Versuche: Aluminium nimmt Chromoxid den Sauerstoff weg. Chrom nimmt Eisenoxid den Sauerstoff weg. Ordne wie in der Redoxreihe: edel oben, unedel unten."
+          en: "Chromium is new. Two experiments: aluminium takes oxygen from chromium oxide. Chromium takes oxygen from iron oxide. Order as in the redox series: noble at the top, base at the bottom."
         material:
           - type: figure
             image: images/redoxreihe.svg
             alt:
-              de: "Die Reihe ohne Chrom: Mg, Al, Zn, Fe, Cu, Ag, Au. Links unedel, rechts edel."
-              en: "The series without chromium: Mg, Al, Zn, Fe, Cu, Ag, Au. Base on the left, noble on the right."
+              de: "Die Reihe ohne Chrom, von oben nach unten: Au, Ag, Cu, Fe, Zn, Al, Mg. Oben edel, unten unedel."
+              en: "The series without chromium, from top to bottom: Au, Ag, Cu, Fe, Zn, Al, Mg. Noble at the top, base at the bottom."
             caption:
-              de: "**Stoff.** Links unedel, rechts edel."
-              en: "**Substance.** Base on the left, noble on the right."
+              de: "**Stoff.** Oben edel, unten unedel."
+              en: "**Substance.** Noble at the top, base at the bottom."
             source: { de: eigene Zeichnung, en: own drawing }
             licence: CC0-1.0
         items:
-          - { de: Aluminium, en: Aluminium }
-          - { de: Chrom, en: Chromium }
-          - { de: Eisen, en: Iron }
-          - { de: Kupfer, en: Copper }
           - { de: Silber, en: Silver }
+          - { de: Kupfer, en: Copper }
+          - { de: Eisen, en: Iron }
+          - { de: Chrom, en: Chromium }
+          - { de: Aluminium, en: Aluminium }
         explanation:
-          de: "Wer dem anderen den Sauerstoff wegnimmt, steht davor."
-          en: "Whoever takes the oxygen from the other comes first."
+          de: "Wer dem anderen den Sauerstoff wegnimmt, steht darunter."
+          en: "Whoever takes the oxygen from the other stands below it."
         hint:
-          de: "Lies jeden Versuch als „A steht vor B“. Eisen und Kupfer findest du in der Tabelle, Silber im Bild der Reihe."
-          en: "Read each experiment as “A comes before B”. The table tells you about iron and copper, the picture of the series about silver."
+          de: "Lies jeden Versuch als „A steht unter B“. Eisen und Kupfer findest du in der Tabelle, Silber im Bild der Reihe."
+          en: "Read each experiment as “A stands below B”. The table tells you about iron and copper, the picture of the series about silver."
       - type: text
         text:
           de: "Geschafft! Rückblick: Sauerstoff wechselt den Partner. Wer ihn aufnimmt, wird oxidiert, wer ihn abgibt, reduziert. Und die Redoxreihe sagt, in welche Richtung er wandert. Offen bleibt: Gibt es Redoxreaktionen ganz ohne Sauerstoff? Das klärt das nächste Kapitel."

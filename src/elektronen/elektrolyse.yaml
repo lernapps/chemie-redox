@@ -42,8 +42,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Diesen Versuch zeigt eine Lehrkraft. Zwei Stäbe aus **Graphit**, einer Form von Kohlenstoff, die Strom leitet, stehen in Zinkiodid-Lösung an einer Spannungsquelle, einem Netzgerät. Nach einiger Zeit ist der Stab 1 grau überzogen. Am Stab 2 wird die Lösung braun, und die braune Lösung sinkt nach unten."
-          en: "A teacher demonstrates this experiment. Two rods of **graphite**, a form of carbon that conducts current, stand in zinc iodide solution, connected to a voltage source, a power supply. After a while rod 1 has a grey coating. At rod 2 the solution turns brown, and the brown solution sinks."
+          de: "Diesen Versuch zeigt eine Lehrkraft. Zuerst die Sicherheit."
+          en: "A teacher demonstrates this experiment. Safety comes first."
       - type: vue-component
         component: GefahrAnzeige
         props:
@@ -67,6 +67,10 @@ blocks:
         nojs:
           de: "Schutzbrille tragen. Zinkiodid (fest), Achtung: reizt Haut, Augen und Atemwege; sehr giftig für Wasserlebewesen. Iod, Gefahr: gesundheitsschädlich beim Verschlucken, Einatmen und auf der Haut; reizend; schädigt bei längerer Aufnahme die Schilddrüse; sehr giftig für Wasserlebewesen. Mach den Versuch nicht selbst nach."
           en: "Wear safety goggles. Zinc iodide (solid), warning: irritates skin, eyes and airways; very toxic to aquatic life. Iodine, danger: harmful if swallowed, inhaled or on the skin; irritant; damages the thyroid with repeated intake; very toxic to aquatic life. Do not repeat this experiment yourself."
+      - type: text
+        text:
+          de: "Zwei Stäbe aus **Graphit**, einer Form von Kohlenstoff, die Strom leitet, stehen in Zinkiodid-Lösung an einer Spannungsquelle, einem Netzgerät. Nach einiger Zeit ist der Stab 1 grau überzogen. Am Stab 2 wird die Lösung braun, und die braune Lösung sinkt nach unten."
+          en: "Two rods of **graphite**, a form of carbon that conducts current, stand in zinc iodide solution, connected to a voltage source, a power supply. After a while rod 1 has a grey coating. At rod 2 the solution turns brown, and the brown solution sinks."
       - type: figure
         image: images/zinkiodid-versuch.svg
         alt:
@@ -212,11 +216,11 @@ blocks:
           - type: figure
             image: images/redoxreihe.svg
             alt:
-              de: "Die Redoxreihe: Mg, Al, Zn, Fe, Cu, Ag, Au. Links unedel, rechts edel."
-              en: "The redox series: Mg, Al, Zn, Fe, Cu, Ag, Au. Base on the left, noble on the right."
+              de: "Die Redoxreihe, von oben nach unten: Au, Ag, Cu, Fe, Zn, Al, Mg. Oben edel, unten unedel."
+              en: "The redox series, from top to bottom: Au, Ag, Cu, Fe, Zn, Al, Mg. Noble at the top, base at the bottom."
             caption:
-              de: "**Stoff.** Links unedel, rechts edel."
-              en: "**Substance.** Base on the left, noble on the right."
+              de: "**Stoff.** Oben edel, unten unedel."
+              en: "**Substance.** Noble at the top, base at the bottom."
             source: { de: eigene Zeichnung, en: own drawing }
             licence: CC0-1.0
         options:
@@ -228,8 +232,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Such Aluminium in der Redoxreihe: Auf welcher Seite steht es?",
-                en: "Find aluminium in the redox series: on which side is it?",
+                de: "Such Aluminium in der Redoxreihe: Steht es oben oder unten?",
+                en: "Find aluminium in the redox series: is it at the top or at the bottom?",
               }
           - text:
               {
@@ -261,8 +265,8 @@ blocks:
                 en: "Read the paragraph on melts: what is aluminium made from?",
               }
         explanation:
-          de: "Was in der Redoxreihe weit links steht, braucht viel Energie zum Zurückholen."
-          en: "What stands far left in the redox series needs much energy to get back."
+          de: "Was in der Redoxreihe weit unten steht, braucht viel Energie zum Zurückholen."
+          en: "What stands low in the redox series needs much energy to get back."
         hint:
           de: "Such Aluminium in der Redoxreihe."
           en: "Find aluminium in the redox series."
@@ -305,21 +309,17 @@ blocks:
       - type: multiple-choice
         id: elektrolyse-abgeklemmt
         text:
-          de: "Nach der Elektrolyse von Zinkiodid klemmst du die Spannungsquelle ab. Die belegten Stäbe (Stab 1 mit Zink, Stab 2 mit Iod) verbindest du über einen kleinen Motor. Was stimmt jetzt? Wähle alle."
-          en: "After the electrolysis of zinc iodide you disconnect the voltage source. You connect the coated rods (rod 1 with zinc, rod 2 with iodine) through a small motor. What is true now? Choose all."
+          de: "Nach der Elektrolyse von Zinkiodid klemmst du die Spannungsquelle ab. Stab 1 ist mit Zink belegt, um Stab 2 ist noch braunes Iod in der Lösung. Du verbindest die Stäbe über einen kleinen Motor. Was stimmt jetzt? Wähle alle."
+          en: "After the electrolysis of zinc iodide you disconnect the voltage source. Rod 1 is coated with zinc, around rod 2 there is still brown iodine in the solution. You connect the rods through a small motor. What is true now? Choose all."
         options:
-          - text:
-              {
-                de: "Elektronen fließen vom Iod-Stab zum Zink-Stab",
-                en: "Electrons flow from the iodine rod to the zinc rod",
-              }
+          - text: { de: "Elektronen fließen von Stab 2 zu Stab 1", en: "Electrons flow from rod 2 to rod 1" }
             correct: false
             info:
               {
                 de: "Welcher Stoff gibt von selbst Elektronen ab? Dort starten sie.",
                 en: "Which substance gives electrons by itself? They start there.",
               }
-          - text: { de: "Der Zink-Stab ist jetzt der Minuspol", en: "The zinc rod is now the negative terminal" }
+          - text: { de: "Stab 1 ist jetzt der Minuspol", en: "Rod 1 is now the negative terminal" }
             correct: true
             info: { de: "Zink gibt Elektronen ab.", en: "Zinc gives away electrons." }
           - text:
@@ -330,20 +330,20 @@ blocks:
             correct: false
             info:
               {
-                de: "Schau, welche Stoffe jetzt an den Stäben sitzen.",
-                en: "Look at which substances are on the rods now.",
+                de: "Schau, welche Stoffe jetzt an den Stäben sind.",
+                en: "Look at which substances are at the rods now.",
               }
-          - text: { de: "Am Zink-Stab läuft jetzt die Reduktion", en: "Reduction now happens at the zinc rod" }
+          - text: { de: "An Stab 1 läuft jetzt die Reduktion", en: "Reduction now happens at rod 1" }
             correct: false
             info:
               {
                 de: "Was tut Zink, wenn Zink und Iod von selbst reagieren?",
                 en: "What does zinc do when zinc and iodine react by themselves?",
               }
-          - text: { de: "Am Zink-Stab entstehen wieder Zink-Ionen", en: "Zinc ions form again at the zinc rod" }
+          - text: { de: "An Stab 1 entstehen wieder Zink-Ionen", en: "Zinc ions form again at rod 1" }
             correct: true
             info: { de: "Zink wird oxidiert.", en: "Zinc is oxidised." }
-          - text: { de: "Am Iod-Stab läuft jetzt die Reduktion", en: "Reduction now happens at the iodine rod" }
+          - text: { de: "An Stab 2 läuft jetzt die Reduktion", en: "Reduction now happens at rod 2" }
             correct: true
             info: { de: "Iod nimmt Elektronen auf.", en: "Iodine takes electrons." }
         explanation:

@@ -30,7 +30,7 @@ Keine Klassenstufe in Titel, Texten, README oder Katalog.
   `welche-paare`, `oxide-zaehlen` (`generated`), `edel-oder-unedel`, `hochofen-aufgaben`, `wo-steht-chrom` (leicht nach
   schwer, Nachtrag 3). Aufbau: Thermit (Bild, nur zeigen), Ergebnistabelle, Redoxreihe, eigener Abschnitt `hochofen`
   (eigene SVG), Übungen, Rückblick. Kein C-02: es hat keinen Tiegel.
-- Selbsteinschätzung: `selfAssessment` in `<kapitel>/chapter.yaml`, 3 Übungen je Seite (Kapitel 1 steht).
+- Selbsteinschätzung: `selfAssessment` in `<kapitel>/chapter.yaml`, 3 Übungen je Seite (beide Kapitel).
 
 Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauende Session und trägt sie hier nach.
 
@@ -39,7 +39,7 @@ Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauend
   Vorher-Nachher-Tabelle (zwei Spalten, passt bei 360 px), `definition` Oxid, C-06, C-04 mit `fest: true`,
   `definition`-Blöcke, Merkkasten.
 - Kapitel 2: nach der Erklärung von leicht nach schwer (Nachtrag 3), Reihenfolge wie hier.
-- `elektronen/elektronenuebergang`: `kupfer-in-silberloesung`, `rollen-zink-kupfer`,
+- `elektronen/elektronenuebergang`: `zinkoxid-als-elektronen`, `kupfer-in-silberloesung`, `rollen-zink-kupfer`,
   `redox-ohne-sauerstoff`, `atome-fuer-ionen` (`generated`, `src/data/ionen.yaml`).
 - `elektronen/galvanisches-element`: `weg-elektron`,
   `magnesium-kupfer`, `batterie-saetze`, `zelle-beschriften` (Cu/Ag).
@@ -80,16 +80,23 @@ Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauend
 | Reihe | edle-und-unedle-metalle | `ordering` ohne Zahlen; `generated` „reagiert das Paar?“ mit `naiv(task)` | Eisen + Silberoxid | `src/data/redoxreihe.yaml` |
 | Teilgleichung | elektronenuebergang | `generated`: Zahl der e⁻ oder Koeffizient, `naiv(task)`; Rückmeldung nennt Fehler und Weg, nie das Ergebnis | Zn → Zn²⁺ + ? e⁻ | `src/data/redoxreihe.yaml` |
 | Zelle | galvanisches-element | `labelled-figure` (`legend: false`), `ordering` Weg des Elektrons | Daniell-Element | keine |
-| Vorhersage an Elektroden | elektrolyse | `generated` Produkte einer Schmelze, `naiv(task)` | MgCl₂-Schmelze | `src/data/salze.yaml` |
+| Vorhersage an Elektroden | elektrolyse | `generated` Produkte einer Schmelze, `naiv(task)` | MgCl₂-Schmelze | `src/data/schmelzen.yaml` |
 
 Generatoren: Test `test/generatoren-<kapitel>.test.ts` (naive Antworten je Generator dort eintragen), 67 Seeds, der naive Löser liegt in mindestens 70 % falsch, keine feste Antwort öfter als in 30 % richtig.
-`src/data/redoxreihe.yaml` in dieser Folge (unedel → edel): Mg, Al, Zn, Fe, Cu, Ag, Au.
+`src/data/redoxreihe.yaml`: rang von unedel (1) nach edel: Mg, Al, Zn, Fe, Cu, Ag, Au. Gezeigt und geordnet wird immer
+**edel oben, unedel unten** (Vorgabe des Issues): Bild, `ordering`, Rückmeldungen („über“, „unter“).
 „Reagiert das Paar?“ fragt als Anzahl (0–3 von drei Oxiden), weil Ja/Nein zu leicht zu raten ist; Gold kommt darin
 nicht vor.
 
 ## Figures
 
 - Jedes Bild trägt die Marke Stoff (grün), Teilchen (blau) oder Formel (violett), immer mit dem Wort.
+- Die Brücke (`elektronenuebergang`): CuO + Fe als Sauerstoff- und als Elektronenübergabe, O²⁻ bleibt. Sie ist die
+  Leitidee; nicht kürzen.
+- Vermutung und Auflösung stehen bei 360×800 nie auf demselben Bildschirm: Sicherheit oder `VersuchAufdecken`
+  dazwischen; nach jeder Änderung an einer Seite mit Vermutung im Browser messen.
+- Gefahren der Lösungen (0,1 mol/L, Datenblätter): Kupfersulfat ITW 181271 und Zinksulfat Neofroxx LC-10664, beide
+  GHS07, GHS09, „Achtung“; Reste sammeln, nicht in den Ausguss.
 - C-06 `UebergabeAnzeige` (`docs/UebergabeAnzeige.md`) für jede Übergabe; `nojs` ist Pflicht.
 - Selbst gezeichnete SVG: Redoxreihe, Hochofen, Daniell-Element, Elektrolyse; lesbar bei 360 px und im Dunkelmodus, nie
   nur Farbe. Beschriftung sagt, worauf man schaut; `alt` sagt, was zu sehen ist; Aufgabenbilder zeigen nie die Antwort.

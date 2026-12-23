@@ -4,7 +4,7 @@
 import { ghs08 } from "./GefahrZeichen.ts";
 import { zeichen } from "./VersuchZeichen.ts";
 
-type Worte = { schutzbrille: string; ghs07: string; ghs08: string; ghs09: string; hinweis: string };
+type Worte = { schutzbrille: string; ghs07: string; ghs08?: string; ghs09: string; hinweis: string };
 
 defineProps<{ stoffe: { zeichen: ("ghs07" | "ghs08" | "ghs09")[]; text: string }[]; worte: Worte }>();
 

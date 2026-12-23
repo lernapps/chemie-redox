@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 1
-failedChecks: { accessible: 2, checks-pass: 22, explainer-readable-without-js: 1, links-resolve: 2, pages-reachable: 1 }
+failedChecks: { accessible: 2, checks-pass: 24, explainer-readable-without-js: 1, links-resolve: 2, pages-reachable: 1 }
 ---
 
 # Plan: chemie-redox, first version
@@ -370,6 +370,7 @@ page, which a link. -->
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [ ] Funde der Fachabnahme beheben: Brücke Sauerstoff-Elektronen, Vermutungen, Gefahrzeichen, Reihe umgedreht, abgeklemmte Elektrolyse
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] AP4: Kapitel sauerstoff: recap und edle-und-unedle-metalle; zeigt Redoxreihe und Hochofen
