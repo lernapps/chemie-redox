@@ -5,4 +5,14 @@ title:
 summary:
   de: Oxidation und Reduktion als Abgabe und Aufnahme von Sauerstoff.
   en: Oxidation and reduction as gaining and losing oxygen.
-pages: [das-brauchst-du, oxidation-und-reduktion]
+pages: [das-brauchst-du, oxidation-und-reduktion, edle-und-unedle-metalle]
+selfAssessment:
+  pages:
+    - exercises:
+        - /sauerstoff/oxidation-und-reduktion/#kohle-kupferoxid-saetze
+        - /sauerstoff/oxidation-und-reduktion/#teilvorgaenge
+        - /sauerstoff/oxidation-und-reduktion/#kohlenstoff-nimmt-auf
+    - exercises:
+        - /sauerstoff/edle-und-unedle-metalle/#chrom-einordnen
+        - /sauerstoff/edle-und-unedle-metalle/#oxide-zaehlen
+        - /sauerstoff/edle-und-unedle-metalle/#oxide-zaehlen

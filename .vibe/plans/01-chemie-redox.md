@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+failedChecks: { accessible: 2, checks-pass: 12, explainer-readable-without-js: 1, links-resolve: 2, pages-reachable: 1 }
 ---
 
 # Plan: chemie-redox, first version
@@ -220,7 +220,7 @@ Status der Karte: `draft`, ohne Review). Keiner der 5 Bausteine wird bisher von 
 | AP1 C-06 `UebergabeAnzeige` mit Logikmodul und Test (Ladung und Atomzahl) | fertig (`e985f72`) |
 | AP2 Inhaltsleitfaden `.agents/skills/app-content/SKILL.md` füllen | fertig |
 | AP3 Musterseite `sauerstoff/oxidation-und-reduktion`, Lerner- und Fachprüfung | Seite gebaut (de, en), Funde der Lerner-Prüfung eingearbeitet; Fachprüfung offen |
-| AP4 Kapitel 1 übrige Seiten (recap, edle-und-unedle-metalle) | offen |
+| AP4 Kapitel 1 übrige Seiten (recap, edle-und-unedle-metalle) | gebaut (de, en), Selbsteinschätzung Kapitel 1; Prüfungen offen. Einzelne Paare der Ergebnistabelle sind aus der Reihe abgeleitet, nicht je an einer Quelle belegt |
 | AP5 Kapitel 2 (recap, elektronenuebergang, galvanisches-element, elektrolyse) | offen |
 | AP6 C-02 und C-04 einsetzen | auf der Musterseite eingesetzt; übrige Seiten offen |
 | AP7 Selbsteinschätzung | offen |

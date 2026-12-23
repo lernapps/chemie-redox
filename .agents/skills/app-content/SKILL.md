@@ -26,6 +26,11 @@ Keine Klassenstufe in Titel, Texten, README oder Katalog.
 | elektronen | erklären, wie im galvanischen Element chemische Energie in elektrische umgewandelt wird | galvanisches-element | `elektronen/galvanisches-element` | labelled-figure, ordering, single-choice, multiple-choice |
 | elektronen | die Elektrolyse einer Salzlösung oder -schmelze als erzwungene Redoxreaktion beschreiben | elektrolyse | `elektronen/elektrolyse` | matching, generated, true-false, single-choice |
 
+- `sauerstoff/edle-und-unedle-metalle`: `wer-gewinnt`, `chrom-einordnen`, `welche-paare`, `oxide-zaehlen`
+  (`generated`), `hochofen-aufgaben`. Aufbau: Thermit (Bild, nur zeigen), Ergebnistabelle, Redoxreihe, Hochofen (eigene
+  SVG), Rückblick. Kein C-02: es hat keinen Tiegel.
+- Selbsteinschätzung: `selfAssessment` in `<kapitel>/chapter.yaml`, 3 Übungen je Seite (Kapitel 1 steht).
+
 Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauende Session und trägt sie hier nach.
 
 - `sauerstoff/oxidation-und-reduktion` (Musterseite): `woher-kupfer`, `magnesium-wasserdampf`,
@@ -65,8 +70,10 @@ Recap je Kapitel: `das-brauchst-du` (vorhanden). Exercise-ids vergibt die bauend
 | Zelle | galvanisches-element | `labelled-figure` (`legend: false`), `ordering` Weg des Elektrons | Daniell-Element | keine |
 | Vorhersage an Elektroden | elektrolyse | `generated` Produkte einer Schmelze, `naiv(task)` | MgCl₂-Schmelze | `src/data/salze.yaml` |
 
-Generatoren: 67 Seeds, der naive Löser liegt in mindestens 70 % falsch, keine feste Antwort öfter als in 30 % richtig.
+Generatoren: Test `test/generatoren-<kapitel>.test.ts` (naive Antworten je Generator dort eintragen), 67 Seeds, der naive Löser liegt in mindestens 70 % falsch, keine feste Antwort öfter als in 30 % richtig.
 `src/data/redoxreihe.yaml` in dieser Folge (unedel → edel): Mg, Al, Zn, Fe, Cu, Ag, Au.
+„Reagiert das Paar?“ fragt als Anzahl (0–3 von drei Oxiden), weil Ja/Nein zu leicht zu raten ist; Gold kommt darin
+nicht vor.
 
 ## Figures
 
@@ -96,7 +103,8 @@ Seilnacht, Uni Bayreuth). Nur Fakten, keine Sätze. Vor dem Schreiben noch offen
 ## Adding a chapter or round
 
 1. Baustein aus der Karte wählen, `requires` prüfen. 2. Recherche im Plan ergänzen. 3. `src/<kapitel>/chapter.yaml` und
-Seite anlegen, Seite in `pages` listen, Kapitel in `src/app.yaml`. 4. Übungen nach den Mustern. 5. Diese Datei
+Seite anlegen, Seite in `pages` listen, Kapitel in `src/app.yaml`, 1 bis 3 Übungen in
+`selfAssessment` aufnehmen (Skill `lernapps-explainer-self-assessment`). 4. Übungen nach den Mustern. 5. Diese Datei
 nachführen. 6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`. 7. Commit.
 
 ## Rules learned from mistakes
