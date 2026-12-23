@@ -51,7 +51,7 @@ Interaktiv: Vermute: Was liefert hier die elektrische Energie? Gespeicherter Str
 
 Das Voltmeter zeigt eine Spannung. Eine einzelne Zitrone bringt aber keine gewöhnliche Lampe oder LED zum Leuchten. Zum Nachmachen ist der Versuch harmlos; iss die Zitrone danach nicht mehr.
 
-Bild: Eine Zitrone mit einem grauen Zinkblech (Zn) und einem rötlichen Kupferblech (Cu), beide durch Drähte mit einem Voltmeter verbunden. Bildunterschrift: **Stoff.** Die Zitrone ist nur die Flüssigkeit, die leitet.
+Bild: Eine Zitrone mit einem grauen Zinkblech (Zn) und einem rötlichen Kupferblech (Cu), beide durch Drähte mit einem Voltmeter verbunden. Bildunterschrift: **Stoff.** Eine Zitrone mit Zinkblech (grau) und Kupferblech (rötlich).
 
 - **Spannung**: Sagt, wie stark Elektronen von einem Pol zum anderen gedrängt werden. Gemessen in Volt (V).
 
@@ -71,7 +71,7 @@ Interaktiv: Schutzbrille tragen. Kupfersulfat- und Zinksulfat-Lösung 0,1 mol/L,
 
 Interaktiv: Links steht ein Zinkblech in Zinksulfat-Lösung, rechts ein Kupferblech in Kupfersulfat-Lösung, dazwischen eine Trennwand. Ein Draht verbindet die Bleche über einen kleinen Motor. Elektronen fließen durch den Draht vom Zink zum Kupfer. Sulfat-Ionen wandern durch die Trennwand zum Zink. Am Zink (Anode, Minuspol): Zn → Zn²⁺ + 2 e⁻. Am Kupfer (Kathode, Pluspol): Cu²⁺ + 2 e⁻ → Cu.
 
-Ein Voltmeter zeigt hier etwa 1,1 V. Im Bild treibt der Strom einen Motor.
+Ohne Motor zeigt ein Voltmeter etwa 1,1 V.
 
 Elektronen wandern **durch den Draht**, nie durch die Lösung. In den Lösungen wandern Ionen: Sulfat-Ionen gehen durch die Trennwand zum Zink und gleichen die Ladung aus. Zn²⁺ wandert zur Kupfer-Seite.
 

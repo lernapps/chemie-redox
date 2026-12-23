@@ -81,7 +81,7 @@ Stoff: Metall in Salzlösung (nur gezeigt):
 - Kupfer | Ag⁺ | ja
 - Kupfer | Zn²⁺ | nein
 
-Elektronen gehen nur an Ionen edlerer Metalle.
+Von selbst gibt ein Metall Elektronen nur an Ionen edlerer Metalle ab.
 
 - **Donator und Akzeptor**: Der Donator gibt Elektronen ab, der Akzeptor nimmt sie auf.
 
@@ -89,13 +89,13 @@ Elektronen gehen nur an Ionen edlerer Metalle.
 
 - **Oxidationsmittel**: Der Akzeptor. Er heißt so, weil er den anderen oxidiert, und wird dabei selbst reduziert.
 
-Zurück zum Kupferoxid und Eisen: CuO + Fe → Cu + FeO. Oxide bestehen aus Ionen: CuO aus Cu²⁺ und O²⁻, FeO aus Fe²⁺ und O²⁻. Dieselbe Reaktion kannst du deshalb zweimal lesen.
+Zurück zum Kupferoxid und Eisen: CuO + Fe → Cu + FeO. Metalloxide wie diese bestehen aus Ionen: CuO aus Cu²⁺ und O²⁻, FeO aus Fe²⁺ und O²⁻. Dieselbe Reaktion kannst du deshalb zweimal lesen.
 
 Teilchen: eine Reaktion, zwei Blickweisen:
 - Sauerstoff wird übergeben | Elektronen werden übergeben
 - CuO gibt O ab | Cu²⁺ + 2 e⁻ → Cu
 - Fe nimmt O auf | Fe → Fe²⁺ + 2 e⁻
-- Das O wandert zum Eisen | O²⁻ bleibt, wie es ist
+- Das O wandert zum Eisen | O²⁻ bleibt unverändert
 
 **Merke: Nehmer und Geber: Was wird übergeben?**
 
@@ -130,7 +130,7 @@ Du kannst jetzt Elektronen verfolgen. Als Nächstes schickst du sie durch einen 
   - ✓ Zn²⁺ nimmt 2 e⁻ auf und wird reduziert – Aus dem Ion wird ein Atom.
   - ✗ Mg wird reduziert, weil es etwas aufnimmt – Was nimmt es auf? Bei Elektronen zählt nur e⁻.
   - ✓ Mg gibt 2 e⁻ ab und wird oxidiert – Aus dem Atom wird ein Ion.
-  - ✗ Ohne das O²⁻ gäbe es hier keine Redoxreaktion – Denk an den Eisennagel.
+  - ✗ Redox gibt es hier nur, weil Sauerstoff dabei ist – Denk an den Eisennagel.
   - ✓ Das O²⁻-Ion bleibt unverändert – Es wechselt nur den Partner.
 - Lösung: Zn²⁺ nimmt 2 e⁻ auf und wird reduziert; Mg gibt 2 e⁻ ab und wird oxidiert; Das O²⁻-Ion bleibt unverändert
 - Erklärung: Magnesium nimmt O auf und gibt Elektronen ab. Beides heißt: Es wird oxidiert.

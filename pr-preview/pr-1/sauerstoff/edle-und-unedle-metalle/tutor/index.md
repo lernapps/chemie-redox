@@ -53,13 +53,11 @@ Interaktiv: Vermute: Was passiert mit dem Sauerstoff? Er geht zum Aluminium, das
 
 Das zeigen nur Fachleute, mach es nie nach. Überlege erst, dann sieh dir den Versuch an.
 
-Interaktiv: Versuch (nur Fachleute): Das Pulver brennt grell, und flüssiges Eisen fließt heraus. Man nennt das Thermit-Verfahren. Weitere Versuche, Metall und Oxid erhitzt. Reaktion: Magnesium + Zinkoxid ja, Aluminium + Zinkoxid ja, Zink + Eisenoxid ja, Eisen + Kupferoxid ja. Keine Reaktion: Kupfer + Eisenoxid, Eisen + Aluminiumoxid.
-
-Silberoxid gibt seinen Sauerstoff schon beim Erhitzen ab, ohne zweites Metall. Silber hält ihn also noch schwächer als Kupfer.
+Interaktiv: Versuch (nur Fachleute): Das Pulver brennt grell, und flüssiges Eisen fließt heraus: Der Sauerstoff geht vom Eisenoxid zum Aluminium. Man nennt das Thermit-Verfahren. Weitere Versuche, Metall und Oxid erhitzt. Reaktion: Magnesium + Zinkoxid ja, Aluminium + Zinkoxid ja, Zink + Eisenoxid ja, Eisen + Kupferoxid ja. Keine Reaktion: Kupfer + Eisenoxid, Eisen + Aluminiumoxid. Silberoxid gibt seinen Sauerstoff schon beim Erhitzen ab, ohne zweites Metall. Silber hält ihn also noch schwächer als Kupfer.
 
 ### So erklärst du es
 
-Reagiert ein Paar, dann bindet das freie Metall Sauerstoff **stärker** als das Metall im Oxid. So entsteht die **Redoxreihe**: Oben stehen die edlen, unten die unedlen Metalle. Ein Metall nimmt den Oxiden aller Metalle über ihm den Sauerstoff weg, unter ihm nicht.
+Interaktiv: Reagiert ein Paar, dann bindet das freie Metall Sauerstoff stärker als das Metall im Oxid. So entsteht die Redoxreihe: Oben stehen die edlen, unten die unedlen Metalle. Ein Metall nimmt den Oxiden aller Metalle über ihm den Sauerstoff weg, unter ihm nicht.
 
 - Aufgabe `reihe-bauen` (unten)
 
@@ -151,7 +149,7 @@ Geschafft! Rückblick: Sauerstoff wechselt den Partner. Wer ihn aufnimmt, wird o
 - Tipp der App: „Prüfe jedes Oxid einzeln: Steht {m.name} in der Redoxreihe unter dem Metall im Oxid?“
 - Lösungsweg:
   - Vergleiche {m.symbol} mit {a.symbol}, {b.symbol}, {c.symbol}.
-  - Metalle über {m.symbol}: {answer}.
+  - Von den drei Metallen stehen über {m.symbol}: {answer}.
 - Typische Fehler und was die App sagt:
   - F1: „Prüfe die Richtung: Ein Metall nimmt nur Oxiden von Metallen über ihm den Sauerstoff weg.“
 - Link zu Nummer n: `../?oxide-zaehlen=n&via=tutor#oxide-zaehlen`

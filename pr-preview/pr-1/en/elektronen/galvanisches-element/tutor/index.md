@@ -51,7 +51,7 @@ Interactive: Guess: what supplies the electrical energy here? Stored electricity
 
 The voltmeter shows a voltage. A single lemon, however, does not light an ordinary lamp or LED. The experiment is harmless to repeat; do not eat the lemon afterwards.
 
-Picture: A lemon with a grey zinc sheet (Zn) and a reddish copper sheet (Cu), both connected by wires to a voltmeter. Caption: **Substance.** The lemon is only the liquid that conducts.
+Picture: A lemon with a grey zinc sheet (Zn) and a reddish copper sheet (Cu), both connected by wires to a voltmeter. Caption: **Substance.** A lemon with a zinc sheet (grey) and a copper sheet (reddish).
 
 - **Voltage**: Tells how strongly electrons are pushed from one terminal to the other. Measured in volts (V).
 
@@ -71,7 +71,7 @@ Interactive: Wear safety goggles. Copper sulfate and zinc sulfate solution 0.1 m
 
 Interactive: On the left a zinc sheet stands in zinc sulfate solution, on the right a copper sheet in copper sulfate solution, with a porous wall between them. A wire connects the sheets through a small motor. Electrons flow through the wire from zinc to copper. Sulfate ions move through the wall towards the zinc. At the zinc (anode, negative): Zn → Zn²⁺ + 2 e⁻. At the copper (cathode, positive): Cu²⁺ + 2 e⁻ → Cu.
 
-A voltmeter reads about 1.1 V here. In the picture the current drives a motor.
+Without a motor, a voltmeter reads about 1.1 V.
 
 Electrons travel **through the wire**, never through the solution. In the solutions ions travel: sulfate ions pass through the wall towards the zinc and balance the charge. Zn²⁺ ions move too, towards the copper side.
 

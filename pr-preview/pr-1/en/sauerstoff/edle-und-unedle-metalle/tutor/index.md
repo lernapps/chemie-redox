@@ -53,13 +53,11 @@ Interactive: Guess: what happens to the oxygen? It moves to the aluminium, the i
 
 Only experts do this, never try it. Think first, then watch the experiment.
 
-Interactive: Experiment (experts only): the powder burns glaringly and liquid iron runs out. This is called the thermite process. More experiments, metal and oxide heated. Reaction: magnesium + zinc oxide yes, aluminium + zinc oxide yes, zinc + iron oxide yes, iron + copper oxide yes. No reaction: copper + iron oxide, iron + aluminium oxide.
-
-Silver oxide gives off its oxygen just by heating, with no second metal. So silver holds it even more weakly than copper.
+Interactive: Experiment (experts only): the powder burns glaringly and liquid iron runs out: the oxygen moves from the iron oxide to the aluminium. This is called the thermite process. More experiments, metal and oxide heated. Reaction: magnesium + zinc oxide yes, aluminium + zinc oxide yes, zinc + iron oxide yes, iron + copper oxide yes. No reaction: copper + iron oxide, iron + aluminium oxide. Silver oxide gives off its oxygen just by heating, with no second metal. So silver holds it even more weakly than copper.
 
 ### How to explain it
 
-If a pair reacts, the free metal binds oxygen **more strongly** than the metal in the oxide. This gives the **redox series** (activity series): Noble metals are at the top, base metals at the bottom. A metal takes oxygen from the oxides of all metals above it, not below it.
+Interactive: If a pair reacts, the free metal binds oxygen more strongly than the metal in the oxide. This gives the redox series (activity series): Noble metals are at the top, base metals at the bottom. A metal takes oxygen from the oxides of all metals above it, not below it.
 
 - Exercise `reihe-bauen` (below)
 
@@ -151,7 +149,7 @@ Done! Looking back: oxygen changes partners. Whoever takes it up is oxidised, wh
 - The app's hint: „Check each oxide on its own: is {m.name} below the metal in the oxide in the redox series?“
 - Steps of the solution:
   - Compare {m.symbol} with {a.symbol}, {b.symbol}, {c.symbol}.
-  - Metals above {m.symbol}: {answer}.
+  - Of the three metals, above {m.symbol}: {answer}.
 - Typical mistakes and what the app says:
   - F1: „Check the direction: a metal takes oxygen only from oxides of metals above it.“
 - Link to number n: `../?oxide-zaehlen=n&via=tutor#oxide-zaehlen`

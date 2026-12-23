@@ -81,7 +81,7 @@ Substance: metal in a salt solution (shown only):
 - Copper | Ag⁺ | yes
 - Copper | Zn²⁺ | no
 
-Electrons pass only to ions of nobler metals.
+By itself, a metal gives electrons only to ions of nobler metals.
 
 - **Donor and acceptor**: The donor gives electrons away, the acceptor takes them.
 
@@ -89,13 +89,13 @@ Electrons pass only to ions of nobler metals.
 
 - **Oxidising agent**: The acceptor. It is called this because it oxidises the other, and is itself reduced.
 
-Back to copper oxide and iron: CuO + Fe → Cu + FeO. Oxides consist of ions: CuO of Cu²⁺ and O²⁻, FeO of Fe²⁺ and O²⁻. So you can read the same reaction twice.
+Back to copper oxide and iron: CuO + Fe → Cu + FeO. Metal oxides like these consist of ions: CuO of Cu²⁺ and O²⁻, FeO of Fe²⁺ and O²⁻. So you can read the same reaction twice.
 
 Particles: one reaction, two views:
 - Oxygen is handed over | Electrons are handed over
 - CuO gives away O | Cu²⁺ + 2 e⁻ → Cu
 - Fe takes up O | Fe → Fe²⁺ + 2 e⁻
-- The O moves to the iron | O²⁻ stays as it is
+- The O moves to the iron | O²⁻ stays unchanged
 
 **Remember: Taker and giver: what is handed over?**
 
@@ -130,7 +130,7 @@ You can now follow electrons. Next you send them through a wire: that is how cur
   - ✓ Zn²⁺ takes 2 e⁻ and is reduced – The ion turns into an atom.
   - ✗ Mg is reduced because it takes something up – What does it take up? For electrons only e⁻ counts.
   - ✓ Mg gives away 2 e⁻ and is oxidised – The atom turns into an ion.
-  - ✗ Without the O²⁻ there would be no redox reaction here – Think of the iron nail.
+  - ✗ This is a redox reaction only because oxygen is involved – Think of the iron nail.
   - ✓ The O²⁻ ion stays unchanged – It only changes partners.
 - Solution: Zn²⁺ takes 2 e⁻ and is reduced; Mg gives away 2 e⁻ and is oxidised; The O²⁻ ion stays unchanged
 - Explanation: Magnesium takes up O and gives away electrons. Both mean: it is oxidised.
