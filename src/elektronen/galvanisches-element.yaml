@@ -79,8 +79,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht.\n\nAm Kupfer nehmen Oxonium-Ionen (H₃O⁺) aus dem sauren Saft die Elektronen auf: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. Die Zitrone liefert die leitende Flüssigkeit, nicht die Energie.\n\nDas **Oxonium-Ion** macht den Saft sauer. H₂ ist Wasserstoff."
-          en: "Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up.\n\nAt the copper, oxonium ions (H₃O⁺) from the sour juice take the electrons: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. The lemon supplies the conducting liquid, not the energy.\n\nThe **oxonium ion** makes the juice sour. H₂ is hydrogen."
+          de: "Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht.\n\nFließt Strom, nehmen am Kupfer vor allem Oxonium-Ionen (H₃O⁺) aus dem sauren Saft die Elektronen auf: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. Die Zitrone liefert die leitende Flüssigkeit, nicht die Energie.\n\nDas **Oxonium-Ion** macht den Saft sauer. H₂ ist Wasserstoff."
+          en: "Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up.\n\nWhen current flows, it is mainly oxonium ions (H₃O⁺) from the sour juice that take the electrons at the copper: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. The lemon supplies the conducting liquid, not the energy.\n\nThe **oxonium ion** makes the juice sour. H₂ is hydrogen."
       - type: text
         text:
           de: "Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Dazwischen ist eine Trennwand mit feinen Löchern, das **Diaphragma**. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode)."

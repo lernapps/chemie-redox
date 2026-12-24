@@ -168,8 +168,8 @@ Aus der Lernprüfung (`.vibe/lernpruefung.md`):
 - Haltepunkte nur mit der Antwort des Genehmigers abhaken; ein Zitat aus dem Auftrag ist keine Antwort (Gerüst).
 - „Geprüft“ und „gelesen“ nur für Geöffnetes; alles andere heißt ungeprüft (Gerüst).
 - Thermit und Versuche mit Gefahrstoffen nur zeigen: keine Mengen, keine Anleitung (Regeln §5).
-- Zitronenbatterie: Zink gibt Elektronen ab. Kupfer wird nicht verbraucht; an ihm nehmen Oxonium-Ionen die Elektronen
-  auf (2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O, Vorgabe des Auftraggebers). Die Zitrone liefert die leitende Flüssigkeit, nicht die
+- Zitronenbatterie: Zink gibt Elektronen ab. Kupfer wird nicht verbraucht; fließt Strom, nehmen an ihm vor allem
+  Oxonium-Ionen die Elektronen auf (2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O, Vorgabe des Auftraggebers). Die Zitrone liefert die leitende Flüssigkeit, nicht die
   Energie. „Die Metalle liefern“ ist falsch. Die Quellen sind sich nicht einig: Ohne Last (Voltmeter) reagiert dort
   wohl vor allem Luftsauerstoff (`.vibe/reviews/einstiege.md`); die Seite sagt nicht, dass er unbeteiligt ist.
 - Ein Einstieg nennt nicht, was der Versuch erst zeigt, auch nicht im Titel des Abschnitts.
