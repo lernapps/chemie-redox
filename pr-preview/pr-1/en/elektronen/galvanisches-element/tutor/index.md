@@ -65,7 +65,7 @@ Interactive: The answer follows right below.
 
 Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up.
 
-At the copper, oxonium ions (H₃O⁺) from the sour juice take the electrons: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. The lemon supplies the conducting liquid, not the energy.
+When current flows, it is mainly oxonium ions (H₃O⁺) from the sour juice that take the electrons at the copper: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. The lemon supplies the conducting liquid, not the energy.
 
 The **oxonium ion** makes the juice sour. H₂ is hydrogen.
 

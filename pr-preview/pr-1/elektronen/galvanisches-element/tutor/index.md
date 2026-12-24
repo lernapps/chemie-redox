@@ -65,7 +65,7 @@ Interaktiv: Die Auflösung folgt direkt darunter.
 
 Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht.
 
-Am Kupfer nehmen Oxonium-Ionen (H₃O⁺) aus dem sauren Saft die Elektronen auf: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. Die Zitrone liefert die leitende Flüssigkeit, nicht die Energie.
+Fließt Strom, nehmen am Kupfer vor allem Oxonium-Ionen (H₃O⁺) aus dem sauren Saft die Elektronen auf: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. Die Zitrone liefert die leitende Flüssigkeit, nicht die Energie.
 
 Das **Oxonium-Ion** macht den Saft sauer. H₂ ist Wasserstoff.
 
