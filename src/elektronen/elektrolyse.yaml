@@ -1,0 +1,374 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Elektrolyse
+  en: Electrolysis
+description:
+  de: Aus Metall und Iod ist ein Salz geworden. Wie holt man das Metall zurück?
+  en: Metal and iodine have turned into a salt. How do you get the metal back?
+competencies:
+  - elektrolyse
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: "Das Salz ist da, das Metall fehlt", en: "The salt is there, the metal is missing" }
+    blocks:
+      - type: text
+        text:
+          de: "Viele Dachrinnen sind aus dem Metall Zink. Aus Zink und **Iod**, einem dunklen, festen Stoff, ist von selbst ein Salz geworden. Das **Zinkiodid** ist in Wasser gelöst, vom Metall ist nichts zu sehen. Du willst das Zink wieder verwenden.\n\nAm Ende dieser Seite kannst du sagen, wie man die Reaktion umkehrt."
+          en: "Many roof gutters are made of the metal zinc. Zinc and **iodine**, a dark solid, have turned into a salt by themselves. This **zinc iodide** is dissolved in water, and no metal is in sight. You want to use the zinc again.\n\nBy the end of this page you can say how the reaction is reversed."
+      - type: vue-component
+        component: VermutungAnzeige
+        props:
+          frage:
+            { de: "Vermute: Wie bekommst du Zink und Iod zurück?", en: "Guess: how do you get zinc and iodine back?" }
+          optionen:
+            - text: { de: "Lange warten, bis sie sich umkehrt", en: "Wait long until it reverses" }
+            - text: { de: "Ein Kupferblech hineinstellen", en: "Put a copper sheet in" }
+            - text: { de: "Strom von außen hindurchschicken", en: "Send current through from outside" }
+            - text: { de: "Das Wasser ganz verdampfen lassen", en: "Let all of the water evaporate away" }
+          worte:
+            merken: { de: Vermutung merken, en: Save my guess }
+            notiert:
+              {
+                de: "Notiert. Ob du richtig liegst, zeigt dir diese Seite gleich.",
+                en: "Noted. This page will soon show you whether you are right.",
+              }
+        nojs:
+          de: "Vermute: Wie bekommst du Zink und Iod zurück? Lange warten, bis sie sich umkehrt / Ein Kupferblech hineinstellen / Strom von außen hindurchschicken / Das Wasser ganz verdampfen lassen. Merk dir deine Vermutung."
+          en: "Guess: how do you get zinc and iodine back? Wait long until it reverses / Put a copper sheet in / Send current through from outside / Let all of the water evaporate away. Keep your guess in mind."
+      - type: vue-component
+        component: SchrankeAnzeige
+        props:
+          knopf: { de: Versuch ansehen, en: Watch the experiment }
+        nojs:
+          de: "Die Auflösung folgt direkt darunter."
+          en: "The answer follows right below."
+  - type: section
+    id: beobachtung
+    title: { de: Das siehst du, en: What you see }
+    blocks:
+      - type: text
+        text:
+          de: "Diesen Versuch zeigt eine Lehrkraft. Zuerst die Sicherheit."
+          en: "A teacher demonstrates this experiment. Safety comes first."
+      - type: vue-component
+        component: GefahrAnzeige
+        props:
+          stoffe:
+            - zeichen: [ghs07, ghs09]
+              text:
+                de: "Zinkiodid (fest), Achtung: reizt Haut, Augen und Atemwege; sehr giftig für Wasserlebewesen."
+                en: "Zinc iodide (solid), warning: irritates skin, eyes and airways; very toxic to aquatic life."
+            - zeichen: [ghs07, ghs08, ghs09]
+              text:
+                de: "Iod, das hier entsteht, Gefahr: gesundheitsschädlich beim Verschlucken, Einatmen und auf der Haut; reizt Haut, Augen und Atemwege; schädigt bei längerer Aufnahme die Schilddrüse; sehr giftig für Wasserlebewesen."
+                en: "Iodine, which forms here, danger: harmful if swallowed, inhaled or on the skin; irritates skin, eyes and airways; damages the thyroid with repeated intake; very toxic to aquatic life."
+          worte:
+            schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+            ghs07: { de: Ausrufezeichen, en: Exclamation mark }
+            ghs08: { de: Gesundheitsgefahr, en: Health hazard }
+            ghs09: { de: Umweltgefahr, en: Environmental hazard }
+            hinweis:
+              de: "Mach den Versuch nicht selbst nach. Die Lösung wird danach gesammelt und kommt nicht in den Ausguss."
+              en: "Do not repeat this experiment yourself. The solution is collected afterwards and does not go down the drain."
+        nojs:
+          de: "Schutzbrille tragen. Zinkiodid (fest), Achtung: reizt Haut, Augen und Atemwege; sehr giftig für Wasserlebewesen. Iod, Gefahr: gesundheitsschädlich beim Verschlucken, Einatmen und auf der Haut; reizend; schädigt bei längerer Aufnahme die Schilddrüse; sehr giftig für Wasserlebewesen. Mach den Versuch nicht selbst nach."
+          en: "Wear safety goggles. Zinc iodide (solid), warning: irritates skin, eyes and airways; very toxic to aquatic life. Iodine, danger: harmful if swallowed, inhaled or on the skin; irritant; damages the thyroid with repeated intake; very toxic to aquatic life. Do not repeat this experiment yourself."
+      - type: text
+        text:
+          de: "Zwei Stäbe aus **Graphit**, einer Form von Kohlenstoff, die Strom leitet, stehen in Zinkiodid-Lösung an einer Spannungsquelle, einem Netzgerät. Nach einiger Zeit ist der Stab 1 grau überzogen. Am Stab 2 wird die Lösung braun, und die braune Lösung sinkt nach unten."
+          en: "Two rods of **graphite**, a form of carbon that conducts current, stand in zinc iodide solution, connected to a voltage source, a power supply. After a while rod 1 has a grey coating. At rod 2 the solution turns brown, and the brown solution sinks."
+      - type: figure
+        image: images/zinkiodid-versuch.svg
+        alt:
+          de: "Zwei dunkle Stäbe in einer Lösung, oben ein Kasten mit Minus- und Pluszeichen. Am Stab 1 (Minus) ein grauer Belag, am Stab 2 (Plus) braune Schlieren nach unten."
+          en: "Two dark rods in a solution, above them a box with minus and plus signs. A grey coating on rod 1 (minus), brown streaks falling from rod 2 (plus)."
+        caption:
+          de: "**Stoff.** Grau ist Zink, braun ist Iod."
+          en: "**Substance.** Grey is zinc, brown is iodine."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+  - type: section
+    id: deutung
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: text
+        text:
+          de:
+            "In der Lösung sind Zink-Ionen (Zn²⁺) und Iodid-Ionen (I⁻). Überlege zuerst: Welche Ionen wandern zum Minuspol? Dann vergleiche mit dem Bild.
+
+
+            Die Ionen nehmen an den Stäben Elektronen auf oder geben welche ab. Die Spannungsquelle pumpt die Elektronen und liefert so die Energie, um die Reaktion umzukehren."
+          en:
+            "The solution holds zinc ions (Zn²⁺) and iodide ions (I⁻). Think first: which ions move to the negative terminal? Then compare with the picture.
+
+
+            At the rods the ions take electrons or give them away. The voltage source pumps the electrons and so supplies the energy to reverse the reaction."
+      - type: vue-component
+        component: ElektrolyseAnzeige
+        props:
+          beschreibung:
+            de: "Zwei Graphitstäbe stehen in Zinkiodid-Lösung und sind mit einer Spannungsquelle verbunden. Am Stab am Minuspol liegt grauer Zink-Belag, am Stab am Pluspol ziehen braune Iod-Schlieren. Zink-Ionen wandern zum Minuspol, Iodid-Ionen zum Pluspol. Elektronen fließen von der Quelle zum linken Stab und vom rechten Stab zur Quelle."
+            en: "Two graphite rods stand in zinc iodide solution and are connected to a voltage source. The rod at the negative terminal has a grey zinc coating, brown streaks of iodine drift from the rod at the positive terminal. Zinc ions move to the negative terminal, iodide ions to the positive one. Electrons flow from the source to the left rod and from the right rod to the source."
+          worte:
+            teilchen: { de: Teilchen, en: Particles }
+            formel: { de: Formel, en: Formula }
+            quelle: { de: Spannungsquelle, en: voltage source }
+            graphit: { de: Graphit, en: graphite }
+            loesung: { de: Zinkiodid-Lösung, en: zinc iodide solution }
+            zink: { de: Zink (grau), en: zinc (grey) }
+            iod: { de: Iod (braun), en: iodine (brown) }
+            anode: { de: Anode (+), en: anode (+) }
+            kathode: { de: Kathode (−), en: cathode (−) }
+            oxidation: { de: Oxidation, en: oxidation }
+            reduktion: { de: Reduktion, en: reduction }
+        nojs:
+          de: "Zwei Graphitstäbe stehen in Zinkiodid-Lösung und sind mit einer Spannungsquelle verbunden. Am Stab am Minuspol liegt grauer Zink-Belag, am Stab am Pluspol ziehen braune Iod-Schlieren. Zink-Ionen wandern zum Minuspol, Iodid-Ionen zum Pluspol. Elektronen fließen von der Quelle zum linken Stab und vom rechten Stab zur Quelle. Kathode (Minuspol): Zn²⁺ + 2 e⁻ → Zn. Anode (Pluspol): 2 I⁻ → I₂ + 2 e⁻."
+          en: "Two graphite rods stand in zinc iodide solution and are connected to a voltage source. The rod at the negative terminal has a grey zinc coating, brown streaks of iodine drift from the rod at the positive terminal. Zinc ions move to the negative terminal, iodide ions to the positive one. Electrons flow from the source to the left rod and from the right rod to the source. Cathode (negative): Zn²⁺ + 2 e⁻ → Zn. Anode (positive): 2 I⁻ → I₂ + 2 e⁻."
+      - type: formula
+        formula: '\ce{Zn^2+ + 2I- -> Zn + I2}'
+      - type: definition
+        term: { de: Elektrolyse, en: Electrolysis }
+        explanation:
+          de: "Eine Redoxreaktion, die durch Strom erzwungen wird. Dabei wird eine gelöste oder geschmolzene Verbindung zerlegt."
+          en: "A redox reaction that electric current forces to happen. It splits up a dissolved or molten compound."
+      - type: definition
+        term: { de: Graphit, en: Graphite }
+        explanation:
+          de: "Eine Form von Kohlenstoff, die Strom leitet. Daraus macht man Elektroden."
+          en: "A form of carbon that conducts current. Electrodes are made of it."
+      - type: vue-component
+        component: TabelleAnzeige
+        props:
+          titel:
+            {
+              de: "Zwei Richtungen: galvanisches Element und Elektrolyse",
+              en: "Two directions: galvanic cell and electrolysis",
+            }
+          kopf:
+            - { de: "Merkmal", en: "Feature" }
+            - { de: "Element", en: "Cell" }
+            - { de: "Elektrolyse", en: "Electrolysis" }
+          zeilen:
+            - [
+                { de: "Reaktion", en: "Reaction" },
+                { de: "von selbst", en: "by itself" },
+                { de: "erzwungen", en: "forced" },
+              ]
+            - [
+                { de: "Energie", en: "Energy" },
+                { de: "liefert Strom", en: "delivers current" },
+                { de: "braucht Strom", en: "needs current" },
+              ]
+            - [{ de: "Anode", en: "Anode" }, { de: "Minuspol", en: "negative" }, { de: "Pluspol", en: "positive" }]
+        nojs:
+          de: "Zwei Richtungen: galvanisches Element und Elektrolyse. Merkmal: Reaktion; Element: von selbst; Elektrolyse: erzwungen. Merkmal: Energie; Element: liefert Strom; Elektrolyse: braucht Strom. Merkmal: Anode; Element: Minuspol; Elektrolyse: Pluspol."
+          en: "Two directions: galvanic cell and electrolysis. Feature: Reaction; Cell: by itself; Electrolysis: forced. Feature: Energy; Cell: delivers current; Electrolysis: needs current. Feature: Anode; Cell: negative; Electrolysis: positive."
+      - type: note
+        title: { de: Merke, en: Remember }
+        blocks:
+          - type: text
+            text:
+              de: "An der Anode läuft immer die Oxidation. Bei der Elektrolyse ist die Anode der **Pluspol**, im galvanischen Element der Minuspol."
+              en: "Oxidation always happens at the anode. In electrolysis the anode is the **positive** terminal, in a galvanic cell the negative one."
+      - type: text
+        text:
+          de: "Auch Salze, die man **schmilzt**, lassen sich zerlegen. So gewinnt man Aluminium: aus einer Schmelze mit Aluminiumoxid. Am Minuspol entsteht das Metall, am Pluspol das andere Element. Bei Aluminium ist der Pluspol aus Graphit: Der Sauerstoff reagiert dort gleich mit dem Kohlenstoff weiter."
+          en: "Salts that have been **melted** can be broken up too. That is how aluminium is made: from a melt with aluminium oxide. The metal forms at the negative terminal, the other element at the positive one. For aluminium the positive electrode is made of graphite: the oxygen reacts on with the carbon there straight away."
+      - type: note
+        title: { de: "Beispiel: Wie viel Chlor entsteht?", en: "Example: how much chlorine forms?" }
+        blocks:
+          - type: text
+            text:
+              de: |
+                Eine Schmelze aus Magnesiumchlorid (Mg²⁺, Cl⁻) liefert am Minuspol 6 Magnesium-Atome. Zähle Elektronen:
+
+                1. Minuspol: Jedes Mg²⁺ braucht 2 e⁻. Das sind zusammen 12 e⁻.
+                2. Pluspol: Jedes Cl⁻ gibt 1 e⁻. Also geben 12 Cl⁻-Ionen die 12 e⁻ ab.
+                3. Je zwei Chlor-Atome bilden ein Molekül: 6 Cl₂.
+
+                Bei Aluminiumoxid gibt jedes O²⁻-Ion 2 e⁻ ab.
+              en: |
+                A melt of magnesium chloride (Mg²⁺, Cl⁻) gives 6 magnesium atoms at the negative terminal. Count electrons:
+
+                1. Negative terminal: each Mg²⁺ needs 2 e⁻. That is 12 e⁻ altogether.
+                2. Positive terminal: each Cl⁻ gives 1 e⁻. So 12 Cl⁻ ions give the 12 e⁻.
+                3. Two chlorine atoms form one molecule: 6 Cl₂.
+
+                With aluminium oxide, each O²⁻ ion gives 2 e⁻.
+  - type: section
+    id: uebung
+    title: { de: Jetzt du, en: Your turn }
+    blocks:
+      - type: matching
+        id: schmelze-elektroden
+        text:
+          de: "Eine Schmelze aus Kochsalz (Natriumchlorid, Na⁺ und Cl⁻) wird elektrolysiert. Was passiert wo?"
+          en: "A melt of table salt (sodium chloride, Na⁺ and Cl⁻) is electrolysed. What happens where?"
+        pairs:
+          - left: { de: Minuspol, en: Negative terminal }
+            right: { de: "Na⁺ + e⁻ → Na", en: "Na⁺ + e⁻ → Na" }
+          - left: { de: Pluspol, en: Positive terminal }
+            right: { de: "2 Cl⁻ → Cl₂ + 2 e⁻", en: "2 Cl⁻ → Cl₂ + 2 e⁻" }
+          - left: { de: Anode, en: Anode }
+            right: { de: Oxidation, en: Oxidation }
+          - left: { de: Kathode, en: Cathode }
+            right: { de: Reduktion, en: Reduction }
+        distractors:
+          - { de: "Na → Na⁺ + e⁻", en: "Na → Na⁺ + e⁻" }
+          - { de: "Cl₂ + 2 e⁻ → 2 Cl⁻", en: "Cl₂ + 2 e⁻ → 2 Cl⁻" }
+        explanation:
+          de: "Positive Ionen wandern zum Minuspol und werden reduziert, negative zum Pluspol und werden oxidiert."
+          en: "Positive ions move to the negative terminal and are reduced, negative ones to the positive terminal and are oxidised."
+        hint:
+          de: "Gegensätze ziehen sich an. Wer am Pol Elektronen abgibt, wird oxidiert."
+          en: "Opposites attract. Whatever gives electrons at a terminal is oxidised."
+      - type: single-choice
+        id: aluminium-gewinnen
+        text:
+          de: "Warum holt man Aluminium nicht wie Eisen mit Kohlenstoffmonoxid aus dem Erz, sondern mit Strom?"
+          en: "Why is aluminium not obtained from its ore with carbon monoxide like iron, but with current?"
+        material:
+          - type: figure
+            image: images/redoxreihe.svg
+            alt:
+              de: "Die Redoxreihe, von oben nach unten: Au, Ag, Cu, Fe, Zn, Al, Mg. Oben edel, unten unedel."
+              en: "The redox series, from top to bottom: Au, Ag, Cu, Fe, Zn, Al, Mg. Noble at the top, base at the bottom."
+            caption:
+              de: "**Stoff.** Oben edel, unten unedel."
+              en: "**Substance.** Noble at the top, base at the bottom."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
+        options:
+          - text:
+              {
+                de: "Aluminium ist edler als Eisen und reagiert kaum",
+                en: "Aluminium is nobler than iron and hardly reacts",
+              }
+            correct: false
+            info:
+              {
+                de: "Such Aluminium in der Redoxreihe: Steht es oben oder unten?",
+                en: "Find aluminium in the redox series: is it at the top or at the bottom?",
+              }
+          - text:
+              {
+                de: "Strom kann an einer Redoxreaktion nicht teilnehmen",
+                en: "Current cannot take part in a redox reaction",
+              }
+            correct: false
+            info:
+              {
+                de: "Überleg, was bei einer Elektrolyse mit den Elektronen geschieht.",
+                en: "Think about what happens to the electrons in electrolysis.",
+              }
+          - text:
+              {
+                de: "Aluminium hält seinen Sauerstoff fester als Eisen",
+                en: "Aluminium holds its oxygen more tightly than iron",
+              }
+            correct: true
+            info: { de: "Strom liefert genug Energie dafür.", en: "Current supplies enough energy for this." }
+          - text:
+              {
+                de: "Im Erz von Aluminium steckt gar kein Sauerstoff",
+                en: "There is no oxygen at all in aluminium ore",
+              }
+            correct: false
+            info:
+              {
+                de: "Lies den Absatz zur Schmelze: Woraus gewinnt man Aluminium?",
+                en: "Read the paragraph on melts: what is aluminium made from?",
+              }
+        explanation:
+          de: "Was in der Redoxreihe weit unten steht, braucht viel Energie zum Zurückholen."
+          en: "What stands low in the redox series needs much energy to get back."
+        hint:
+          de: "Such Aluminium in der Redoxreihe."
+          en: "Find aluminium in the redox series."
+      - type: generated
+        id: schmelze-produkte
+        given:
+          s: { pick: 1, from: { data: schmelzen } }
+          m: { oneOf: [4, 8, 12, 16, 20, 24, 28] }
+        task:
+          text:
+            de: "Eine Schmelze mit {{s.name}}, Ionen {{s.ionen}}, wird elektrolysiert. Am Minuspol entstehen {{m}} {{s.metall}}-Atome. {{s.frage}}"
+            en: "A melt containing {{s.name}}, ions {{s.ionen}}, is electrolysed. {{m}} {{s.metall}} atoms form at the negative terminal. {{s.frage}}"
+        answer:
+          value: "m * s.z / s.e"
+          compare: { number: { format: integer, unit: { de: Teilchen, en: particles } } }
+        mistakes:
+          # Der Zusatz schiebt den Fehlerwert dort weg, wo er zufällig richtig wäre.
+          - value: "m * s.z + max(0, 2 - s.e) * 100 * m"
+            message:
+              de: "Das ist die Zahl der Elektronen. Für jedes gesuchte Teilchen werden aber mehrere abgegeben."
+              en: "That is the number of electrons. But several are given away for each particle you are looking for."
+          - value: "m + max(0, 1 - max(s.z - s.e, s.e - s.z)) * 100 * m"
+            message:
+              de: "Es müssen nicht gleich viele Teilchen sein wie Metall-Atome. Zähle die Elektronen."
+              en: "There need not be as many particles as metal atoms. Count the electrons."
+          - value: "m * s.e / s.z + max(0, 1 - max(s.z - s.e, s.e - s.z)) * 100 * m"
+            message:
+              de: "Das Verhältnis ist umgedreht. Rechne erst die Elektronen am Minuspol aus, dann teile sie auf."
+              en: "The ratio is upside down. First work out the electrons at the negative terminal, then share them out."
+        hint:
+          de: "Geh wie im Beispiel vor: erst die Elektronen am Minuspol, dann die Elektronen für jedes gesuchte Teilchen."
+          en: "Follow the example: first the electrons at the negative terminal, then the electrons for each particle you are looking for."
+        steps:
+          - de: "Elektronen je {{s.metall}}-Ion: {{s.z}}. Für {{m}} Atome braucht der Minuspol also {{m}} · {{s.z}} Elektronen."
+            en: "Electrons per {{s.metall}} ion: {{s.z}}. So for {{m}} atoms the negative terminal needs {{m}} · {{s.z}} electrons."
+          - de: "Am Pluspol gilt: {{s.abgabe}}."
+            en: "At the positive terminal: {{s.abgabe}}."
+          - de: "{{m}} · {{s.z}} : {{s.e}} = {{answer}}"
+            en: "{{m}} · {{s.z}} ÷ {{s.e}} = {{answer}}"
+      - type: multiple-choice
+        id: elektrolyse-abgeklemmt
+        text:
+          de: "Nach der Elektrolyse von Zinkiodid klemmst du die Spannungsquelle ab. Stab 1 ist mit Zink belegt, um Stab 2 ist noch braunes Iod in der Lösung. Du verbindest die Stäbe über einen kleinen Motor. Was stimmt jetzt? Wähle alle."
+          en: "After the electrolysis of zinc iodide you disconnect the voltage source. Rod 1 is coated with zinc, around rod 2 there is still brown iodine in the solution. You connect the rods through a small motor. What is true now? Choose all."
+        options:
+          - text: { de: "Elektronen fließen von Stab 2 zu Stab 1", en: "Electrons flow from rod 2 to rod 1" }
+            correct: false
+            info:
+              {
+                de: "Welcher Stoff gibt von selbst Elektronen ab? Dort starten sie.",
+                en: "Which substance gives electrons by itself? They start there.",
+              }
+          - text: { de: "Stab 1 ist jetzt der Minuspol", en: "Rod 1 is now the negative terminal" }
+            correct: true
+            info: { de: "Zink gibt Elektronen ab.", en: "Zinc gives away electrons." }
+          - text:
+              {
+                de: "Der Motor kann ohne Spannungsquelle nicht laufen",
+                en: "Without the voltage source the motor cannot run",
+              }
+            correct: false
+            info:
+              {
+                de: "Schau, welche Stoffe jetzt an den Stäben sind.",
+                en: "Look at which substances are at the rods now.",
+              }
+          - text: { de: "An Stab 1 läuft jetzt die Reduktion", en: "Reduction now happens at rod 1" }
+            correct: false
+            info:
+              {
+                de: "Was tut Zink, wenn Zink und Iod von selbst reagieren?",
+                en: "What does zinc do when zinc and iodine react by themselves?",
+              }
+          - text: { de: "An Stab 1 entstehen wieder Zink-Ionen", en: "Zinc ions form again at rod 1" }
+            correct: true
+            info: { de: "Zink wird oxidiert.", en: "Zinc is oxidised." }
+          - text: { de: "An Stab 2 läuft jetzt die Reduktion", en: "Reduction now happens at rod 2" }
+            correct: true
+            info: { de: "Iod nimmt Elektronen auf.", en: "Iodine takes electrons." }
+        explanation:
+          de: "Jetzt ist es ein galvanisches Element: Zink gibt Elektronen ab (Anode, Minuspol), Iod nimmt sie auf. Die Richtung ist umgekehrt wie bei der Elektrolyse."
+          en: "Now it is a galvanic cell: zinc gives electrons (anode, negative), iodine takes them. The direction is the reverse of electrolysis."
+        hint:
+          de: "Zink und Iod reagieren von selbst. Wer gibt dabei Elektronen, wer nimmt sie? Leite daraus alles andere ab."
+          en: "Zinc and iodine react by themselves. Who gives electrons, who takes them? Work out the rest from that."
+      - type: text
+        text:
+          de: "Geschafft! Rückblick: Erst wechselte Sauerstoff den Partner, dann Elektronen. Von selbst läuft die Reaktion im galvanischen Element und liefert Strom. Die Elektrolyse zwingt sie zurück und braucht Strom."
+          en: "Done! Looking back: first oxygen changed partners, then electrons. In a galvanic cell the reaction runs by itself and delivers current. Electrolysis forces it back and needs current."

@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Elektronen wechseln den Partner
+  en: Electrons change partners
+summary:
+  de: "Eine Batterie liefert Strom. Dabei wandern winzige Teilchen, die Elektronen. Du verfolgst sie."
+  en: "A battery delivers current. Tiny particles called electrons move as it does. You follow them."
+pages: [das-brauchst-du, elektronenuebergang, galvanisches-element, elektrolyse]
+selfAssessment:
+  pages:
+    - exercises:
+        - /elektronen/elektronenuebergang/#rollen-zink-kupfer
+        - /elektronen/elektronenuebergang/#zinkoxid-als-elektronen
+        - /elektronen/elektronenuebergang/#atome-fuer-ionen
+    - exercises:
+        - /elektronen/galvanisches-element/#weg-elektron
+        - /elektronen/galvanisches-element/#batterie-saetze
+        - /elektronen/galvanisches-element/#zelle-beschriften
+    - exercises:
+        - /elektronen/elektrolyse/#schmelze-elektroden
+        - /elektronen/elektrolyse/#schmelze-produkte
+        - /elektronen/elektrolyse/#elektrolyse-abgeklemmt

@@ -1,0 +1,36 @@
+# Redoxreihe von unten (unedel, rang 1) nach oben (edel); gezeigt wird edel oben. rang 1 nimmt allen anderen den Sauerstoff weg.
+- rang: 1
+  symbol: Mg
+  name: { de: Magnesium, en: magnesium }
+  oxid: MgO
+  oxidname: { de: Magnesiumoxid, en: magnesium oxide }
+- rang: 2
+  symbol: Al
+  name: { de: Aluminium, en: aluminium }
+  oxid: Al₂O₃
+  oxidname: { de: Aluminiumoxid, en: aluminium oxide }
+- rang: 3
+  symbol: Zn
+  name: { de: Zink, en: zinc }
+  oxid: ZnO
+  oxidname: { de: Zinkoxid, en: zinc oxide }
+- rang: 4
+  symbol: Fe
+  name: { de: Eisen, en: iron }
+  oxid: Fe₂O₃
+  oxidname: { de: Eisenoxid, en: iron oxide }
+- rang: 5
+  symbol: Cu
+  name: { de: Kupfer, en: copper }
+  oxid: CuO
+  oxidname: { de: Kupferoxid, en: copper oxide }
+- rang: 6
+  symbol: Ag
+  name: { de: Silber, en: silver }
+  oxid: Ag₂O
+  oxidname: { de: Silberoxid, en: silver oxide }
+- rang: 7
+  symbol: Au
+  name: { de: Gold, en: gold }
+  oxid: Au₂O₃
+  oxidname: { de: Goldoxid, en: gold oxide }

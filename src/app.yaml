@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: chemie/chemische-reaktion
+title:
+  de: Redoxreaktionen
+  en: Redox reactions
+intro:
+  de: "In Kabeln steckt Kupfer. Woher kommt es? Dein Handy holt Strom aus der Batterie. Wie entsteht der? Du vermutest, verfolgst Versuche und löst Aufgaben."
+  en: "Cables contain copper. Where does it come from? Your phone gets current from its battery. How is it produced? You make guesses, follow experiments and solve tasks."
+languages: [de, en]
+chapters: [sauerstoff, elektronen]

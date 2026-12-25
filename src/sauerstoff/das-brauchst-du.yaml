@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Das brauchst du: Sauerstoff"
+  en: "What you need: oxygen"
+recap: [chemie/reaktionsgleichung-aufstellen, chemie/verbrennung, chemie/metalle-und-nichtmetalle]
+recapTitles:
+  chemie/reaktionsgleichung-aufstellen: { de: Reaktionsgleichungen aufstellen, en: Balancing chemical equations }
+  chemie/verbrennung: { de: Verbrennung, en: Combustion }
+  chemie/metalle-und-nichtmetalle: { de: Metalle und Nichtmetalle, en: Metals and non-metals }
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        - Reaktionsgleichungen aufstellen: Ich kann eine einfache Reaktionsgleichung aufstellen, bei der auf beiden Seiten gleich viele Atome stehen. Beispiel: 2 Mg + O₂ → 2 MgO, links und rechts 2 Mg und 2 O.
+        - Verbrennung: Ich kann eine Verbrennung als Reaktion mit Sauerstoff beschreiben und sagen, was zum Brennen nötig ist. Beispiel: Kohle braucht Sauerstoff und Hitze, um zu brennen.
+        - Metalle und Nichtmetalle: Ich kann Metalle, Nichtmetalle und Grenzfälle an ihren Eigenschaften und ihrem Platz im Periodensystem erkennen. Beispiel: Kupfer glänzt und leitet Strom, es ist ein Metall.
+      en: |
+        Can you do this already?
+
+        - Balancing chemical equations: I can write a simple equation with the same number of atoms on both sides. Example: 2 Mg + O₂ → 2 MgO, with 2 Mg and 2 O on each side.
+        - Combustion: I can describe burning as a reaction with oxygen and say what a fire needs. Example: coal needs oxygen and heat to burn.
+        - Metals and non-metals: I can recognise metals, non-metals and borderline cases by their properties and their place in the periodic table. Example: copper shines and conducts current, it is a metal.

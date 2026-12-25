@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Sauerstoff wechselt den Partner
+  en: Oxygen changes partners
+summary:
+  de: "In manchem Pulver ist Metall mit Sauerstoff verbunden. Du verfolgst, wie das Metall frei wird."
+  en: "In some powders a metal is joined with oxygen. You follow how the metal is set free."
+pages: [das-brauchst-du, oxidation-und-reduktion, edle-und-unedle-metalle]
+selfAssessment:
+  pages:
+    - exercises:
+        - /sauerstoff/oxidation-und-reduktion/#kohle-kupferoxid-saetze
+        - /sauerstoff/oxidation-und-reduktion/#teilvorgaenge
+        - /sauerstoff/oxidation-und-reduktion/#magnesium-brennt-weiter
+    - exercises:
+        - /sauerstoff/edle-und-unedle-metalle/#welche-paare
+        - /sauerstoff/edle-und-unedle-metalle/#hochofen-aufgaben
+        - /sauerstoff/edle-und-unedle-metalle/#wo-steht-chrom

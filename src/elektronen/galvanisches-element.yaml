@@ -1,0 +1,341 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das galvanische Element
+  en: The galvanic cell
+description:
+  de: Zwei Metalle stecken in einer Zitrone. Woher kommt die Spannung?
+  en: Two metals are stuck into a lemon. Where does the voltage come from?
+competencies:
+  - galvanisches-element
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Strom aus der Zitrone, en: Current from a lemon }
+    blocks:
+      - type: text
+        text:
+          de: "In eine Zitrone steckt jemand ein Blech aus Zink und eines aus Kupfer. Ein **Voltmeter** ist ein Messgerät und misst zwischen ihnen die **Spannung**. Spannung ist das, was Strom antreibt.\n\nAm Ende kannst du erklären, woher die Spannung kommt."
+          en: "Someone pushes a zinc sheet and a copper sheet into a lemon. A **voltmeter** is a measuring device and measures the **voltage** between them. Voltage is what drives a current.\n\nBy the end you can explain where the voltage comes from."
+      - type: vue-component
+        component: VermutungAnzeige
+        props:
+          frage:
+            {
+              de: "Vermute: Was liefert hier die elektrische Energie?",
+              en: "Guess: what supplies the electrical energy here?",
+            }
+          optionen:
+            - text: { de: "Gespeicherter Strom im Saft der Zitrone", en: "Stored electricity in the lemon juice" }
+            - text: { de: "Eine kleine Batterie in dem Voltmeter", en: "A small battery inside the voltmeter" }
+            - text: { de: "Eine chemische Reaktion an den Blechen", en: "A chemical reaction at the metal sheets" }
+          worte:
+            merken: { de: Vermutung merken, en: Save my guess }
+            notiert:
+              {
+                de: "Notiert. Ob du richtig liegst, zeigt dir diese Seite gleich.",
+                en: "Noted. This page will soon show you whether you are right.",
+              }
+        nojs:
+          de: "Vermute: Was liefert hier die elektrische Energie? Gespeicherter Strom im Saft der Zitrone / Eine kleine Batterie in dem Voltmeter / Eine chemische Reaktion an den Blechen. Merk dir deine Vermutung."
+          en: "Guess: what supplies the electrical energy here? Stored electricity in the lemon juice / A small battery inside the voltmeter / A chemical reaction at the metal sheets. Keep your guess in mind."
+  - type: section
+    id: beobachtung
+    title: { de: Das siehst du, en: What you see }
+    blocks:
+      - type: text
+        text:
+          de: "Die Bleche sind die **Pole**. Zwischen ihnen zeigt das Voltmeter eine Spannung. Eine einzelne Zitrone bringt aber keine gewöhnliche Lampe oder LED zum Leuchten. Der Versuch ist harmlos; iss die Zitrone nicht mehr."
+          en: "The sheets are the **terminals**. The voltmeter shows a voltage between them. A single lemon, however, does not light an ordinary lamp or LED. The experiment is harmless; do not eat the lemon afterwards."
+      - type: figure
+        image: images/zitronenbatterie.svg
+        alt:
+          de: "Eine Zitrone mit einem grauen Zinkblech (Zn) und einem rötlichen Kupferblech (Cu), beide durch Drähte mit einem Voltmeter verbunden."
+          en: "A lemon with a grey zinc sheet (Zn) and a reddish copper sheet (Cu), both connected by wires to a voltmeter."
+        caption:
+          de: "**Stoff.** Eine Zitrone mit Zinkblech (grau) und Kupferblech (rötlich)."
+          en: "**Substance.** A lemon with a zinc sheet (grey) and a copper sheet (reddish)."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: definition
+        term: { de: Spannung, en: Voltage }
+        explanation:
+          de: "Sagt, wie stark Elektronen von einem Pol zum anderen gedrängt werden. Gemessen in Volt (V)."
+          en: "Tells how strongly electrons are pushed from one terminal to the other. Measured in volts (V)."
+      - type: definition
+        term: { de: Elektrolyt, en: Electrolyte }
+        explanation:
+          de: "Eine Flüssigkeit mit Ionen, die Strom leitet, wie hier der Saft."
+          en: "A liquid with ions that conducts current, like the juice here."
+      - type: vue-component
+        component: SchrankeAnzeige
+        props:
+          knopf: { de: Erklärung ansehen, en: Show the explanation }
+        nojs:
+          de: "Die Auflösung folgt direkt darunter."
+          en: "The answer follows right below."
+  - type: section
+    id: deutung
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: text
+        text:
+          de: "Zink gibt Elektronen ab und geht als Zn²⁺ in den Saft. Das Kupfer wird dabei nicht verbraucht.\n\nFließt Strom, nehmen am Kupfer vor allem Oxonium-Ionen (H₃O⁺) aus dem sauren Saft die Elektronen auf: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. Die Zitrone liefert die leitende Flüssigkeit, nicht die Energie.\n\nDas **Oxonium-Ion** macht den Saft sauer. H₂ ist Wasserstoff."
+          en: "Zinc gives away electrons and goes into the juice as Zn²⁺. The copper is not used up.\n\nWhen current flows, it is mainly oxonium ions (H₃O⁺) from the sour juice that take the electrons at the copper: 2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O. The lemon supplies the conducting liquid, not the energy.\n\nThe **oxonium ion** makes the juice sour. H₂ is hydrogen."
+      - type: text
+        text:
+          de: "Im **Daniell-Element** sind die beiden Seiten getrennt: Zink steht in Zinksulfat-Lösung, Kupfer in Kupfersulfat-Lösung. Dazwischen ist eine Trennwand mit feinen Löchern, das **Diaphragma**. Jede Seite heißt **Halbzelle**. Hier ist Zink der Minuspol (Anode), Kupfer der Pluspol (Kathode)."
+          en: "In the **Daniell cell** the two sides are separated: zinc stands in zinc sulfate solution, copper in copper sulfate solution. Between them is a wall with very fine holes, the **diaphragm**. Each side is called a **half-cell**. Here zinc is the negative terminal (anode), copper the positive one (cathode)."
+      - type: vue-component
+        component: VermutungAnzeige
+        props:
+          frage:
+            {
+              de: "Vermute: Am Zink kommen Zn²⁺-Ionen in die Lösung, am Kupfer verschwinden Cu²⁺-Ionen. Was wandert durch die Trennwand zum Zink, damit die Ladung stimmt?",
+              en: "Guess: at the zinc Zn²⁺ ions enter the solution, at the copper Cu²⁺ ions disappear. What moves through the wall to the zinc so that the charge balances?",
+            }
+          optionen:
+            - text: { de: "Sulfat-Ionen", en: "Sulfate ions" }
+            - text: { de: "Elektronen", en: "Electrons" }
+            - text: { de: "Kupfer-Ionen", en: "Copper ions" }
+            - text: { de: "Zink-Atome", en: "Zinc atoms" }
+          worte:
+            merken: { de: Vermutung merken, en: Save my guess }
+            notiert:
+              {
+                de: "Notiert. Ob du richtig liegst, zeigt dir diese Seite gleich.",
+                en: "Noted. This page will soon show you whether you are right.",
+              }
+        nojs:
+          de: "Vermute: Am Zink kommen Zn²⁺-Ionen in die Lösung, am Kupfer verschwinden Cu²⁺-Ionen. Was wandert durch die Trennwand zum Zink, damit die Ladung stimmt? Sulfat-Ionen / Elektronen / Kupfer-Ionen / Zink-Atome. Merk dir deine Vermutung."
+          en: "Guess: at the zinc Zn²⁺ ions enter the solution, at the copper Cu²⁺ ions disappear. What moves through the wall to the zinc so that the charge balances? Sulfate ions / Electrons / Copper ions / Zinc atoms. Keep your guess in mind."
+      - type: vue-component
+        component: SchrankeAnzeige
+        props:
+          knopf: { de: Aufbau und Auflösung ansehen, en: Show set-up and answer }
+        nojs:
+          de: "Die Auflösung folgt direkt darunter."
+          en: "The answer follows right below."
+      - type: text
+        text:
+          de: "Im Labor nimmt man Lösungen mit 0,1 mol/L:"
+          en: "The lab uses solutions of 0.1 mol/L:"
+      - type: vue-component
+        component: GefahrAnzeige
+        props:
+          stoffe:
+            - zeichen: [ghs07, ghs09]
+              text:
+                de: "Kupfersulfat-Lösung 0,1 mol/L, Achtung: reizt die Augen stark; sehr giftig für Wasserlebewesen mit langer Wirkung."
+                en: "Copper sulfate solution 0.1 mol/L, warning: causes serious eye irritation; very toxic to aquatic life with long-lasting effects."
+            - zeichen: [ghs07, ghs09]
+              text:
+                de: "Zinksulfat-Lösung 0,1 mol/L, Achtung: reizt die Augen stark; giftig für Wasserlebewesen mit langer Wirkung."
+                en: "Zinc sulfate solution 0.1 mol/L, warning: causes serious eye irritation; toxic to aquatic life with long-lasting effects."
+          worte:
+            schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+            ghs07: { de: Ausrufezeichen, en: Exclamation mark }
+            ghs09: { de: Umweltgefahr, en: Environmental hazard }
+            hinweis:
+              de: "Reste sammeln, nicht in den Ausguss."
+              en: "Collect leftovers; do not pour them down the drain."
+        nojs:
+          de: "Schutzbrille tragen. Kupfersulfat- und Zinksulfat-Lösung 0,1 mol/L, Achtung: reizen die Augen stark; Kupfersulfat-Lösung sehr giftig, Zinksulfat-Lösung giftig für Wasserlebewesen mit langer Wirkung. Reste sammeln, nicht in den Ausguss."
+          en: "Wear safety goggles. Copper sulfate and zinc sulfate solution 0.1 mol/L, warning: cause serious eye irritation; copper sulfate solution very toxic, zinc sulfate solution toxic to aquatic life with long-lasting effects. Collect leftovers, not down the drain."
+      - type: vue-component
+        component: DaniellAnzeige
+        props:
+          beschreibung:
+            de: "Links steht ein Zinkblech in Zinksulfat-Lösung, rechts ein Kupferblech in Kupfersulfat-Lösung, dazwischen eine Trennwand. Ein Draht verbindet die Bleche über einen kleinen Motor. Elektronen fließen durch den Draht vom Zink zum Kupfer. Sulfat-Ionen wandern durch die Trennwand zum Zink."
+            en: "On the left a zinc sheet stands in zinc sulfate solution, on the right a copper sheet in copper sulfate solution, with a porous wall between them. A wire connects the sheets through a small motor. Electrons flow through the wire from zinc to copper. Sulfate ions move through the wall towards the zinc."
+          worte:
+            teilchen: { de: Teilchen, en: Particles }
+            formel: { de: Formel, en: Formula }
+            motor: { de: Motor, en: motor }
+            zink: { de: Zink, en: Zinc }
+            kupfer: { de: Kupfer, en: Copper }
+            zinkloesung: { de: Zinksulfat-Lösung, en: zinc sulfate solution }
+            kupferloesung: { de: Kupfersulfat-Lösung, en: copper sulfate solution }
+            trennwand: { de: Diaphragma, en: diaphragm }
+            anode: { de: Anode (−), en: anode (−) }
+            kathode: { de: Kathode (+), en: cathode (+) }
+            oxidation: { de: Oxidation, en: oxidation }
+            reduktion: { de: Reduktion, en: reduction }
+        nojs:
+          de: "Links steht ein Zinkblech in Zinksulfat-Lösung, rechts ein Kupferblech in Kupfersulfat-Lösung, dazwischen eine Trennwand. Ein Draht verbindet die Bleche über einen kleinen Motor. Elektronen fließen durch den Draht vom Zink zum Kupfer. Sulfat-Ionen wandern durch die Trennwand zum Zink. Am Zink (Anode, Minuspol): Zn → Zn²⁺ + 2 e⁻. Am Kupfer (Kathode, Pluspol): Cu²⁺ + 2 e⁻ → Cu."
+          en: "On the left a zinc sheet stands in zinc sulfate solution, on the right a copper sheet in copper sulfate solution, with a porous wall between them. A wire connects the sheets through a small motor. Electrons flow through the wire from zinc to copper. Sulfate ions move through the wall towards the zinc. At the zinc (anode, negative): Zn → Zn²⁺ + 2 e⁻. At the copper (cathode, positive): Cu²⁺ + 2 e⁻ → Cu."
+      - type: text
+        text:
+          de: "Ohne Motor zeigt ein Voltmeter etwa 1,1 V."
+          en: "Without a motor, a voltmeter reads about 1.1 V."
+      - type: text
+        text:
+          de:
+            "Elektronen wandern **durch den Draht**, nie durch die Lösung. Sulfat-Ionen gehen durch die Trennwand zum Zink und gleichen die Ladung aus. Zn²⁺ wandert zur Kupfer-Seite.
+
+
+            Die Reaktion läuft von selbst: Chemische Energie wird elektrisch. Eine Batterie speichert Stoffe, nicht Strom."
+          en:
+            "Electrons travel **through the wire**, never through the solution. Sulfate ions pass through the wall towards the zinc and balance the charge. Zn²⁺ ions move too, towards the copper side.
+
+
+            The reaction runs by itself: chemical energy turns electrical. A battery stores substances, not current."
+      - type: definition
+        term: { de: Oxonium-Ion, en: Oxonium ion }
+        explanation:
+          de: "H₃O⁺: Teilchen, das Lösungen sauer macht."
+          en: "H₃O⁺: the particle that makes solutions acidic."
+      - type: definition
+        term: { de: Galvanisches Element, en: Galvanic cell }
+        explanation:
+          de: "Zwei verschiedene Metalle in leitender Flüssigkeit; eine Redoxreaktion läuft von selbst und liefert Strom."
+          en: "Two different metals in a conducting liquid; a redox reaction runs by itself and delivers current."
+      - type: definition
+        term: { de: Halbzelle, en: Half-cell }
+        explanation:
+          de: "Eine Seite des Elements: ein Metall in seiner Salzlösung."
+          en: "One side of the cell: a metal in a solution of its salt."
+      - type: definition
+        term: { de: Anode, en: Anode }
+        explanation:
+          de: "Die Elektrode, an der die Oxidation läuft. Im galvanischen Element ist sie der Minuspol."
+          en: "The electrode where oxidation happens. In a galvanic cell it is the negative terminal."
+      - type: definition
+        term: { de: Kathode, en: Cathode }
+        explanation:
+          de: "Die Elektrode, an der die Reduktion läuft. Im galvanischen Element ist sie der Pluspol."
+          en: "The electrode where reduction happens. In a galvanic cell it is the positive terminal."
+      - type: definition
+        term: { de: Elektrode, en: Electrode }
+        explanation:
+          de: "Ein leitender Stab oder ein Blech, an dem Elektronen abgegeben oder aufgenommen werden."
+          en: "A conducting rod or sheet where electrons are given or taken."
+      - type: definition
+        term: { de: Diaphragma, en: Diaphragm }
+        explanation:
+          de: "Die poröse Trennwand: Ionen kommen durch, die Lösungen mischen sich kaum."
+          en: "The porous wall: ions pass, the solutions hardly mix."
+  - type: section
+    id: uebung
+    title: { de: Jetzt du, en: Your turn }
+    blocks:
+      - type: ordering
+        id: weg-elektron
+        text:
+          de: "Daniell-Element: Ordne den Weg eines Elektrons, vom Anfang (oben) bis zum Ziel."
+          en: "Daniell cell: order the path of an electron, from start (top) to destination."
+        items:
+          - { de: "Ein Zink-Atom gibt es ab", en: "A zinc atom gives it up" }
+          - { de: "Durch das Zinkblech", en: "Through the zinc" }
+          - { de: "Durch Draht und Motor", en: "Through wire and motor" }
+          - { de: "Ins Kupfer", en: "Into the copper" }
+          - { de: "Cu²⁺ nimmt es auf", en: "Cu²⁺ takes it" }
+        explanation:
+          de: "Der Weg geht immer durch den Draht, nie durch die Lösung."
+          en: "The path always goes through the wire, never through the solution."
+        hint:
+          de: "Wer gibt, steht am Anfang."
+          en: "The giver comes first."
+      - type: single-choice
+        id: magnesium-kupfer
+        text:
+          de: "Statt Zink steht Magnesium (in Magnesiumsulfat-Lösung) im Daniell-Element. Was stimmt?"
+          en: "Instead of zinc, magnesium (in magnesium sulfate solution) stands in the Daniell cell. What is true?"
+        options:
+          - text: { de: "Elektronen fließen vom Kupfer zum Magnesium", en: "Electrons flow from copper to magnesium" }
+            correct: false
+            info:
+              {
+                de: "Dann müsste Kupfer unedler sein als Magnesium.",
+                en: "Then copper would have to be less noble than magnesium.",
+              }
+          - text: { de: "Es fließt kein Strom, weil Zink fehlt", en: "No current flows without zinc" }
+            correct: false
+            info: { de: "Zwei verschiedene Metalle genügen.", en: "Two different metals are enough." }
+          - text: { de: "Elektronen fließen vom Magnesium zum Kupfer", en: "Electrons flow from magnesium to copper" }
+            correct: true
+            info: { de: "Magnesium ist noch unedler als Zink.", en: "Magnesium is even less noble than zinc." }
+          - text: { de: "Elektronen wandern durch die Trennwand", en: "Electrons move through the wall" }
+            correct: false
+            info: { de: "Durch die Trennwand gehen Ionen.", en: "Ions pass the wall." }
+        explanation:
+          de: "Das unedlere Metall ist die Anode, der Minuspol."
+          en: "The less noble metal is the anode, the negative terminal."
+        hint:
+          de: "Vergleiche die Plätze in der Redoxreihe."
+          en: "Compare their places in the redox series."
+      - type: multiple-choice
+        id: batterie-saetze
+        text:
+          de: "Welche Sätze über das Daniell-Element stimmen? Wähle alle."
+          en: "Which sentences about the Daniell cell are true? Choose all."
+        options:
+          - text: { de: "Es hat den Strom schon fertig gespeichert", en: "It has the current ready-made in store" }
+            correct: false
+            info:
+              {
+                de: "Gespeichert sind Stoffe, die reagieren können.",
+                en: "What is stored are substances that can react.",
+              }
+          - text:
+              {
+                de: "Ohne Draht läuft die Reaktion an den Blechen ebenso weiter",
+                en: "Without the wire the reaction at the sheets carries on just the same",
+              }
+            correct: false
+            info:
+              {
+                de: "Ohne Draht kommen die Elektronen nicht zum Kupfer.",
+                en: "Without the wire the electrons cannot reach the copper.",
+              }
+          - text:
+              {
+                de: "Es wandelt chemische Energie in elektrische um",
+                en: "It turns chemical energy into electrical energy",
+              }
+            correct: true
+            info: { de: "Die Redoxreaktion liefert die Energie.", en: "The redox reaction supplies the energy." }
+          - text:
+              { de: "Ist das Zink aufgebraucht, hört der Strom auf", en: "When the zinc is used up, the current stops" }
+            correct: true
+            info: { de: "Dann gibt niemand mehr Elektronen.", en: "Then nobody gives electrons." }
+        explanation:
+          de: "Geschlossener Stromkreis: Elektronen im Draht, Ionen in der Lösung."
+          en: "A closed circuit: electrons in the wire, ions in the solution."
+        hint:
+          de: "Woher kommt die Energie, und wo ist der Weg für die Elektronen?"
+          en: "Where does the energy come from, and where do the electrons travel?"
+      - type: matching
+        id: zelle-beschriften
+        text:
+          de: "Neues Element: links Kupfer in Kupfer-Lösung, rechts Silber in Silber-Lösung. Was passiert an welcher Stelle? Kupfer ist unedler als Silber."
+          en: "A new cell: copper in a copper solution on the left, silver in a silver solution on the right. What happens at which place? Copper is less noble than silver."
+        material:
+          - type: labelled-figure
+            image: images/zelle-kupfer-silber.svg
+            legend: false
+            alt:
+              de: "Zwei Halbzellen, die Bleche über einen Motor verbunden. 1 Blech links (Cu), 2 Blech rechts (Ag), 3 Trennwand, 4 Lösung links, 5 Lösung rechts."
+              en: "Two half-cells, the sheets connected through a motor. 1 left sheet (Cu), 2 right sheet (Ag), 3 wall, 4 left solution, 5 right solution."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
+            labels:
+              - { x: 22, y: 47, text: { de: "Cu → Cu²⁺ + 2 e⁻", en: "Cu → Cu²⁺ + 2 e⁻" } }
+              - { x: 78, y: 47, text: { de: "Ag⁺ + e⁻ → Ag", en: "Ag⁺ + e⁻ → Ag" } }
+              - {
+                  x: 50,
+                  y: 52,
+                  text: { de: "Negative Ionen wandern hier nach links", en: "Negative ions pass here to the left" },
+                }
+              - { x: 37, y: 77, text: { de: "Hier kommen Metall-Ionen dazu", en: "Metal ions are added here" } }
+              - { x: 63, y: 77, text: { de: "Hier werden Metall-Ionen weniger", en: "Metal ions get fewer here" } }
+        pairsFrom: material
+        explanation:
+          de: "Hier ist Kupfer die Anode, anders als im Daniell-Element: Es kommt auf den Partner an."
+          en: "Here copper is the anode, unlike in the Daniell cell: it depends on the partner."
+        hint:
+          de: "Erst überlegen: Welches Metall ist unedler und gibt Elektronen ab? Was passiert dann mit den Ionen in seiner Lösung?"
+          en: "First think: which metal is less noble and gives electrons? What then happens to the ions in its solution?"
+      - type: text
+        text:
+          de: "Jetzt läuft die Reaktion von selbst und liefert Strom. Geht die Reaktion auch andersherum?"
+          en: "Here the reaction runs by itself and delivers current. Can the reaction also go the other way?"

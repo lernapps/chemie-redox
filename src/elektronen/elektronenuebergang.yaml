@@ -1,0 +1,418 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Elektronen gehen über
+  en: Electrons move across
+description:
+  de: Ein Eisennagel steht in blauer Lösung. Was geschieht, wenn niemand Sauerstoff dazugibt?
+  en: An iron nail stands in a blue solution. What happens when nobody adds any oxygen?
+competencies:
+  - redoxreaktion-als-elektronenuebergang
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Ein Nagel im blauen Glas, en: A nail in a blue glass }
+    blocks:
+      - type: text
+        text:
+          de: "Im Chemieraum liegt ein Eisennagel neben einem Glas mit blauer **Kupfersulfat-Lösung**. Darin ist ein Salz gelöst, aber kein Kochsalz. Gleich stellt eine Lehrkraft den Nagel hinein.\n\nAm Ende dieser Seite kannst du vorhersagen, ob ein Metall in solcher Lösung reagiert."
+          en: "In the chemistry room an iron nail lies next to a glass of blue **copper sulfate solution**. A salt is dissolved in it, but not table salt. A teacher is about to put the nail into it.\n\nBy the end of this page you can predict whether a metal reacts in such a solution."
+      - type: vue-component
+        component: VermutungAnzeige
+        props:
+          frage: { de: "Vermute: Was passiert am Nagel?", en: "Guess: what happens at the nail?" }
+          optionen:
+            - text: { de: "Er überzieht sich blau, wie die Lösung", en: "It gets a blue coat, like the solution" }
+            - text: { de: "Er überzieht sich rötlich, wie Kupfer", en: "It gets a reddish coat, like copper" }
+            - text: { de: "Er bleibt grau, weil Sauerstoff fehlt", en: "It stays grey, because oxygen is missing" }
+          worte:
+            merken: { de: Vermutung merken, en: Save my guess }
+            notiert:
+              {
+                de: "Notiert. Ob du richtig liegst, zeigt dir diese Seite gleich.",
+                en: "Noted. This page will soon show you whether you are right.",
+              }
+        nojs:
+          de: "Vermute: Was passiert am Nagel? Er überzieht sich blau, wie die Lösung / Er überzieht sich rötlich, wie Kupfer / Er bleibt grau, weil Sauerstoff fehlt. Merk dir deine Vermutung."
+          en: "Guess: what happens at the nail? It gets a blue coat, like the solution / It gets a reddish coat, like copper / It stays grey, because oxygen is missing. Keep your guess in mind."
+  - type: section
+    id: beobachtung
+    title: { de: Das siehst du, en: What you see }
+    blocks:
+      - type: text
+        text:
+          de: "Diesen Versuch zeigt eine Lehrkraft. Tippe auf „Nächster Schritt“ und achte auf das Eisen. Lösung: 0,1 mol/L. Reste sammeln, nicht in den Ausguss. Mach den Versuch nicht nach."
+          en: "A teacher demonstrates this experiment. Tap “Next step” and watch the iron. Solution: 0.1 mol/L. Collect leftovers, not down the drain. Do not repeat this."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: []
+          sicherheit: [schutzbrille, ghs07, ghs09]
+          texte:
+            bild:
+              {
+                de: "Aufbau des Versuchs, vereinfacht. Was man sieht, steht im Satz darunter.",
+                en: "Set-up of the experiment, simplified. The sentence below says what you see.",
+              }
+            ebene: { de: Stoff, en: Substance }
+            schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+            zurueck: { de: Zurück, en: Back }
+            weiter: { de: Nächster Schritt, en: Next step }
+            sicherheit:
+              schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles }
+              ghs07: { de: "Achtung: reizt die Augen stark", en: "Warning: causes serious eye irritation" }
+              ghs09:
+                {
+                  de: Sehr giftig für Wasserlebewesen mit langer Wirkung,
+                  en: Very toxic to aquatic life with long-lasting effects,
+                }
+          schritte:
+            - satz:
+                {
+                  de: "Im Glas ist blaue Kupfersulfat-Lösung. Unten liegt graues Eisen.",
+                  en: "The glass holds blue copper sulfate solution. Grey iron lies at the bottom.",
+                }
+              inhalt: { fluessig: 0.8, farbe: blau, feststoff: grau }
+              stand: {}
+            - satz:
+                {
+                  de: "Nach einiger Zeit trägt das Eisen einen rötlichen Belag.",
+                  en: "After a while the iron has a reddish coating.",
+                }
+              inhalt: { fluessig: 0.8, farbe: blau, feststoff: braun }
+              stand: {}
+        nojs:
+          de: "Versuch mit Schutzbrille (Kupfersulfat-Lösung 0,1 mol/L, Achtung: reizt die Augen stark, sehr giftig für Wasserlebewesen mit langer Wirkung; Reste sammeln, nicht in den Ausguss): In blauer Kupfersulfat-Lösung liegt graues Eisen. Nach einiger Zeit hat es einen rötlichen Belag."
+          en: "Experiment with safety goggles (copper sulfate solution 0.1 mol/L, warning: causes serious eye irritation, very toxic to aquatic life with long-lasting effects; collect leftovers, not down the drain): grey iron lies in blue copper sulfate solution. After a while it has a reddish coating."
+      - type: vue-component
+        component: SchrankeAnzeige
+        props:
+          knopf: { de: Bild und Auswertung ansehen, en: Show picture and results }
+        nojs:
+          de: "Die Auflösung folgt direkt darunter."
+          en: "The answer follows right below."
+      - type: figure
+        image: images/nagel.svg
+        alt:
+          de: "Zwei Gläser mit blauer Lösung und je einem Eisennagel. Im Glas 1 ist der Nagel grau, im Glas 2 hat er unten einen rötlichen Belag."
+          en: "Two glasses of blue solution, each with an iron nail. In glass 1 the nail is grey, in glass 2 its lower part has a reddish coating."
+        caption:
+          de: "**Stoff.** 1: am Anfang. 2: später. Der Belag ist Kupfer."
+          en: "**Substance.** 1: at the start. 2: later. The coating is copper."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+  - type: section
+    id: deutung
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: text
+        text:
+          de: "In der blauen Lösung sind geladene Teilchen. Es sind Kupfer-Ionen (Cu²⁺) und Sulfat-Ionen (SO₄²⁻).
+
+
+            Am Anfang sind Eisen-Atome (Fe) und Kupfer-Ionen (Cu²⁺) da, am Ende Eisen-Ionen (Fe²⁺) und Kupfer-Atome (Cu). Überlege zuerst: Was muss dabei von wem zu wem wandern? Dann schalte im Bild die drei Zeitpunkte durch.
+
+
+            Das Bild zeigt ein Paar von sehr vielen. Sulfat-Ionen machen nicht mit."
+          en: "The blue solution contains charged particles. They are copper ions (Cu²⁺) and sulfate ions (SO₄²⁻).
+
+
+            At the start there are iron atoms (Fe) and copper ions (Cu²⁺), at the end iron ions (Fe²⁺) and copper atoms (Cu). Think first: what has to move from whom to whom? Then step through the three moments in the picture.
+
+
+            The picture shows one pair of very many. Sulfate ions do not take part."
+      - type: vue-component
+        component: UebergabeAnzeige
+        props:
+          geber:
+            vorher: Fe
+            nachher: Fe²⁺
+            nameVorher: { de: Eisen-Atom, en: Iron atom }
+            nameNachher: { de: Eisen-Ion, en: Iron ion }
+          nehmer:
+            vorher: Cu²⁺
+            nachher: Cu
+            nameVorher: { de: Kupfer-Ion, en: Copper ion }
+            nameNachher: { de: Kupfer-Atom, en: Copper atom }
+          was: 2 e⁻
+          saetze:
+            - { de: Ein Eisen-Atom trifft ein Kupfer-Ion., en: An iron atom meets a copper ion. }
+            - {
+                de: Zwei Elektronen wandern vom Eisen-Atom zum Kupfer-Ion.,
+                en: Two electrons move from the iron atom to the copper ion.,
+              }
+            - {
+                de: "Das Eisen-Ion geht in die Lösung. Das Kupfer-Atom bleibt am Nagel; viele davon bilden den Belag.",
+                en: "The iron ion goes into the solution. The copper atom stays on the nail; many of them form the coating.",
+              }
+          gleichung: Fe + Cu²⁺ → Fe²⁺ + Cu
+          worte:
+            geber: { de: Eisen-Seite, en: Iron side }
+            nehmer: { de: Kupfer-Seite, en: Copper side }
+            vorher: { de: vorher, en: before }
+            uebergabe: { de: Übergabe, en: handover }
+            nachher: { de: nachher, en: after }
+            zeitpunkt: { de: Zeitpunkt, en: Moment }
+            teilchen: { de: Teilchen, en: Particles }
+            formel: { de: Formel, en: Formula }
+        nojs:
+          de: "Links gibt ein Eisen-Atom zwei Elektronen ab und wird zu Fe²⁺. Rechts nimmt ein Cu²⁺-Ion sie auf und wird zum Kupfer-Atom: Fe + Cu²⁺ → Fe²⁺ + Cu."
+          en: "On the left an iron atom gives away two electrons and becomes Fe²⁺. On the right a Cu²⁺ ion takes them and becomes a copper atom: Fe + Cu²⁺ → Fe²⁺ + Cu."
+      - type: text
+        text:
+          de: "Jeder Teil lässt sich als eigene **Teilgleichung** schreiben. e⁻ steht für ein Elektron."
+          en: "Each part can be written as its own **half-equation**. e⁻ stands for one electron."
+      - type: formula
+        formula: '\ce{Fe -> Fe^2+ + 2e-}'
+      - type: formula
+        formula: '\ce{Cu^2+ + 2e- -> Cu}'
+      - type: definition
+        term: { de: Teilgleichung, en: Half-equation }
+        explanation:
+          de: "Zeigt nur die Abgabe oder nur die Aufnahme von Elektronen. Ladung und Atome stimmen links und rechts."
+          en: "Shows only the giving or only the taking of electrons. Charge and atoms match on both sides."
+      - type: definition
+        term: { de: "Oxidation (Elektronen)", en: "Oxidation (electrons)" }
+        explanation:
+          de: "Ein Teilchen **gibt** Elektronen ab. Hier wird das Eisen oxidiert."
+          en: "A particle **gives away** electrons. Here the iron is oxidised."
+      - type: definition
+        term: { de: "Reduktion (Elektronen)", en: "Reduction (electrons)" }
+        explanation:
+          de: "Ein Teilchen **nimmt** Elektronen auf. Hier wird das Kupfer-Ion reduziert."
+          en: "A particle **takes up** electrons. Here the copper ion is reduced."
+      - type: vue-component
+        component: TabelleAnzeige
+        props:
+          titel:
+            { de: "Stoff: Metall in Salzlösung (nur gezeigt)", en: "Substance: metal in a salt solution (shown only)" }
+          kopf:
+            - { de: "Metall", en: "Metal" }
+            - { de: "Ionen in der Lösung", en: "Ions in the solution" }
+            - { de: "Belag?", en: "Coating?" }
+          zeilen:
+            - [{ de: "Zink", en: "Zinc" }, { de: "Cu²⁺", en: "Cu²⁺" }, { de: "ja", en: "yes" }]
+            - [{ de: "Kupfer", en: "Copper" }, { de: "Ag⁺", en: "Ag⁺" }, { de: "ja", en: "yes" }]
+            - [{ de: "Kupfer", en: "Copper" }, { de: "Zn²⁺", en: "Zn²⁺" }, { de: "nein", en: "no" }]
+        nojs:
+          de: "Stoff: Metall in Salzlösung (nur gezeigt). Metall: Zink; Ionen in der Lösung: Cu²⁺; Belag?: ja. Metall: Kupfer; Ionen in der Lösung: Ag⁺; Belag?: ja. Metall: Kupfer; Ionen in der Lösung: Zn²⁺; Belag?: nein."
+          en: "Substance: metal in a salt solution (shown only). Metal: Zinc; Ions in the solution: Cu²⁺; Coating?: yes. Metal: Copper; Ions in the solution: Ag⁺; Coating?: yes. Metal: Copper; Ions in the solution: Zn²⁺; Coating?: no."
+      - type: text
+        text:
+          de: "Von selbst gibt ein Metall Elektronen nur an Ionen edlerer Metalle ab."
+          en: "By itself, a metal gives electrons only to ions of nobler metals."
+      - type: definition
+        term: { de: "Donator und Akzeptor", en: "Donor and acceptor" }
+        explanation:
+          de: "Der Donator gibt Elektronen ab, der Akzeptor nimmt sie auf."
+          en: "The donor gives electrons away, the acceptor takes them."
+      - type: definition
+        term: { de: Reduktionsmittel, en: Reducing agent }
+        explanation:
+          de: "Der Donator. Er heißt so, weil er den anderen reduziert, und wird dabei selbst oxidiert."
+          en: "The donor. It is called this because it reduces the other, and is itself oxidised."
+      - type: definition
+        term: { de: Oxidationsmittel, en: Oxidising agent }
+        explanation:
+          de: "Der Akzeptor. Er heißt so, weil er den anderen oxidiert, und wird dabei selbst reduziert."
+          en: "The acceptor. It is called this because it oxidises the other, and is itself reduced."
+      - type: text
+        text:
+          de: "Zurück zum Kupferoxid und Eisen: CuO + Fe → Cu + FeO. Metalloxide wie diese bestehen aus Ionen: CuO aus Cu²⁺ und O²⁻, FeO aus Fe²⁺ und O²⁻. Dieselbe Reaktion kannst du deshalb zweimal lesen."
+          en: "Back to copper oxide and iron: CuO + Fe → Cu + FeO. Metal oxides like these consist of ions: CuO of Cu²⁺ and O²⁻, FeO of Fe²⁺ and O²⁻. So you can read the same reaction twice."
+      - type: vue-component
+        component: TabelleAnzeige
+        props:
+          titel: { de: "Teilchen: eine Reaktion, zwei Blickweisen", en: "Particles: one reaction, two views" }
+          kopf:
+            - { de: "Sauerstoff wird übergeben", en: "Oxygen is handed over" }
+            - { de: "Elektronen werden übergeben", en: "Electrons are handed over" }
+          zeilen:
+            - [{ de: "CuO gibt O ab", en: "CuO gives away O" }, { de: "Cu²⁺ + 2 e⁻ → Cu", en: "Cu²⁺ + 2 e⁻ → Cu" }]
+            - [{ de: "Fe nimmt O auf", en: "Fe takes up O" }, { de: "Fe → Fe²⁺ + 2 e⁻", en: "Fe → Fe²⁺ + 2 e⁻" }]
+            - [
+                { de: "Das O wandert zum Eisen", en: "The O moves to the iron" },
+                { de: "O²⁻ bleibt unverändert", en: "O²⁻ stays unchanged" },
+              ]
+        nojs:
+          de: "Teilchen: eine Reaktion, zwei Blickweisen. Sauerstoff wird übergeben: CuO gibt O ab; Elektronen werden übergeben: Cu²⁺ + 2 e⁻ → Cu. Sauerstoff wird übergeben: Fe nimmt O auf; Elektronen werden übergeben: Fe → Fe²⁺ + 2 e⁻. Sauerstoff wird übergeben: Das O wandert zum Eisen; Elektronen werden übergeben: O²⁻ bleibt unverändert."
+          en: "Particles: one reaction, two views. Oxygen is handed over: CuO gives away O; Electrons are handed over: Cu²⁺ + 2 e⁻ → Cu. Oxygen is handed over: Fe takes up O; Electrons are handed over: Fe → Fe²⁺ + 2 e⁻. Oxygen is handed over: The O moves to the iron; Electrons are handed over: O²⁻ stays unchanged."
+      - type: note
+        title: { de: "Nehmer und Geber: Was wird übergeben?", en: "Taker and giver: what is handed over?" }
+        blocks:
+          - type: text
+            text:
+              de: "Eisen wird beide Male **oxidiert**: als **Nehmer** von O und als **Geber** von e⁻. Frag also zuerst, was übergeben wird."
+              en: "Iron is **oxidised** both times: as the **taker** of O and as the **giver** of e⁻. So ask first what is handed over."
+      - type: note
+        title: { de: "Beispiel: Elektronen abzählen", en: "Example: counting electrons" }
+        blocks:
+          - type: text
+            text:
+              de: "Zink steht in Silbernitrat-Lösung (Ag⁺). Ein Zink-Atom gibt 2 e⁻ ab, ein Ag⁺ nimmt nur 1 e⁻ auf. Deshalb braucht es **zwei** Silber-Ionen je Zink-Atom. Aus 5 Zink-Atomen folgen also 10 Silber-Atome. Abgegeben und aufgenommen müssen gleich viele Elektronen sein."
+              en: "Zinc stands in silver nitrate solution (Ag⁺). One zinc atom gives 2 e⁻, one Ag⁺ takes only 1 e⁻. So you need **two** silver ions for each zinc atom. 5 zinc atoms therefore give 10 silver atoms. As many electrons must be taken as are given."
+      - type: formula
+        formula: '\ce{Zn + 2Ag+ -> Zn^2+ + 2Ag}'
+  - type: section
+    id: uebung
+    title: { de: Jetzt du, en: Your turn }
+    blocks:
+      - type: multiple-choice
+        id: zinkoxid-als-elektronen
+        text:
+          de: "Magnesium nimmt Zinkoxid den Sauerstoff weg: ZnO + Mg → Zn + MgO. Lies die Reaktion als Elektronenübergabe (Ionen: Zn²⁺, Mg²⁺, O²⁻). Was stimmt? Wähle alle."
+          en: "Magnesium takes the oxygen from zinc oxide: ZnO + Mg → Zn + MgO. Read the reaction as a handover of electrons (ions: Zn²⁺, Mg²⁺, O²⁻). What is true? Choose all."
+        options:
+          - text: { de: "Jedes O²⁻-Ion gibt 2 e⁻ an das Zink ab", en: "Each O²⁻ ion gives 2 e⁻ to the zinc" }
+            correct: false
+            info:
+              {
+                de: "Vergleiche die Ladung des O vor und nach dem Pfeil.",
+                en: "Compare the charge of O before and after the arrow.",
+              }
+          - text: { de: "Zn²⁺ nimmt 2 e⁻ auf und wird reduziert", en: "Zn²⁺ takes 2 e⁻ and is reduced" }
+            correct: true
+            info: { de: "Aus dem Ion wird ein Atom.", en: "The ion turns into an atom." }
+          - text: { de: "Mg wird reduziert, weil es etwas aufnimmt", en: "Mg is reduced because it takes something up" }
+            correct: false
+            info:
+              {
+                de: "Was nimmt es auf? Bei Elektronen zählt nur e⁻.",
+                en: "What does it take up? For electrons only e⁻ counts.",
+              }
+          - text: { de: "Mg gibt 2 e⁻ ab und wird oxidiert", en: "Mg gives away 2 e⁻ and is oxidised" }
+            correct: true
+            info: { de: "Aus dem Atom wird ein Ion.", en: "The atom turns into an ion." }
+          - text:
+              {
+                de: "Redox gibt es hier nur, weil Sauerstoff dabei ist",
+                en: "This is a redox reaction only because oxygen is involved",
+              }
+            correct: false
+            info: { de: "Denk an den Eisennagel.", en: "Think of the iron nail." }
+          - text: { de: "Das O²⁻-Ion bleibt unverändert", en: "The O²⁻ ion stays unchanged" }
+            correct: true
+            info: { de: "Es wechselt nur den Partner.", en: "It only changes partners." }
+        explanation:
+          de: "Magnesium nimmt O auf und gibt Elektronen ab. Beides heißt: Es wird oxidiert."
+          en: "Magnesium takes up O and gives away electrons. Both mean: it is oxidised."
+        hint:
+          de: "Schreib zu jedem Metall auf, ob es vorher und nachher Atom oder Ion ist."
+          en: "For each metal, note whether it is an atom or an ion before and after."
+      - type: single-choice
+        id: kupfer-in-silberloesung
+        text:
+          de: "Ein Kupferblech steht in Silbernitrat-Lösung (Ag⁺). Welche Teilgleichung beschreibt die Oxidation?"
+          en: "A copper sheet stands in silver nitrate solution (Ag⁺). Which half-equation describes the oxidation?"
+        options:
+          - text: { de: "Ag⁺ + e⁻ → Ag", en: "Ag⁺ + e⁻ → Ag" }
+            correct: false
+            info: { de: "Hier werden Elektronen aufgenommen.", en: "Here electrons are taken up." }
+          - text: { de: "Cu²⁺ + 2 e⁻ → Cu", en: "Cu²⁺ + 2 e⁻ → Cu" }
+            correct: false
+            info:
+              {
+                de: "Kupfer liegt am Anfang als Metall vor, nicht als Ion.",
+                en: "Copper is a metal at the start, not an ion.",
+              }
+          - text: { de: "Ag → Ag⁺ + e⁻", en: "Ag → Ag⁺ + e⁻" }
+            correct: false
+            info:
+              {
+                de: "Silber liegt am Anfang als Ion in der Lösung.",
+                en: "Silver is an ion in the solution at the start.",
+              }
+          - text: { de: "Cu → Cu²⁺ + 2 e⁻", en: "Cu → Cu²⁺ + 2 e⁻" }
+            correct: true
+            info: { de: "Kupfer gibt Elektronen ab.", en: "Copper gives electrons away." }
+        explanation:
+          de: "Beim Eisennagel nimmt das Kupfer-Ion Elektronen auf. Hier gibt das Kupfer-Atom welche ab, an das Ion des edleren Silbers."
+          en: "With the iron nail the copper ion takes electrons. Here the copper atom gives them away, to the ion of the nobler silver."
+        hint:
+          de: "Welches Metall ist am Anfang als Metall da, und steht e⁻ bei Abgabe links oder rechts?"
+          en: "Which metal is there as a metal at the start, and when giving, is e⁻ left or right?"
+      - type: matching
+        id: rollen-zink-kupfer
+        text:
+          de: "Zink steht in Kupfersulfat-Lösung: Zn + Cu²⁺ → Zn²⁺ + Cu. Ordne zu."
+          en: "Zinc stands in copper sulfate solution: Zn + Cu²⁺ → Zn²⁺ + Cu. Match."
+        pairs:
+          - left: { de: Oxidation, en: Oxidation }
+            right: { de: "Zn → Zn²⁺ + 2 e⁻", en: "Zn → Zn²⁺ + 2 e⁻" }
+          - left: { de: Reduktion, en: Reduction }
+            right: { de: "Cu²⁺ + 2 e⁻ → Cu", en: "Cu²⁺ + 2 e⁻ → Cu" }
+          - left: { de: Reduktionsmittel, en: Reducing agent }
+            right: { de: Zink-Atom, en: Zinc atom }
+          - left: { de: Oxidationsmittel, en: Oxidising agent }
+            right: { de: Kupfer-Ion, en: Copper ion }
+        distractors:
+          - { de: "Zn²⁺ + 2 e⁻ → Zn", en: "Zn²⁺ + 2 e⁻ → Zn" }
+          - { de: Sulfat-Ion, en: Sulfate ion }
+        explanation:
+          de: "Zink gibt ab (Oxidation, Reduktionsmittel), das Kupfer-Ion nimmt auf (Reduktion, Oxidationsmittel)."
+          en: "Zinc gives (oxidation, reducing agent), the copper ion takes (reduction, oxidising agent)."
+        hint:
+          de: "Wer gibt Elektronen ab? Steht e⁻ rechts vom Pfeil, wird abgegeben."
+          en: "Who gives electrons away? If e⁻ stands right of the arrow, they are given."
+      - type: true-false
+        id: redox-ohne-sauerstoff
+        text:
+          de: "Bei 2 Na + Cl₂ → 2 NaCl wird das Chlor oxidiert, weil es hier die Rolle des Sauerstoffs spielt."
+          en: "In 2 Na + Cl₂ → 2 NaCl the chlorine is oxidised, because it plays the part of oxygen here."
+        answer: false
+        explanation:
+          de: "Chlor nimmt Elektronen auf und wird deshalb reduziert. Oxidiert wird das Natrium, das sie abgibt. Redox geht auch ohne Sauerstoff."
+          en: "Chlorine takes electrons, so it is reduced. Sodium gives them away, so it is oxidised. Redox works without oxygen too."
+        hint:
+          de: "Frag zuerst: Gibt das Chlor Elektronen ab, oder nimmt es welche auf?"
+          en: "Ask first: does chlorine give electrons away or take them?"
+      - type: generated
+        id: atome-fuer-ionen
+        given:
+          g: { pick: 1, from: { data: ionen } }
+          n: { pick: 1, from: { data: ionen } }
+          k: { oneOf: [6, 12, 18, 24, 30, 36] }
+        where:
+          - "g.rang <= 4 and n.rang >= 5"
+          # Zink mit Silber ist das Beispiel oben.
+          - "g.rang != 3 or n.rang == 5"
+          # Die Seite zieht jede verschiedene Aufgabe gleich oft. Diese zwei Zeilen geben jeder Rechenart (gleich viele,
+          # Hälfte, ein Drittel, zwei Drittel) je 6 der 24 Aufgaben.
+          - "g.z != n.z or k <= 12"
+          - "g.z != 2 or n.z != 1 or k >= 24"
+        task:
+          text:
+            de: "Ein Stück {{g.name}} steht in {{n.loesung}} (mit {{n.ion}}). Es entstehen {{k}} {{n.name}}-Atome. Wie viele {{g.name}}-Atome haben dafür Elektronen abgegeben? ({{g.name}} wird zu {{g.ion}}.)"
+            en: "A piece of {{g.name}} stands in {{n.loesung}} (with {{n.ion}}). {{k}} {{n.name}} atoms form. How many {{g.name}} atoms gave electrons for this? (Each of these atoms turns into {{g.ion}}.)"
+        answer:
+          value: "k * n.z / g.z"
+          compare: { number: { format: integer, unit: { de: Atome, en: atoms } } }
+        mistakes:
+          # Bei gleicher Ladung wäre das richtig: Der Zusatz schiebt den Fehlerwert dann weg.
+          - value: "k + max(0, 1 - max(g.z - n.z, n.z - g.z)) * 100 * k"
+            message:
+              de: "Die Zahlen der Atome sind nur gleich, wenn beide Ionen dieselbe Ladung haben. Zähle die Elektronen."
+              en: "The numbers of atoms are equal only if both ions have the same charge. Count the electrons."
+          - value: "k * n.z"
+            message:
+              de: "Das ist die Zahl der Elektronen. Gefragt ist, wie viele Atome sie abgeben."
+              en: "That is the number of electrons. The question is how many atoms give them."
+          # Bei gleicher Ladung wäre das richtig: Der Zusatz schiebt den Fehlerwert dann weg.
+          - value: "k * g.z / n.z + max(0, 1 - max(g.z - n.z, n.z - g.z)) * 100 * k"
+            message:
+              de: "Das Verhältnis ist umgedreht: Wer mehr Elektronen je Atom gibt, braucht weniger Atome."
+              en: "The ratio is upside down: whoever gives more electrons per atom needs fewer atoms."
+        hint:
+          de: "Erst: Wie viele Elektronen nehmen die {{n.name}}-Ionen auf? Dann: Wie viele gibt ein {{g.name}}-Atom ab?"
+          en: "First: how many electrons do the {{n.name}} ions take? Then: how many does one {{g.name}} atom give?"
+        steps:
+          - de: "Elektronen je {{n.ion}}: {{n.z}}. Für {{k}} Atome werden {{k}} · {{n.z}} Elektronen aufgenommen."
+            en: "Electrons per {{n.ion}}: {{n.z}}. For {{k}} atoms, {{k}} · {{n.z}} electrons are taken."
+          - de: "Ein {{g.name}}-Atom gibt so viele Elektronen ab, wie die Ladung von {{g.ion}} sagt: {{g.z}}."
+            en: "One {{g.name}} atom gives as many electrons as the charge of {{g.ion}} says: {{g.z}}."
+          - de: "{{k}} · {{n.z}} : {{g.z}} = {{answer}}"
+            en: "{{k}} · {{n.z}} ÷ {{g.z}} = {{answer}}"
+      - type: text
+        text:
+          de: "Du kannst jetzt Elektronen verfolgen. Als Nächstes schickst du sie durch einen Draht: So entsteht Strom."
+          en: "You can now follow electrons. Next you send them through a wire: that is how current arises."

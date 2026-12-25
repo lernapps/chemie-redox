@@ -1,0 +1,419 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Edle und unedle Metalle
+  en: Noble and base metals
+description:
+  de: Schienen schweißen mit Pulver. Versuche zeigen, welches Metall stärker ist.
+  en: Welding rails with powder. Experiments show which metal is stronger.
+competencies:
+  - edle-und-unedle-metalle
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Schweißen ohne Fabrik, en: Welding without a factory }
+    blocks:
+      - type: text
+        text:
+          de: "Bahnschienen lassen sich direkt an der Strecke verschweißen. Dafür zündet man ein Pulver aus **Aluminium** und **Eisenoxid**. Es wird dabei sehr heiß. Eisenoxid ist eine Verbindung aus Eisen und Sauerstoff.\n\nAm Ende kannst du vorhersagen, ob solche Stoffe miteinander reagieren."
+          en: "Railway rails can be welded right beside the track. For this, a powder of **aluminium** and **iron oxide** is ignited. It gets very hot. Iron oxide is a compound of iron and oxygen.\n\nBy the end you can predict whether substances like these react with each other."
+      - type: vue-component
+        component: VermutungAnzeige
+        props:
+          frage: { de: "Vermute: Was passiert mit dem Sauerstoff?", en: "Guess: what happens to the oxygen?" }
+          optionen:
+            - text:
+                {
+                  de: "Er geht zum Aluminium, das Eisen bleibt übrig",
+                  en: "It moves to the aluminium, the iron is left over",
+                }
+            - text:
+                {
+                  de: "Er bleibt beim Eisen, das Aluminium schmilzt",
+                  en: "It stays with the iron, only the aluminium melts",
+                }
+            - text:
+                {
+                  de: "Er verbrennt mit, beide Metalle bleiben übrig",
+                  en: "It burns up along the way, both metals are left over",
+                }
+          worte:
+            merken: { de: Vermutung merken, en: Save my guess }
+            notiert:
+              {
+                de: "Notiert. Ob du richtig liegst, zeigt dir diese Seite gleich.",
+                en: "Noted. This page will soon show you whether you are right.",
+              }
+        nojs:
+          de: "Vermute: Was passiert mit dem Sauerstoff? Er geht zum Aluminium, das Eisen bleibt übrig / Er bleibt beim Eisen, das Aluminium schmilzt / Er verbrennt mit, beide Metalle bleiben übrig. Merk dir deine Vermutung."
+          en: "Guess: what happens to the oxygen? It moves to the aluminium, the iron is left over / It stays with the iron, only the aluminium melts / It burns up along the way, both metals are left over. Keep your guess in mind."
+  - type: section
+    id: beobachtung
+    title: { de: Das siehst du, en: What you see }
+    blocks:
+      - type: text
+        text:
+          de: "Das zeigen nur Fachleute, mach es nie nach. Überlege erst, dann sieh dir den Versuch an."
+          en: "Only experts do this, never try it. Think first, then watch the experiment."
+      - type: vue-component
+        component: VersuchAufdecken
+        props:
+          knopf: { de: Versuche ansehen, en: Watch the experiments }
+          satz:
+            {
+              de: "Das Pulver brennt grell, und flüssiges Eisen fließt heraus: Der Sauerstoff geht vom Eisenoxid zum Aluminium. Man nennt das Thermit-Verfahren. Bei anderen Paaren passiert manchmal etwas, manchmal nichts.",
+              en: "The powder burns glaringly and liquid iron runs out: the oxygen moves from the iron oxide to the aluminium. This is called the thermite process. With other pairs, sometimes something happens, sometimes nothing.",
+            }
+          alt:
+            {
+              de: "Ein Tiegel mit glühendem Gemisch über zwei Schienen. Flüssiges Metall läuft in die Lücke zwischen ihnen.",
+              en: "A crucible with a glowing mixture above two rails. Liquid metal runs into the gap between them.",
+            }
+          bildzeile:
+            {
+              de: "Stoff. Oben das Gemisch, unten füllt Eisen die Lücke. Eigene Zeichnung, CC0-1.0.",
+              en: "Substance. The mixture at the top, iron filling the gap below. Own drawing, CC0-1.0.",
+            }
+          nachsatz:
+            {
+              de: "Silberoxid gibt seinen Sauerstoff schon beim Erhitzen ab, ohne zweites Metall. Silber hält ihn also noch schwächer als Kupfer.",
+              en: "Silver oxide gives off its oxygen just by heating, with no second metal. So silver holds it even more weakly than copper.",
+            }
+          titel: { de: "Stoff: Metall und Oxid erhitzt", en: "Substance: metal and oxide heated" }
+          kopf:
+            - { de: Metall + Oxid, en: Metal + oxide }
+            - { de: "Reaktion?", en: "Reaction?" }
+          zeilen:
+            - versuch: { de: Magnesium + Zinkoxid, en: Magnesium + zinc oxide }
+              ergebnis: { de: ja, en: "yes" }
+            - versuch: { de: Aluminium + Zinkoxid, en: Aluminium + zinc oxide }
+              ergebnis: { de: ja, en: "yes" }
+            - versuch: { de: Zink + Eisenoxid, en: Zinc + iron oxide }
+              ergebnis: { de: ja, en: "yes" }
+            - versuch: { de: Eisen + Kupferoxid, en: Iron + copper oxide }
+              ergebnis: { de: ja, en: "yes" }
+            - versuch: { de: Kupfer + Eisenoxid, en: Copper + iron oxide }
+              ergebnis: { de: nein, en: "no" }
+            - versuch: { de: Eisen + Aluminiumoxid, en: Iron + aluminium oxide }
+              ergebnis: { de: nein, en: "no" }
+        nojs:
+          de: "Versuch (nur Fachleute): Das Pulver brennt grell, und flüssiges Eisen fließt heraus: Der Sauerstoff geht vom Eisenoxid zum Aluminium. Man nennt das Thermit-Verfahren. Weitere Versuche, Metall und Oxid erhitzt. Reaktion: Magnesium + Zinkoxid ja, Aluminium + Zinkoxid ja, Zink + Eisenoxid ja, Eisen + Kupferoxid ja. Keine Reaktion: Kupfer + Eisenoxid, Eisen + Aluminiumoxid. Silberoxid gibt seinen Sauerstoff schon beim Erhitzen ab, ohne zweites Metall. Silber hält ihn also noch schwächer als Kupfer."
+          en: "Experiment (experts only): the powder burns glaringly and liquid iron runs out: the oxygen moves from the iron oxide to the aluminium. This is called the thermite process. More experiments, metal and oxide heated. Reaction: magnesium + zinc oxide yes, aluminium + zinc oxide yes, zinc + iron oxide yes, iron + copper oxide yes. No reaction: copper + iron oxide, iron + aluminium oxide. Silver oxide gives off its oxygen just by heating, with no second metal. So silver holds it even more weakly than copper."
+  - type: section
+    id: deutung
+    title: { de: So erklärst du es, en: How to explain it }
+    blocks:
+      - type: text
+        text:
+          de: "Reagiert ein Paar, dann bindet das freie Metall Sauerstoff stärker als das Metall im Oxid. So entsteht die Redoxreihe: Oben stehen die edlen, unten die unedlen Metalle. Ein Metall nimmt den Oxiden aller Metalle über ihm den Sauerstoff weg, unter ihm nicht."
+          en: "If a pair reacts, the free metal binds oxygen more strongly than the metal in the oxide. This gives the redox series (activity series): Noble metals are at the top, base metals at the bottom. A metal takes oxygen from the oxides of all metals above it, not below it."
+      - type: ordering
+        id: reihe-bauen
+        text:
+          de: "Bau ein Stück der Reihe selbst, mit der Tabelle oben. Ordne sie wie in der Redoxreihe: das edelste Metall oben (es bindet Sauerstoff am schwächsten), das unedelste unten."
+          en: "Build a piece of the series yourself, using the table above. Order them as in the redox series: the noblest metal on top (it binds oxygen most weakly), the basest at the bottom."
+        items:
+          - { de: Kupfer, en: Copper }
+          - { de: Eisen, en: Iron }
+          - { de: Zink, en: Zinc }
+        explanation:
+          de: "Zink nimmt Eisenoxid den Sauerstoff weg, Eisen dem Kupferoxid."
+          en: "Zinc takes the oxygen from iron oxide, iron from copper oxide."
+        hint:
+          de: "Bei „ja“ bindet das freie Metall stärker, steht also weiter unten."
+          en: "“Yes” means the free metal binds more strongly, so it stands lower."
+      - type: text
+        text:
+          de: "Die Plätze von Magnesium (ganz unten) und Gold (ganz oben) brauchen weitere Versuche."
+          en: "The places of magnesium (bottom) and gold (top) need further experiments."
+      - type: figure
+        image: images/redoxreihe.svg
+        alt:
+          de: "Sieben Kästchen übereinander, von oben nach unten: Au, Ag, Cu, Fe, Zn, Al, Mg. Ein Pfeil mit O zeigt nach unten."
+          en: "Seven stacked boxes, from top to bottom: Au, Ag, Cu, Fe, Zn, Al, Mg. An arrow marked O points down."
+        caption:
+          de: "**Stoff.** Der Sauerstoff wandert nach unten. Oben, gestrichelt: **edel** (Gold, Silber, Kupfer). Unten, durchgezogen: **unedel** (Eisen, Zink, Aluminium, Magnesium)."
+          en: "**Substance.** Oxygen moves down. Top, dashed: **noble** metals (gold, silver, copper). Bottom, solid: **base** metals (iron, zinc, aluminium, magnesium)."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: definition
+        term: { de: Redoxreihe, en: Redox series }
+        explanation:
+          de: Metalle geordnet danach, wie stark sie Sauerstoff binden.
+          en: Metals ordered by how strongly they bind oxygen.
+      - type: definition
+        term: { de: Unedles Metall, en: Base metal }
+        explanation:
+          de: Ein Metall, das leicht mit Sauerstoff reagiert und den Oxiden vieler anderer Metalle den Sauerstoff wegnehmen kann.
+          en: A metal that reacts readily with oxygen and can take oxygen from the oxides of many other metals.
+      - type: definition
+        term: { de: Edles Metall, en: Noble metal }
+        explanation:
+          de: "Ein Metall, das Sauerstoff nur schwach bindet. Edel ist ein Vergleich: Kupfer ist edler als Eisen, Silber noch edler."
+          en: "A metal that binds oxygen only weakly. Noble is a comparison: copper is nobler than iron, silver nobler still."
+      - type: definition
+        term: { de: Thermit-Verfahren, en: Thermite process }
+        explanation:
+          {
+            de: "Aluminium holt dem Eisenoxid den Sauerstoff weg, dabei wird das Eisen flüssig.",
+            en: "Aluminium takes oxygen from iron oxide, and the iron melts.",
+          }
+      - type: note
+        title:
+          {
+            de: "Warum wird Alufolie an der Luft nicht zerfressen?",
+            en: "Why is aluminium foil not eaten away in air?",
+          }
+        blocks:
+          - type: text
+            text:
+              de: "Aluminium ist unedel, bildet an der Luft aber sofort eine feste Oxidschicht. Sie schützt das Metall."
+              en: "Aluminium is a base metal, but in air it instantly forms a firm oxide layer. It protects the metal."
+      - type: multiple-choice
+        id: welche-paare
+        text:
+          de: "Bei welchen Paaren nimmt das Metall dem Oxid den Sauerstoff weg? Wähle alle."
+          en: "In which pairs does the metal take oxygen from the oxide? Choose all."
+        material:
+          - type: figure
+            image: images/redoxreihe.svg
+            alt:
+              de: "Die Redoxreihe, von oben nach unten: Au, Ag, Cu, Fe, Zn, Al, Mg. Oben edel, unten unedel."
+              en: "The redox series, from top to bottom: Au, Ag, Cu, Fe, Zn, Al, Mg. Noble at the top, base at the bottom."
+            caption:
+              de: "**Stoff.** Oben edel, unten unedel."
+              en: "**Substance.** Noble at the top, base at the bottom."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
+        options:
+          - text: { de: "Silber und Aluminiumoxid", en: "Silver and aluminium oxide" }
+            correct: false
+            info:
+              {
+                de: "Vergleiche die Plätze: Welches Metall steht weiter unten?",
+                en: "Compare the positions: which metal is lower?",
+              }
+          - text: { de: "Magnesium und Kupferoxid", en: "Magnesium and copper oxide" }
+            correct: true
+            info: { de: "Magnesium steht weit unter Kupfer.", en: "Magnesium is far below copper." }
+          - text: { de: "Aluminium und Silberoxid", en: "Aluminium and silver oxide" }
+            correct: true
+            info: { de: "Aluminium steht weit unter Silber.", en: "Aluminium is far below silver." }
+          - text: { de: "Kupfer und Zinkoxid", en: "Copper and zinc oxide" }
+            correct: false
+            info:
+              {
+                de: "Vergleiche die Plätze: Welches Metall steht weiter unten?",
+                en: "Compare the positions: which metal is lower?",
+              }
+          - text: { de: "Eisen und Magnesiumoxid", en: "Iron and magnesium oxide" }
+            correct: false
+            info:
+              {
+                de: "Vergleiche die Plätze: Welches Metall steht weiter unten?",
+                en: "Compare the positions: which metal is lower?",
+              }
+          - text: { de: "Zink und Silberoxid", en: "Zinc and silver oxide" }
+            correct: true
+            info: { de: "Zink steht unter Silber.", en: "Zinc is below silver." }
+        explanation:
+          de: "Es reagiert nur, wenn das freie Metall in der Reihe unter dem Metall im Oxid steht."
+          en: "A reaction happens only if the free metal is below the metal in the oxide."
+        hint:
+          de: "Such in jedem Paar beide Metalle in der Reihe. Das Oxid nennt sein Metall im Namen."
+          en: "Find both metals of each pair in the series. The oxide names its metal."
+  - type: section
+    id: hochofen
+    title: { de: So gewinnt man Eisen, en: How iron is obtained }
+    blocks:
+      - type: text
+        text:
+          de: "Eisen steckt in der Natur im **Erz**, meist als Eisenoxid. Im **Hochofen** kommen oben Erz und **Koks** hinein, unten heiße Luft. Aus dem Koks entsteht das Gas Kohlenstoffmonoxid (CO). Es nimmt dem Erz den Sauerstoff weg, und flüssiges **Roheisen** sammelt sich unten."
+          en: "In nature iron sits in **ore**, mostly as iron oxide. In a **blast furnace** ore and **coke** go in at the top, hot air at the bottom. The coke forms the gas carbon monoxide (CO). It takes the oxygen from the ore, and liquid **pig iron** collects at the bottom."
+      - type: definition
+        term: { de: Hochofen, en: Blast furnace }
+        explanation:
+          { de: "Ein hoher Ofen, der aus Eisenerz Eisen gewinnt.", en: "A tall furnace that gets iron from iron ore." }
+      - type: definition
+        term: { de: Erz, en: Ore }
+        explanation: { de: "Gestein, aus dem man ein Metall gewinnt.", en: "Rock from which a metal is obtained." }
+      - type: definition
+        term: { de: Koks, en: Coke }
+        explanation: { de: "Fast reiner Kohlenstoff, aus Kohle hergestellt.", en: "Almost pure carbon made from coal." }
+      - type: figure
+        image: images/hochofen.svg
+        alt:
+          de: "Schnitt durch einen Hochofen: abwechselnde Schichten, oben Zugabe von Fe₂O₃ und C, unten heiße Luft (O₂) und flüssiges Eisen, CO steigt auf, CO₂ entweicht oben."
+          en: "Section of a blast furnace: alternating layers, Fe₂O₃ and C added at the top, hot air (O₂) and liquid iron at the bottom, CO rises, CO₂ escapes at the top."
+        caption:
+          de: "**Stoff.** Braun ist Erz, schwarz Koks. Verfolge das O vom Erz bis nach oben."
+          en: "**Substance.** Brown is ore, black is coke. Follow the O from the ore to the top."
+        source: { de: eigene Zeichnung, en: own drawing }
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: "Unten verbrennt Koks in der heißen Luft zu Kohlenstoffdioxid (CO₂):"
+          en: "At the bottom coke burns in the hot air to carbon dioxide (CO₂):"
+      - type: formula
+        formula: '\ce{C + O2 -> CO2}'
+      - type: text
+        text:
+          de: "Das CO₂ steigt auf, trifft auf glühenden Koks und wird zu CO:"
+          en: "The CO₂ rises, meets glowing coke and turns into CO:"
+      - type: formula
+        formula: '\ce{CO2 + C -> 2CO}'
+      - type: text
+        text:
+          de: "Das CO nimmt dem Eisenoxid den Sauerstoff weg:"
+          en: "The CO takes the oxygen from the iron oxide:"
+      - type: formula
+        formula: '\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}'
+      - type: definition
+        term: { de: Roheisen, en: Pig iron }
+        explanation:
+          {
+            de: "Das Eisen aus dem Hochofen. Es enthält noch Kohlenstoff.",
+            en: "The iron from the blast furnace. It still contains carbon.",
+          }
+  - type: section
+    id: uebung
+    title: { de: Jetzt du, en: Your turn }
+    blocks:
+      - type: generated
+        id: oxide-zaehlen
+        given:
+          # Die Seite zeigt die ersten 67 verschiedenen Aufgaben. In dieser Reihenfolge (m zuletzt) kommt keine Antwort
+          # öfter als in 30 % vor (Test).
+          a: { pick: 1, from: { data: redoxreihe } }
+          b: { pick: 1, from: { data: redoxreihe } }
+          c: { pick: 1, from: { data: redoxreihe } }
+          m: { pick: 1, from: { data: redoxreihe } }
+        where:
+          - "m.rang < 7 and a.rang < 7 and b.rang < 7 and c.rang < 7"
+          - "m.rang != a.rang and m.rang != b.rang and m.rang != c.rang"
+          - "a.rang != b.rang and a.rang != c.rang and b.rang != c.rang"
+        task:
+          text:
+            de: "Du erhitzt {{m.name}} nacheinander mit drei Oxiden: {{a.oxidname}}, {{b.oxidname}} und {{c.oxidname}}. Wie vielen davon nimmt {{m.name}} den Sauerstoff weg?"
+            en: "You heat {{m.name}} with three oxides one after another: {{a.oxidname}}, {{b.oxidname}} and {{c.oxidname}}. From how many of them does {{m.name}} take the oxygen?"
+        answer:
+          value: "min(1, max(0, a.rang - m.rang)) + min(1, max(0, b.rang - m.rang)) + min(1, max(0, c.rang - m.rang))"
+          compare: { number: { format: integer, unit: { de: Oxide, en: oxides } } }
+        mistakes:
+          - value: "3 - min(1, max(0, a.rang - m.rang)) - min(1, max(0, b.rang - m.rang)) - min(1, max(0, c.rang - m.rang))"
+            message:
+              de: "Prüfe die Richtung: Ein Metall nimmt nur Oxiden von Metallen über ihm den Sauerstoff weg."
+              en: "Check the direction: a metal takes oxygen only from oxides of metals above it."
+        hint:
+          de: "Prüfe jedes Oxid einzeln: Steht {{m.name}} in der Redoxreihe unter dem Metall im Oxid?"
+          en: "Check each oxide on its own: is {{m.name}} below the metal in the oxide in the redox series?"
+        steps:
+          - de: "Vergleiche {{m.symbol}} mit {{a.symbol}}, {{b.symbol}}, {{c.symbol}}."
+            en: "Compare {{m.symbol}} with {{a.symbol}}, {{b.symbol}}, {{c.symbol}}."
+          - de: "Von den drei Metallen stehen über {{m.symbol}}: {{answer}}."
+            en: "Of the three metals, above {{m.symbol}}: {{answer}}."
+      - type: multiple-choice
+        id: edel-oder-unedel
+        text:
+          de: "Edel oder unedel? Welche Aussagen stimmen? Wähle alle."
+          en: "Noble or base? Which statements are true? Choose all."
+        options:
+          - text:
+              {
+                de: "Ein Metall, das Zinkoxid den Sauerstoff wegnimmt, ist unedel.",
+                en: "A metal that takes oxygen from zinc oxide is a base metal.",
+              }
+            correct: true
+            info: { de: "Unter Zink stehen nur unedle Metalle.", en: "Only base metals are below zinc." }
+          - text:
+              {
+                de: "Zink ist edel, weil ein Zinkdach viele Jahre im Regen hält.",
+                en: "Zinc is noble, because a zinc roof lasts many years in the rain.",
+              }
+            correct: false
+            info: { de: "Such Zink in der Reihe.", en: "Find zinc in the series." }
+          - text:
+              {
+                de: "Silber ist unedel, weil Silberoxid schon beim Erhitzen Sauerstoff abgibt.",
+                en: "Silver is a base metal, because silver oxide gives off oxygen just by heating.",
+              }
+            correct: false
+            info: { de: "Wie stark bindet Silber also?", en: "So how strongly does silver bind it?" }
+          - text:
+              {
+                de: "Ein Metall, das Eisenoxid den Sauerstoff nicht wegnimmt, kann edel sein.",
+                en: "A metal that does not take oxygen from iron oxide may be noble.",
+              }
+            correct: true
+            info: { de: "Beispiel: Kupfer.", en: "Example: copper." }
+        explanation:
+          de: "Zink ist unedel, trotz Schutzschicht. Silber ist edel."
+          en: "Zinc is a base metal despite its protective layer. Silver is noble."
+        hint:
+          de: "Wo steht das Metall in der Redoxreihe?"
+          en: "Where is the metal in the redox series?"
+      - type: matching
+        id: hochofen-aufgaben
+        text:
+          de: "Hochofen: Ordne jedem Stoff zu, was er tut."
+          en: "Blast furnace: match each substance with what it does."
+        material:
+          - type: figure
+            image: images/hochofen.svg
+            alt:
+              de: "Schnitt durch einen Hochofen: oben Zugabe von Fe₂O₃ und C, unten heiße Luft (O₂) und flüssiges Eisen, CO steigt auf, CO₂ entweicht oben."
+              en: "Section of a blast furnace: Fe₂O₃ and C added at the top, hot air (O₂) and liquid iron at the bottom, CO rises, CO₂ escapes at the top."
+            caption:
+              de: "**Stoff.** Braun ist Erz, schwarz Koks."
+              en: "**Substance.** Brown is ore, black is coke."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
+        pairs:
+          - left: { de: Eisenoxid im Erz, en: Iron oxide in the ore }
+            right: { de: Gibt Sauerstoff ab und wird reduziert, en: Gives oxygen away and is reduced }
+          - left: { de: Koks, en: Coke }
+            right: { de: Liefert den Kohlenstoff für das Gas, en: Supplies the carbon for the gas }
+          - left: { de: Heiße Luft, en: Hot air }
+            right: { de: Liefert den Sauerstoff zum Verbrennen, en: Supplies the oxygen for burning }
+          - left: { de: Kohlenstoffmonoxid, en: Carbon monoxide }
+            right: { de: Nimmt dem Erz Sauerstoff weg und wird oxidiert, en: Takes oxygen from the ore and is oxidised }
+        distractors:
+          - { de: Gibt dem Eisen Sauerstoff und wird reduziert, en: Gives oxygen to the iron and is reduced }
+          - { de: "Wird selbst zu Eisen, weil es edel ist", en: "Turns into iron itself because it is noble" }
+        explanation:
+          de: "Das Kohlenstoffmonoxid nimmt dem Eisenoxid den Sauerstoff weg und wird zu Kohlenstoffdioxid."
+          en: "Carbon monoxide takes oxygen from the iron oxide and becomes carbon dioxide."
+        hint:
+          de: "Verfolge im Bild, woher jeder Stoff kommt und was aus ihm wird."
+          en: "In the picture, follow where each substance comes from and what becomes of it."
+      - type: ordering
+        id: wo-steht-chrom
+        text:
+          de: "Neu dabei ist Chrom. Zwei Versuche: Aluminium nimmt Chromoxid den Sauerstoff weg. Chrom nimmt Eisenoxid den Sauerstoff weg. Ordne wie in der Redoxreihe: edel oben, unedel unten."
+          en: "Chromium is new. Two experiments: aluminium takes oxygen from chromium oxide. Chromium takes oxygen from iron oxide. Order as in the redox series: noble at the top, base at the bottom."
+        material:
+          - type: figure
+            image: images/redoxreihe.svg
+            alt:
+              de: "Die Reihe ohne Chrom, von oben nach unten: Au, Ag, Cu, Fe, Zn, Al, Mg. Oben edel, unten unedel."
+              en: "The series without chromium, from top to bottom: Au, Ag, Cu, Fe, Zn, Al, Mg. Noble at the top, base at the bottom."
+            caption:
+              de: "**Stoff.** Oben edel, unten unedel."
+              en: "**Substance.** Noble at the top, base at the bottom."
+            source: { de: eigene Zeichnung, en: own drawing }
+            licence: CC0-1.0
+        items:
+          - { de: Silber, en: Silver }
+          - { de: Kupfer, en: Copper }
+          - { de: Eisen, en: Iron }
+          - { de: Chrom, en: Chromium }
+          - { de: Aluminium, en: Aluminium }
+        explanation:
+          de: "Wer dem anderen den Sauerstoff wegnimmt, steht darunter."
+          en: "Whoever takes the oxygen from the other stands below it."
+        hint:
+          de: "Lies jeden Versuch als „A steht unter B“. Eisen und Kupfer findest du in der Tabelle, Silber im Bild der Reihe."
+          en: "Read each experiment as “A stands below B”. The table tells you about iron and copper, the picture of the series about silver."
+      - type: text
+        text:
+          de: "Geschafft! Rückblick: Sauerstoff wechselt den Partner. Wer ihn aufnimmt, wird oxidiert, wer ihn abgibt, reduziert. Und die Redoxreihe sagt, in welche Richtung er wandert. Offen bleibt: Gibt es Redoxreaktionen ganz ohne Sauerstoff? Das klärt das nächste Kapitel."
+          en: "Done! Looking back: oxygen changes partners. Whoever takes it up is oxidised, whoever gives it away is reduced. And the redox series tells you which way it moves. One question is left: are there redox reactions without any oxygen? The next chapter answers it."
