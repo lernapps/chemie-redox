@@ -1,0 +1,1 @@
+.schranke-zu,.schranke-insel>:not(.explainer-island),.schranke-insel .explainer-island>:not(.schranke-hinweis){display:none!important}.schranke button,.schranke-hinweis button{background:var(--page-surface);min-height:44px;color:var(--page-text);font:inherit;border:1px solid;border-radius:.4rem;padding:0 1rem;font-weight:700}
